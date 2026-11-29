@@ -494,6 +494,35 @@
     "durationSec": 2130
   },
   {
+    "id": "rFookjpejZQ@448",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Kreation (Kyoshi/Rangi) vs ArthurCartasX (Toph/The Hippo) ▰ The Avatar's Road #1",
+    "publishedAt": "2026-11-28T23:26:21Z",
+    "durationSec": 8140,
+    "handles": [
+      "Kreation",
+      "ArthurCartasX"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "arthurcartasx",
+          "kreation"
+        ],
+        "characters": [
+          "kyoshi",
+          "toph"
+        ],
+        "playedOn": "2026-11-28"
+      },
+      "ids": [
+        "rFookjpejZQ@448",
+        "rFookjpejZQ@5223"
+      ]
+    }
+  },
+  {
     "id": "p7aQo5wUkl4@10528",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",
