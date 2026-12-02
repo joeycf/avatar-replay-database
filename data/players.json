@@ -1826,6 +1826,10 @@
     "handle": "NightStriker"
   },
   {
+    "id": "nine",
+    "handle": "NiNe"
+  },
+  {
     "id": "nolbie",
     "handle": "Nolbie"
   },
@@ -2009,6 +2013,10 @@
   {
     "id": "postcard",
     "handle": "Postcard"
+  },
+  {
+    "id": "power",
+    "handle": "Power"
   },
   {
     "id": "precho",
@@ -2227,6 +2235,10 @@
     "handle": "russissarah"
   },
   {
+    "id": "rustyos",
+    "handle": "RustyOs"
+  },
+  {
     "id": "ruunyah",
     "handle": "Ruunyah"
   },
@@ -2356,6 +2368,10 @@
   {
     "id": "shielddevil",
     "handle": "ShieldDevil"
+  },
+  {
+    "id": "shimmy-hendricks",
+    "handle": "Shimmy Hendricks"
   },
   {
     "id": "shmeric",
@@ -2947,6 +2963,10 @@
   {
     "id": "yordie",
     "handle": "yordie"
+  },
+  {
+    "id": "young-gouki",
+    "handle": "Young_Gouki"
   },
   {
     "id": "z-w-e-i",
