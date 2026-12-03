@@ -564,6 +564,10 @@
     "handle": "CWang RED"
   },
   {
+    "id": "dabna",
+    "handle": "Dabna"
+  },
+  {
     "id": "dadongus",
     "handle": "DADONGUS"
   },
@@ -1088,6 +1092,10 @@
   {
     "id": "honeybee",
     "handle": "HoneyBee"
+  },
+  {
+    "id": "hoodrush",
+    "handle": "HoodRush"
   },
   {
     "id": "hoplan",
@@ -2061,6 +2069,10 @@
   {
     "id": "proteus",
     "handle": "Proteus"
+  },
+  {
+    "id": "psiclipse",
+    "handle": "PSIClipse"
   },
   {
     "id": "psyf",

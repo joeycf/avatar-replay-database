@@ -494,6 +494,64 @@
     "durationSec": 2130
   },
   {
+    "id": "Hts5Xwla4ws@1676",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Roadery (Nightmare Korra/Dark Spirit) vs Kitoro (Zaheer/Ming-Hua) ▰ Soul Read #6",
+    "publishedAt": "2026-12-02T08:00:28Z",
+    "durationSec": 7393,
+    "handles": [
+      "Roadery",
+      "Kitoro"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "kitoro",
+          "roadery"
+        ],
+        "characters": [
+          "nightmare-korra",
+          "zaheer"
+        ],
+        "playedOn": "2026-12-02"
+      },
+      "ids": [
+        "Hts5Xwla4ws@1676",
+        "Hts5Xwla4ws@5942"
+      ]
+    }
+  },
+  {
+    "id": "Hts5Xwla4ws@4720",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Eutro (Sokka/Suki) vs Roadery (Nightmare Korra/Dark Spirit) ▰ Soul Read #6",
+    "publishedAt": "2026-12-02T08:00:28Z",
+    "durationSec": 7393,
+    "handles": [
+      "Eutro",
+      "Roadery"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "eutro",
+          "roadery"
+        ],
+        "characters": [
+          "nightmare-korra",
+          "sokka"
+        ],
+        "playedOn": "2026-12-02"
+      },
+      "ids": [
+        "Hts5Xwla4ws@4720",
+        "Hts5Xwla4ws@6592"
+      ]
+    }
+  },
+  {
     "id": "rFookjpejZQ@448",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",
@@ -519,6 +577,35 @@
       "ids": [
         "rFookjpejZQ@448",
         "rFookjpejZQ@5223"
+      ]
+    }
+  },
+  {
+    "id": "tWcjPzfq5Tw@1068",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Dabna (Kyoshi/Kelsang) vs LiamGrayson (Ozai/Imperial Firebender) ▰ Soul Read #5",
+    "publishedAt": "2026-11-27T09:13:22Z",
+    "durationSec": 8058,
+    "handles": [
+      "Dabna",
+      "LiamGrayson"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "dabna",
+          "liamgrayson"
+        ],
+        "characters": [
+          "kyoshi",
+          "ozai"
+        ],
+        "playedOn": "2026-11-27"
+      },
+      "ids": [
+        "tWcjPzfq5Tw@1068",
+        "tWcjPzfq5Tw@4830"
       ]
     }
   },
