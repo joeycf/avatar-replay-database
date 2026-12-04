@@ -1,8 +1,8 @@
 {
   "totals": {
-    "replays": 1439,
+    "replays": 1454,
     "characters": 12,
-    "players": 704,
+    "players": 707,
     "byPatch": {
       "2026-07-23": 53,
       "2026-07-29": 52,
@@ -10,23 +10,23 @@
       "2026-09-02": 403,
       "2026-10-07": 335,
       "2026-10-28": 202,
-      "2026-11-05": 144
+      "2026-11-05": 159
     },
     "supports": 36,
-    "sidesWithSupport": 2090
+    "sidesWithSupport": 2119
   },
   "characterUsage": {
-    "ozai": 227,
-    "toph": 408,
+    "toph": 413,
+    "azula": 300,
+    "ozai": 231,
     "sokka": 156,
     "korra": 333,
-    "nightmare-korra": 125,
-    "zaheer": 333,
+    "nightmare-korra": 126,
+    "zaheer": 336,
     "katara": 270,
-    "kyoshi": 311,
-    "aang": 195,
-    "azula": 294,
-    "zuko": 183,
+    "kyoshi": 318,
+    "aang": 196,
+    "zuko": 186,
     "avatar-aang": 54
   },
   "byPatchUsage": {
@@ -113,21 +113,28 @@
       "avatar-aang": 7
     },
     "2026-11-05": {
-      "ozai": 22,
-      "toph": 46,
+      "toph": 51,
+      "azula": 17,
+      "ozai": 26,
       "sokka": 26,
       "korra": 15,
-      "nightmare-korra": 20,
-      "zaheer": 45,
+      "nightmare-korra": 21,
+      "zaheer": 48,
       "katara": 13,
-      "kyoshi": 36,
-      "aang": 25,
-      "azula": 11,
-      "zuko": 28,
+      "kyoshi": 43,
+      "aang": 26,
+      "zuko": 31,
       "avatar-aang": 2
     }
   },
   "playerCharacters": {
+    "cow": {
+      "toph": 72
+    },
+    "red": {
+      "azula": 10,
+      "korra": 9
+    },
     "liamgrayson": {
       "ozai": 11
     },
@@ -172,9 +179,6 @@
     "flankroast": {
       "zaheer": 45
     },
-    "cow": {
-      "toph": 71
-    },
     "ryuki": {
       "aang": 13,
       "azula": 1,
@@ -198,7 +202,7 @@
       "kyoshi": 10
     },
     "biscuit": {
-      "azula": 45
+      "azula": 49
     },
     "thesaviorzombie": {
       "ozai": 12,
@@ -215,7 +219,7 @@
       "korra": 17
     },
     "power": {
-      "toph": 1
+      "toph": 4
     },
     "young-gouki": {
       "katara": 1
@@ -244,6 +248,34 @@
     },
     "kreation": {
       "kyoshi": 8
+    },
+    "kidgoggles": {
+      "kyoshi": 2
+    },
+    "sum-thing-wong": {
+      "zuko": 3
+    },
+    "kenecr-t": {
+      "ozai": 11
+    },
+    "updatefailed": {
+      "nightmare-korra": 4
+    },
+    "zachiderp": {
+      "toph": 1,
+      "ozai": 2
+    },
+    "redsodapop": {
+      "zaheer": 4
+    },
+    "m3rcy": {
+      "kyoshi": 7
+    },
+    "sand": {
+      "aang": 2
+    },
+    "cloak": {
+      "azula": 1
     },
     "kroutis": {
       "toph": 10
@@ -356,10 +388,6 @@
     "areyouthere": {
       "aang": 1
     },
-    "red": {
-      "korra": 9,
-      "azula": 9
-    },
     "dudechan": {
       "toph": 3
     },
@@ -400,9 +428,6 @@
     },
     "prestidigination": {
       "sokka": 2
-    },
-    "kenecr-t": {
-      "ozai": 7
     },
     "hakke": {
       "toph": 7
@@ -546,9 +571,6 @@
     },
     "luca": {
       "kyoshi": 3
-    },
-    "m3rcy": {
-      "kyoshi": 2
     },
     "missedinput-exe": {
       "azula": 4
@@ -834,9 +856,6 @@
     "narath": {
       "avatar-aang": 17
     },
-    "sand": {
-      "aang": 1
-    },
     "teo1029": {
       "ozai": 13
     },
@@ -863,9 +882,6 @@
     },
     "shidosha": {
       "toph": 1
-    },
-    "zachiderp": {
-      "ozai": 2
     },
     "cadence": {
       "toph": 1
@@ -897,9 +913,6 @@
     },
     "blisterdark": {
       "azula": 2
-    },
-    "updatefailed": {
-      "nightmare-korra": 3
     },
     "infamousblu": {
       "zaheer": 1
@@ -1387,9 +1400,6 @@
     },
     "flank": {
       "zaheer": 2
-    },
-    "redsodapop": {
-      "zaheer": 1
     },
     "vic": {
       "kyoshi": 1
@@ -2294,32 +2304,32 @@
     }
   },
   "supportUsage": {
-    "imperial-firebender": 68,
-    "the-hippo": 107,
+    "ursa": 91,
+    "imperial-firebender": 72,
+    "the-hippo": 109,
     "suki": 21,
     "naga": 200,
     "dark-spirit": 55,
     "ming-hua": 72,
     "princess-yue": 63,
     "kanna": 90,
-    "kelsang": 47,
+    "kelsang": 52,
     "p'li": 57,
-    "vaatu": 32,
-    "ghazan": 137,
+    "vaatu": 33,
+    "ghazan": 140,
     "master-pakku": 56,
     "the-boulder": 107,
     "momo": 44,
     "yun": 55,
-    "joo-dee": 28,
+    "joo-dee": 30,
     "firelord-sozin": 53,
-    "rangi": 126,
+    "rangi": 128,
     "ran-and-shaw": 23,
-    "gyatso": 87,
-    "lo-and-li": 96,
-    "badgermole": 80,
-    "june": 81,
+    "gyatso": 88,
+    "lo-and-li": 98,
+    "badgermole": 82,
+    "june": 84,
     "appa": 39,
-    "ursa": 89,
     "mai": 40,
     "roku": 37,
     "tonraq": 24,

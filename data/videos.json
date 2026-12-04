@@ -1,5 +1,62 @@
 [
   {
+    "id": "_AYF-ECfcSs",
+    "channel": "redVsFantasy",
+    "intake": "redVsFantasy",
+    "title": "Cow (Toph Hippo) vs RED (Azula Ursa) Casual Sets | Avatar Legends the Fighting Game",
+    "date": "2026-12-03",
+    "publishedAt": "2026-12-03T21:00:15Z",
+    "durationSec": 3640,
+    "viewCount": 1134,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "sides": [
+      {
+        "player": "cow",
+        "handle": "Cow",
+        "characters": [
+          "toph"
+        ],
+        "support": null,
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "toph"
+          ],
+          "slotOrder": "handle-outside",
+          "complete": true
+        }
+      },
+      {
+        "player": "red",
+        "handle": "RED",
+        "characters": [
+          "azula"
+        ],
+        "support": "ursa",
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "azula"
+          ],
+          "slotOrder": "handle-outside",
+          "supportTier": "title",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      null,
+      "ursa"
+    ]
+  },
+  {
     "id": "Hts5Xwla4ws@1030",
     "channel": "replayTheater",
     "intake": "replayTheater",
@@ -787,7 +844,7 @@
     "date": "2026-11-30",
     "publishedAt": "2026-11-30T06:44:38Z",
     "durationSec": 925,
-    "viewCount": 29,
+    "viewCount": 30,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -2213,6 +2270,846 @@
     "supports": [
       "momo",
       "rangi"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@1379",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Power (Toph/Badgermole) vs KIDGoggles (Kyoshi/Rangi) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 1379,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "power",
+        "handle": "Power",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kidgoggles",
+        "handle": "KIDGoggles",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "badgermole",
+      "rangi"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@1713",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Biscuit (Azula/Lo and Li) vs Power (Toph/The Hippo) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 1713,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "lo-and-li",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "power",
+        "handle": "Power",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-hippo",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "lo-and-li",
+      "the-hippo"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@2132",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Sum Thing Wong (Zuko/June) vs kenecr!t (Ozai/Imperial Firebender) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 2132,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "sum-thing-wong",
+        "handle": "Sum Thing Wong",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "june",
+      "imperial-firebender"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@25",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ UpdateFailed (Nightmare Korra/Vaatu) vs Zachiderp (Toph/The Hippo) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 25,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "updatefailed",
+        "handle": "UpdateFailed",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "vaatu",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "zachiderp",
+        "handle": "Zachiderp",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-hippo",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "vaatu",
+      "the-hippo"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@2850",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ KIDGoggles (Kyoshi/Rangi) vs RedSodaPop (Zaheer/Ghazan) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 2850,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "kidgoggles",
+        "handle": "KIDGoggles",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "redsodapop",
+        "handle": "RedSodaPop",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "rangi",
+      "ghazan"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@3194",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ M3RCY (Kyoshi/Kelsang) vs Sand (Aang/Gyatso) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 3194,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "m3rcy",
+        "handle": "M3RCY",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "sand",
+        "handle": "Sand",
+        "characters": [
+          "aang"
+        ],
+        "support": "gyatso",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "gyatso"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@3817",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Sum Thing Wong (Zuko/June) vs RedSodaPop (Zaheer/Ghazan) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 3817,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "sum-thing-wong",
+        "handle": "Sum Thing Wong",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "redsodapop",
+        "handle": "RedSodaPop",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "june",
+      "ghazan"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@4424",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Power (Toph/Badgermole) vs M3RCY (Kyoshi/Kelsang) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 4424,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "power",
+        "handle": "Power",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "m3rcy",
+        "handle": "M3RCY",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "badgermole",
+      "kelsang"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@4823",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ kenecr!t (Ozai/Imperial Firebender) vs Biscuit (Azula/Joo Dee) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 4823,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "imperial-firebender",
+      "joo-dee"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@508",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Cloak (Azula/Ursa) vs kenecr!t (Ozai/Imperial Firebender) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 508,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "cloak",
+        "handle": "Cloak",
+        "characters": [
+          "azula"
+        ],
+        "support": "ursa",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ursa",
+      "imperial-firebender"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@5416",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Sum Thing Wong (Zuko/June) vs M3RCY (Kyoshi/Kelsang) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 5416,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "sum-thing-wong",
+        "handle": "Sum Thing Wong",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "m3rcy",
+        "handle": "M3RCY",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "june",
+      "kelsang"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@5890",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ kenecr!t (Ozai/Imperial Firebender) vs M3RCY (Kyoshi/Kelsang) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 5890,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "m3rcy",
+        "handle": "M3RCY",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "imperial-firebender",
+      "kelsang"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@6191",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Biscuit (Azula/Joo Dee) vs M3RCY (Kyoshi/Kelsang) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 6191,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "m3rcy",
+        "handle": "M3RCY",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "joo-dee",
+      "kelsang"
+    ]
+  },
+  {
+    "id": "GtdkroF5Jsg@789",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Biscuit (Azula/Lo and Li) vs RedSodaPop (Zaheer/Ghazan) ▰ Otter's Grotto Battle of the Benders",
+    "date": "2026-11-29",
+    "publishedAt": "2026-11-29T04:30:37Z",
+    "durationSec": 6948,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "GtdkroF5Jsg",
+    "startSeconds": 789,
+    "event": "Otter's Grotto Battle of the Benders",
+    "sides": [
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "lo-and-li",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "redsodapop",
+        "handle": "RedSodaPop",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "lo-and-li",
+      "ghazan"
     ]
   },
   {
@@ -4021,7 +4918,7 @@
     "date": "2026-11-27",
     "publishedAt": "2026-11-27T14:00:25Z",
     "durationSec": 5026,
-    "viewCount": 286,
+    "viewCount": 290,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -4195,7 +5092,7 @@
     "date": "2026-11-26",
     "publishedAt": "2026-11-26T17:30:06Z",
     "durationSec": 1054,
-    "viewCount": 350,
+    "viewCount": 354,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -4369,7 +5266,7 @@
     "date": "2026-11-25",
     "publishedAt": "2026-11-25T14:00:10Z",
     "durationSec": 3260,
-    "viewCount": 457,
+    "viewCount": 463,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -4427,7 +5324,7 @@
     "date": "2026-11-24",
     "publishedAt": "2026-11-24T17:30:35Z",
     "durationSec": 1947,
-    "viewCount": 408,
+    "viewCount": 410,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -6191,7 +7088,7 @@
     "date": "2026-11-22",
     "publishedAt": "2026-11-22T17:09:59Z",
     "durationSec": 1364,
-    "viewCount": 2965,
+    "viewCount": 3033,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -6609,7 +7506,7 @@
     "date": "2026-11-21",
     "publishedAt": "2026-11-21T19:00:40Z",
     "durationSec": 4537,
-    "viewCount": 289,
+    "viewCount": 291,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -7376,7 +8273,7 @@
     "date": "2026-11-18",
     "publishedAt": "2026-11-18T21:56:42Z",
     "durationSec": 965,
-    "viewCount": 8,
+    "viewCount": 9,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -8957,7 +9854,7 @@
     "date": "2026-11-15",
     "publishedAt": "2026-11-15T16:51:29Z",
     "durationSec": 4438,
-    "viewCount": 4513,
+    "viewCount": 4554,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -14049,7 +14946,7 @@
     "date": "2026-11-08",
     "publishedAt": "2026-11-08T16:59:41Z",
     "durationSec": 4377,
-    "viewCount": 4091,
+    "viewCount": 4118,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -16025,7 +16922,7 @@
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T17:00:18Z",
     "durationSec": 1479,
-    "viewCount": 495,
+    "viewCount": 497,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -16803,7 +17700,7 @@
     "date": "2026-11-03",
     "publishedAt": "2026-11-03T19:29:53Z",
     "durationSec": 1228,
-    "viewCount": 2511,
+    "viewCount": 2513,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -19556,7 +20453,7 @@
     "date": "2026-10-31",
     "publishedAt": "2026-10-31T11:07:41Z",
     "durationSec": 3226,
-    "viewCount": 923,
+    "viewCount": 924,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -20509,7 +21406,7 @@
     "date": "2026-10-29",
     "publishedAt": "2026-10-29T02:20:02Z",
     "durationSec": 618,
-    "viewCount": 128,
+    "viewCount": 130,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -21586,7 +22483,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T19:19:57Z",
     "durationSec": 3209,
-    "viewCount": 2413,
+    "viewCount": 2415,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -21644,7 +22541,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T20:06:39Z",
     "durationSec": 7279,
-    "viewCount": 1250,
+    "viewCount": 1258,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -23201,7 +24098,7 @@
     "date": "2026-10-26",
     "publishedAt": "2026-10-26T07:41:31Z",
     "durationSec": 1830,
-    "viewCount": 3450,
+    "viewCount": 3451,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -25948,7 +26845,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T20:38:49Z",
     "durationSec": 293,
-    "viewCount": 487,
+    "viewCount": 491,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -26121,7 +27018,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T01:00:27Z",
     "durationSec": 708,
-    "viewCount": 1476,
+    "viewCount": 1494,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -27365,7 +28262,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T06:00:03Z",
     "durationSec": 472,
-    "viewCount": 5062,
+    "viewCount": 5099,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -28417,7 +29314,7 @@
     "date": "2026-10-24",
     "publishedAt": "2026-10-24T20:19:53Z",
     "durationSec": 619,
-    "viewCount": 672,
+    "viewCount": 677,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -28637,7 +29534,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T03:30:30Z",
     "durationSec": 322,
-    "viewCount": 364,
+    "viewCount": 373,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -28689,7 +29586,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T00:00:18Z",
     "durationSec": 327,
-    "viewCount": 673,
+    "viewCount": 676,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -28793,7 +29690,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T20:31:18Z",
     "durationSec": 323,
-    "viewCount": 306,
+    "viewCount": 307,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -28845,7 +29742,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:21:43Z",
     "durationSec": 599,
-    "viewCount": 1913,
+    "viewCount": 1915,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -29857,7 +30754,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:13:32Z",
     "durationSec": 298,
-    "viewCount": 715,
+    "viewCount": 721,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -32486,7 +33383,7 @@
     "date": "2026-10-18",
     "publishedAt": "2026-10-18T16:05:43Z",
     "durationSec": 3755,
-    "viewCount": 2010,
+    "viewCount": 2012,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -35531,7 +36428,7 @@
     "date": "2026-10-14",
     "publishedAt": "2026-10-14T04:10:13Z",
     "durationSec": 2237,
-    "viewCount": 2922,
+    "viewCount": 2921,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -37574,7 +38471,7 @@
     "date": "2026-10-12",
     "publishedAt": "2026-10-12T19:34:15Z",
     "durationSec": 476,
-    "viewCount": 960,
+    "viewCount": 961,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -39656,7 +40553,7 @@
     "date": "2026-10-09",
     "publishedAt": "2026-10-09T21:00:24Z",
     "durationSec": 2350,
-    "viewCount": 908,
+    "viewCount": 909,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -39708,7 +40605,7 @@
     "date": "2026-10-08",
     "publishedAt": "2026-10-08T15:30:07Z",
     "durationSec": 6530,
-    "viewCount": 762,
+    "viewCount": 764,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -39766,7 +40663,7 @@
     "date": "2026-10-08",
     "publishedAt": "2026-10-08T22:00:34Z",
     "durationSec": 3298,
-    "viewCount": 270,
+    "viewCount": 277,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -40251,7 +41148,7 @@
     "date": "2026-10-06",
     "publishedAt": "2026-10-06T04:52:52Z",
     "durationSec": 235,
-    "viewCount": 400,
+    "viewCount": 402,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -42338,7 +43235,7 @@
     "date": "2026-10-04",
     "publishedAt": "2026-10-04T16:04:52Z",
     "durationSec": 1500,
-    "viewCount": 3418,
+    "viewCount": 3423,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -44695,7 +45592,7 @@
     "date": "2026-09-30",
     "publishedAt": "2026-09-30T18:13:23Z",
     "durationSec": 1972,
-    "viewCount": 106,
+    "viewCount": 107,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -44747,7 +45644,7 @@
     "date": "2026-09-30",
     "publishedAt": "2026-09-30T12:48:36Z",
     "durationSec": 2664,
-    "viewCount": 2339,
+    "viewCount": 2340,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -44856,7 +45753,7 @@
     "date": "2026-09-30",
     "publishedAt": "2026-09-30T21:00:27Z",
     "durationSec": 897,
-    "viewCount": 2346,
+    "viewCount": 2347,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -45082,7 +45979,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-10-01T13:00:39Z",
     "durationSec": 3683,
-    "viewCount": 200,
+    "viewCount": 201,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -45134,7 +46031,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T01:30:34Z",
     "durationSec": 696,
-    "viewCount": 1618,
+    "viewCount": 1619,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -45186,7 +46083,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T13:45:16Z",
     "durationSec": 602,
-    "viewCount": 4357,
+    "viewCount": 4359,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -45296,7 +46193,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T17:00:05Z",
     "durationSec": 638,
-    "viewCount": 1690,
+    "viewCount": 1692,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -45400,7 +46297,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T14:58:57Z",
     "durationSec": 3365,
-    "viewCount": 8433,
+    "viewCount": 8435,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -46950,7 +47847,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T19:00:36Z",
     "durationSec": 586,
-    "viewCount": 879,
+    "viewCount": 884,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -47002,7 +47899,7 @@
     "date": "2026-09-26",
     "publishedAt": "2026-09-26T03:21:51Z",
     "durationSec": 2339,
-    "viewCount": 1982,
+    "viewCount": 1983,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -47600,7 +48497,7 @@
     "date": "2026-09-25",
     "publishedAt": "2026-09-25T23:08:27Z",
     "durationSec": 1275,
-    "viewCount": 30067,
+    "viewCount": 30111,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -49502,7 +50399,7 @@
     "date": "2026-09-23",
     "publishedAt": "2026-09-23T05:18:26Z",
     "durationSec": 3628,
-    "viewCount": 1012,
+    "viewCount": 1014,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -49618,7 +50515,7 @@
     "date": "2026-09-22",
     "publishedAt": "2026-09-22T02:45:27Z",
     "durationSec": 297,
-    "viewCount": 1167,
+    "viewCount": 1172,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -49889,7 +50786,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T15:27:36Z",
     "durationSec": 606,
-    "viewCount": 935,
+    "viewCount": 936,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -50109,7 +51006,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T20:00:35Z",
     "durationSec": 1317,
-    "viewCount": 4935,
+    "viewCount": 4937,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -51405,7 +52302,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T15:34:11Z",
     "durationSec": 2030,
-    "viewCount": 6228,
+    "viewCount": 6231,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -51463,7 +52360,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T03:00:32Z",
     "durationSec": 555,
-    "viewCount": 2054,
+    "viewCount": 2056,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -51515,7 +52412,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T23:45:15Z",
     "durationSec": 580,
-    "viewCount": 339,
+    "viewCount": 340,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -52765,7 +53662,7 @@
     "date": "2026-09-19",
     "publishedAt": "2026-09-19T14:45:21Z",
     "durationSec": 1058,
-    "viewCount": 6924,
+    "viewCount": 6931,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -54179,7 +55076,7 @@
     "date": "2026-09-16",
     "publishedAt": "2026-09-16T12:30:26Z",
     "durationSec": 1736,
-    "viewCount": 2435,
+    "viewCount": 2440,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55155,7 +56052,7 @@
     "date": "2026-09-14",
     "publishedAt": "2026-09-14T20:30:14Z",
     "durationSec": 389,
-    "viewCount": 171,
+    "viewCount": 172,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -56579,7 +57476,7 @@
     "date": "2026-09-13",
     "publishedAt": "2026-09-13T16:02:08Z",
     "durationSec": 3394,
-    "viewCount": 1621,
+    "viewCount": 1624,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57034,7 +57931,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T03:33:06Z",
     "durationSec": 790,
-    "viewCount": 1505,
+    "viewCount": 1507,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57412,7 +58309,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:08:25Z",
     "durationSec": 719,
-    "viewCount": 43,
+    "viewCount": 42,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57516,7 +58413,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:05:27Z",
     "durationSec": 418,
-    "viewCount": 448,
+    "viewCount": 450,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57568,7 +58465,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:39:53Z",
     "durationSec": 634,
-    "viewCount": 361,
+    "viewCount": 362,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57672,7 +58569,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:02:32Z",
     "durationSec": 690,
-    "viewCount": 167,
+    "viewCount": 169,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57724,7 +58621,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T11:00:22Z",
     "durationSec": 2312,
-    "viewCount": 449,
+    "viewCount": 451,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57782,7 +58679,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:08:00Z",
     "durationSec": 516,
-    "viewCount": 930,
+    "viewCount": 933,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57938,7 +58835,7 @@
     "date": "2026-09-11",
     "publishedAt": "2026-09-11T21:23:03Z",
     "durationSec": 1097,
-    "viewCount": 3847,
+    "viewCount": 3850,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57996,7 +58893,7 @@
     "date": "2026-09-11",
     "publishedAt": "2026-09-29T22:00:17Z",
     "durationSec": 2311,
-    "viewCount": 102,
+    "viewCount": 103,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -58048,7 +58945,7 @@
     "date": "2026-09-11",
     "publishedAt": "2026-09-11T01:26:25Z",
     "durationSec": 379,
-    "viewCount": 1065,
+    "viewCount": 1069,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -58100,7 +58997,7 @@
     "date": "2026-09-11",
     "publishedAt": "2026-09-11T15:00:10Z",
     "durationSec": 491,
-    "viewCount": 2239,
+    "viewCount": 2241,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -58544,7 +59441,7 @@
     "date": "2026-09-10",
     "publishedAt": "2026-09-10T20:49:35Z",
     "durationSec": 266,
-    "viewCount": 7,
+    "viewCount": 8,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -59188,7 +60085,7 @@
     "date": "2026-09-09",
     "publishedAt": "2026-09-09T02:00:16Z",
     "durationSec": 3156,
-    "viewCount": 3286,
+    "viewCount": 3292,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -60166,7 +61063,7 @@
     "date": "2026-09-06",
     "publishedAt": "2026-09-06T13:12:05Z",
     "durationSec": 3112,
-    "viewCount": 8941,
+    "viewCount": 8952,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -60340,7 +61237,7 @@
     "date": "2026-09-05",
     "publishedAt": "2026-09-05T19:28:21Z",
     "durationSec": 377,
-    "viewCount": 2632,
+    "viewCount": 2637,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -62609,7 +63506,7 @@
     "date": "2026-09-04",
     "publishedAt": "2026-09-04T14:32:25Z",
     "durationSec": 3806,
-    "viewCount": 5231,
+    "viewCount": 5237,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -62939,7 +63836,7 @@
     "date": "2026-09-03",
     "publishedAt": "2026-09-03T03:17:27Z",
     "durationSec": 525,
-    "viewCount": 70,
+    "viewCount": 71,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -64375,7 +65272,7 @@
     "date": "2026-08-30",
     "publishedAt": "2026-08-30T14:36:45Z",
     "durationSec": 3230,
-    "viewCount": 15601,
+    "viewCount": 15602,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -64601,7 +65498,7 @@
     "date": "2026-08-29",
     "publishedAt": "2026-08-29T03:00:19Z",
     "durationSec": 618,
-    "viewCount": 4418,
+    "viewCount": 4420,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -64653,7 +65550,7 @@
     "date": "2026-08-29",
     "publishedAt": "2026-08-29T16:43:56Z",
     "durationSec": 789,
-    "viewCount": 11516,
+    "viewCount": 11518,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -64769,7 +65666,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T14:06:01Z",
     "durationSec": 545,
-    "viewCount": 2203,
+    "viewCount": 2204,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -64821,7 +65718,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T23:00:27Z",
     "durationSec": 525,
-    "viewCount": 2136,
+    "viewCount": 2139,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -64873,7 +65770,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T19:12:39Z",
     "durationSec": 2380,
-    "viewCount": 9567,
+    "viewCount": 9568,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -64925,7 +65822,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T19:00:14Z",
     "durationSec": 355,
-    "viewCount": 5135,
+    "viewCount": 5141,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -66415,7 +67312,7 @@
     "date": "2026-08-27",
     "publishedAt": "2026-08-27T19:54:18Z",
     "durationSec": 2469,
-    "viewCount": 18769,
+    "viewCount": 18782,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -66525,7 +67422,7 @@
     "date": "2026-08-26",
     "publishedAt": "2026-08-26T08:14:33Z",
     "durationSec": 1871,
-    "viewCount": 1547,
+    "viewCount": 1551,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -66641,7 +67538,7 @@
     "date": "2026-08-26",
     "publishedAt": "2026-08-26T00:00:13Z",
     "durationSec": 561,
-    "viewCount": 5336,
+    "viewCount": 5341,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -66693,7 +67590,7 @@
     "date": "2026-08-25",
     "publishedAt": "2026-08-25T15:00:03Z",
     "durationSec": 361,
-    "viewCount": 2821,
+    "viewCount": 2822,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -67937,7 +68834,7 @@
     "date": "2026-08-24",
     "publishedAt": "2026-09-19T19:00:17Z",
     "durationSec": 2175,
-    "viewCount": 217,
+    "viewCount": 218,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -68197,7 +69094,7 @@
     "date": "2026-08-24",
     "publishedAt": "2026-08-24T15:00:26Z",
     "durationSec": 676,
-    "viewCount": 1410,
+    "viewCount": 1414,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69267,7 +70164,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-09-12T22:00:11Z",
     "durationSec": 4206,
-    "viewCount": 528,
+    "viewCount": 531,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69585,7 +70482,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-09-03T17:00:23Z",
     "durationSec": 522,
-    "viewCount": 373,
+    "viewCount": 374,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69689,7 +70586,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T15:00:09Z",
     "durationSec": 288,
-    "viewCount": 696,
+    "viewCount": 698,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69897,7 +70794,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T00:52:39Z",
     "durationSec": 2641,
-    "viewCount": 13121,
+    "viewCount": 13135,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70001,7 +70898,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T12:40:44Z",
     "durationSec": 2291,
-    "viewCount": 852,
+    "viewCount": 853,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70111,7 +71008,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T02:00:03Z",
     "durationSec": 602,
-    "viewCount": 6233,
+    "viewCount": 6237,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70443,7 +71340,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T18:36:13Z",
     "durationSec": 2180,
-    "viewCount": 4935,
+    "viewCount": 4941,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70873,7 +71770,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T15:00:09Z",
     "durationSec": 405,
-    "viewCount": 5380,
+    "viewCount": 5382,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70977,7 +71874,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T08:15:27Z",
     "durationSec": 315,
-    "viewCount": 1609,
+    "viewCount": 1610,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -71029,7 +71926,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T21:00:05Z",
     "durationSec": 495,
-    "viewCount": 3522,
+    "viewCount": 3523,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -71081,7 +71978,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T04:00:02Z",
     "durationSec": 266,
-    "viewCount": 1730,
+    "viewCount": 1732,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -71607,7 +72504,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-09-02T15:00:16Z",
     "durationSec": 385,
-    "viewCount": 649,
+    "viewCount": 650,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -71873,7 +72770,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-08-20T23:00:01Z",
     "durationSec": 520,
-    "viewCount": 8398,
+    "viewCount": 8399,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72191,7 +73088,7 @@
     "date": "2026-08-18",
     "publishedAt": "2026-08-26T12:30:13Z",
     "durationSec": 1830,
-    "viewCount": 1259,
+    "viewCount": 1260,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72781,7 +73678,7 @@
     "date": "2026-08-18",
     "publishedAt": "2026-08-18T17:40:24Z",
     "durationSec": 4650,
-    "viewCount": 159,
+    "viewCount": 160,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -73475,7 +74372,7 @@
     "date": "2026-08-16",
     "publishedAt": "2026-08-16T03:00:26Z",
     "durationSec": 430,
-    "viewCount": 1813,
+    "viewCount": 1814,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -73631,7 +74528,7 @@
     "date": "2026-08-16",
     "publishedAt": "2026-08-16T04:48:53Z",
     "durationSec": 2051,
-    "viewCount": 3382,
+    "viewCount": 3383,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -73741,7 +74638,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T22:00:32Z",
     "durationSec": 740,
-    "viewCount": 2845,
+    "viewCount": 2846,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -74007,7 +74904,7 @@
     "date": "2026-08-14",
     "publishedAt": "2026-08-14T12:00:38Z",
     "durationSec": 592,
-    "viewCount": 6798,
+    "viewCount": 6802,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -74169,7 +75066,7 @@
     "date": "2026-08-14",
     "publishedAt": "2026-08-14T22:00:24Z",
     "durationSec": 516,
-    "viewCount": 519,
+    "viewCount": 521,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -75177,7 +76074,7 @@
     "date": "2026-08-12",
     "publishedAt": "2026-08-12T15:32:25Z",
     "durationSec": 754,
-    "viewCount": 3434,
+    "viewCount": 3436,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -75235,7 +76132,7 @@
     "date": "2026-08-12",
     "publishedAt": "2026-08-12T07:51:26Z",
     "durationSec": 2027,
-    "viewCount": 10495,
+    "viewCount": 10501,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -75559,7 +76456,7 @@
     "date": "2026-08-11",
     "publishedAt": "2026-08-11T00:37:29Z",
     "durationSec": 2001,
-    "viewCount": 4597,
+    "viewCount": 4599,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76059,7 +76956,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T23:00:11Z",
     "durationSec": 790,
-    "viewCount": 2046,
+    "viewCount": 2049,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76163,7 +77060,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T11:00:03Z",
     "durationSec": 310,
-    "viewCount": 628,
+    "viewCount": 630,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76215,7 +77112,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T05:00:18Z",
     "durationSec": 633,
-    "viewCount": 1720,
+    "viewCount": 1723,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76267,7 +77164,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T17:00:14Z",
     "durationSec": 387,
-    "viewCount": 1106,
+    "viewCount": 1108,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76319,7 +77216,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T20:12:21Z",
     "durationSec": 2357,
-    "viewCount": 10631,
+    "viewCount": 10634,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76481,7 +77378,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T17:00:28Z",
     "durationSec": 431,
-    "viewCount": 593,
+    "viewCount": 595,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76585,7 +77482,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T18:06:48Z",
     "durationSec": 4067,
-    "viewCount": 10609,
+    "viewCount": 10622,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76643,7 +77540,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T07:40:48Z",
     "durationSec": 2539,
-    "viewCount": 4436,
+    "viewCount": 4437,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76973,7 +77870,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T11:00:20Z",
     "durationSec": 900,
-    "viewCount": 3787,
+    "viewCount": 3792,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -77025,7 +77922,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T23:00:21Z",
     "durationSec": 389,
-    "viewCount": 480,
+    "viewCount": 481,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -77129,7 +78026,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T21:56:36Z",
     "durationSec": 378,
-    "viewCount": 246,
+    "viewCount": 247,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -77401,7 +78298,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T07:23:48Z",
     "durationSec": 2316,
-    "viewCount": 8779,
+    "viewCount": 8782,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -77563,7 +78460,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T18:47:56Z",
     "durationSec": 769,
-    "viewCount": 9463,
+    "viewCount": 9473,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -77615,7 +78512,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T23:57:23Z",
     "durationSec": 2592,
-    "viewCount": 1526,
+    "viewCount": 1529,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -78061,7 +78958,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T12:00:37Z",
     "durationSec": 1264,
-    "viewCount": 1173,
+    "viewCount": 1178,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -78281,7 +79178,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T01:00:17Z",
     "durationSec": 647,
-    "viewCount": 406,
+    "viewCount": 407,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -78385,7 +79282,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T19:00:32Z",
     "durationSec": 413,
-    "viewCount": 516,
+    "viewCount": 519,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -78541,7 +79438,7 @@
     "date": "2026-07-31",
     "publishedAt": "2026-07-31T16:27:58Z",
     "durationSec": 914,
-    "viewCount": 5443,
+    "viewCount": 5454,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -78599,7 +79496,7 @@
     "date": "2026-07-31",
     "publishedAt": "2026-07-31T05:07:49Z",
     "durationSec": 1823,
-    "viewCount": 7171,
+    "viewCount": 7174,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -78865,7 +79762,7 @@
     "date": "2026-07-30",
     "publishedAt": "2026-07-30T12:00:25Z",
     "durationSec": 280,
-    "viewCount": 600,
+    "viewCount": 611,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -79021,7 +79918,7 @@
     "date": "2026-07-30",
     "publishedAt": "2026-07-30T18:11:58Z",
     "durationSec": 454,
-    "viewCount": 265,
+    "viewCount": 266,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -79726,7 +80623,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T06:24:45Z",
     "durationSec": 1693,
-    "viewCount": 27470,
+    "viewCount": 27474,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -79784,7 +80681,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T19:12:27Z",
     "durationSec": 701,
-    "viewCount": 8367,
+    "viewCount": 8371,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -79952,7 +80849,7 @@
     "date": "2026-07-28",
     "publishedAt": "2026-07-28T16:50:29Z",
     "durationSec": 789,
-    "viewCount": 3522,
+    "viewCount": 3523,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -81168,7 +82065,7 @@
     "date": "2026-07-26",
     "publishedAt": "2026-07-26T15:26:24Z",
     "durationSec": 1046,
-    "viewCount": 13119,
+    "viewCount": 13125,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -82724,7 +83621,7 @@
     "date": "2026-07-25",
     "publishedAt": "2026-07-25T15:28:12Z",
     "durationSec": 978,
-    "viewCount": 7855,
+    "viewCount": 7856,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -82834,7 +83731,7 @@
     "date": "2026-07-24",
     "publishedAt": "2026-07-24T15:49:31Z",
     "durationSec": 3355,
-    "viewCount": 9522,
+    "viewCount": 9528,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
