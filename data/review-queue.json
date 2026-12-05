@@ -494,6 +494,35 @@
     "durationSec": 2130
   },
   {
+    "id": "W0y_Xk3_NNU@5535",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Guessing__Game (Ozai/General Zhao) vs AWanderingTanuki (Toph/Badgermole) ▰ WELCOME TO THE JALTA LEAGUE'S ETERNITY #14",
+    "publishedAt": "2026-12-03T19:49:08Z",
+    "durationSec": 8491,
+    "handles": [
+      "Guessing__Game",
+      "AWanderingTanuki"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "awanderingtanuki",
+          "guessing-game"
+        ],
+        "characters": [
+          "ozai",
+          "toph"
+        ],
+        "playedOn": "2026-12-03"
+      },
+      "ids": [
+        "W0y_Xk3_NNU@5535",
+        "W0y_Xk3_NNU@7025"
+      ]
+    }
+  },
+  {
     "id": "Hts5Xwla4ws@1676",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",

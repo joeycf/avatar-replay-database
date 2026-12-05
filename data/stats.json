@@ -1,6 +1,6 @@
 {
   "totals": {
-    "replays": 1454,
+    "replays": 1466,
     "characters": 12,
     "players": 707,
     "byPatch": {
@@ -10,21 +10,21 @@
       "2026-09-02": 403,
       "2026-10-07": 335,
       "2026-10-28": 202,
-      "2026-11-05": 159
+      "2026-11-05": 171
     },
     "supports": 36,
-    "sidesWithSupport": 2119
+    "sidesWithSupport": 2143
   },
   "characterUsage": {
-    "toph": 413,
-    "azula": 300,
-    "ozai": 231,
+    "toph": 419,
+    "azula": 302,
+    "ozai": 239,
+    "kyoshi": 321,
+    "korra": 335,
+    "zaheer": 338,
+    "nightmare-korra": 127,
     "sokka": 156,
-    "korra": 333,
-    "nightmare-korra": 126,
-    "zaheer": 336,
     "katara": 270,
-    "kyoshi": 318,
     "aang": 196,
     "zuko": 186,
     "avatar-aang": 54
@@ -113,15 +113,15 @@
       "avatar-aang": 7
     },
     "2026-11-05": {
-      "toph": 51,
-      "azula": 17,
-      "ozai": 26,
+      "toph": 57,
+      "azula": 19,
+      "ozai": 34,
+      "kyoshi": 46,
+      "korra": 17,
+      "zaheer": 50,
+      "nightmare-korra": 22,
       "sokka": 26,
-      "korra": 15,
-      "nightmare-korra": 21,
-      "zaheer": 48,
       "katara": 13,
-      "kyoshi": 43,
       "aang": 26,
       "zuko": 31,
       "avatar-aang": 2
@@ -134,6 +134,43 @@
     "red": {
       "azula": 10,
       "korra": 9
+    },
+    "guessing-game": {
+      "ozai": 12
+    },
+    "jundo": {
+      "kyoshi": 25
+    },
+    "moldynugget": {
+      "kyoshi": 16
+    },
+    "raymond-buller": {
+      "korra": 38
+    },
+    "awanderingtanuki": {
+      "toph": 38,
+      "azula": 1
+    },
+    "vik-jagi": {
+      "zaheer": 12
+    },
+    "inahk": {
+      "kyoshi": 17
+    },
+    "persi": {
+      "azula": 24
+    },
+    "lykehere": {
+      "toph": 5
+    },
+    "kroutis": {
+      "toph": 11
+    },
+    "thunder-kitty": {
+      "nightmare-korra": 4
+    },
+    "1600axthon": {
+      "korra": 25
     },
     "liamgrayson": {
       "ozai": 11
@@ -277,9 +314,6 @@
     "cloak": {
       "azula": 1
     },
-    "kroutis": {
-      "toph": 10
-    },
     "agent": {
       "katara": 7
     },
@@ -289,20 +323,11 @@
     "konanza": {
       "zuko": 4
     },
-    "jundo": {
-      "kyoshi": 24
-    },
-    "vik-jagi": {
-      "zaheer": 10
-    },
     "bel-ehto": {
       "aang": 5
     },
     "jalis": {
       "kyoshi": 2
-    },
-    "1600axthon": {
-      "korra": 24
     },
     "mirri": {
       "aang": 5
@@ -435,22 +460,12 @@
     "raymondbuller": {
       "korra": 1
     },
-    "thunder-kitty": {
-      "nightmare-korra": 3
-    },
     "lohii": {
       "nightmare-korra": 1
     },
     "falk": {
       "sokka": 1,
       "azula": 6
-    },
-    "awanderingtanuki": {
-      "toph": 34,
-      "azula": 1
-    },
-    "moldynugget": {
-      "kyoshi": 15
     },
     "carobou": {
       "zuko": 3
@@ -516,15 +531,6 @@
     },
     "adisan": {
       "zuko": 4
-    },
-    "raymond-buller": {
-      "korra": 37
-    },
-    "inahk": {
-      "kyoshi": 16
-    },
-    "persi": {
-      "azula": 22
     },
     "suleymon": {
       "zaheer": 2
@@ -615,9 +621,6 @@
     "sister-salvation": {
       "katara": 3
     },
-    "lykehere": {
-      "toph": 4
-    },
     "chad-light": {
       "zaheer": 1
     },
@@ -629,9 +632,6 @@
     },
     "cassian": {
       "korra": 7
-    },
-    "guessing-game": {
-      "ozai": 4
     },
     "dawnrde": {
       "azula": 12
@@ -2305,36 +2305,36 @@
   },
   "supportUsage": {
     "ursa": 91,
+    "general-zhao": 39,
+    "rangi": 129,
+    "kelsang": 53,
+    "naga": 202,
+    "badgermole": 87,
+    "p'li": 59,
+    "yun": 56,
+    "lo-and-li": 100,
+    "the-hippo": 110,
+    "dark-spirit": 56,
     "imperial-firebender": 72,
-    "the-hippo": 109,
     "suki": 21,
-    "naga": 200,
-    "dark-spirit": 55,
     "ming-hua": 72,
     "princess-yue": 63,
     "kanna": 90,
-    "kelsang": 52,
-    "p'li": 57,
     "vaatu": 33,
     "ghazan": 140,
     "master-pakku": 56,
     "the-boulder": 107,
     "momo": 44,
-    "yun": 55,
     "joo-dee": 30,
     "firelord-sozin": 53,
-    "rangi": 128,
     "ran-and-shaw": 23,
     "gyatso": 88,
-    "lo-and-li": 98,
-    "badgermole": 82,
     "june": 84,
     "appa": 39,
     "mai": 40,
     "roku": 37,
     "tonraq": 24,
     "master-piandao": 6,
-    "general-zhao": 31,
     "raava": 9,
     "hakoda": 7,
     "guru-pathik": 8,
