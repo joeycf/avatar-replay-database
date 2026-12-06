@@ -494,6 +494,35 @@
     "durationSec": 2130
   },
   {
+    "id": "hif2X4bGRn4@4381",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Kreation (Kyoshi/Rangi) vs LaPulga (Toph/The Boulder) ▰ The Avatar's Road #2",
+    "publishedAt": "2026-12-05T22:11:03Z",
+    "durationSec": 7812,
+    "handles": [
+      "Kreation",
+      "LaPulga"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "kreation",
+          "lapulga"
+        ],
+        "characters": [
+          "kyoshi",
+          "toph"
+        ],
+        "playedOn": "2026-12-05"
+      },
+      "ids": [
+        "hif2X4bGRn4@4381",
+        "hif2X4bGRn4@5592"
+      ]
+    }
+  },
+  {
     "id": "W0y_Xk3_NNU@5535",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",

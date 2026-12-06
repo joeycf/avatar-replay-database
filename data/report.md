@@ -1,9 +1,9 @@
 # Avatar Legends pipeline report
 
-- **1466** published record(s) · **707** player(s) · **12** fighter(s) · **36** support(s)
-- **1087** record(s) state at least one support (74.1%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
-- **117** mirror match(es) (8.0%)
-- **140** pending review item(s) — absent from the site, never guessed
+- **1481** published record(s) · **712** player(s) · **12** fighter(s) · **36** support(s)
+- **1101** record(s) state at least one support (74.3%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
+- **119** mirror match(es) (8.0%)
+- **141** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 - **0** of 0 confirmed character-named player(s) present; every other handle resolves to no fighter and no support
 - **0** record(s) held on 0 unconfirmed fighter- or support-named handle(s) — absent from the site until confirmed (checklist 5n)
@@ -19,27 +19,27 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | aegisEsports | 401 | 91 | 76 | 76 | 0 (120s) | 15 (3600s) | 0 | 0 |
 | still | still | 201 | 122 | 62 | 62 | 8 (120s) | 0 (—) | 0 | 28 |
-| ndyTv | ndyTv | 3934 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
+| ndyTv | ndyTv | 3944 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
 | toledoLocals | toledoLocals | 982 | 46 | 46 | 46 | 0 (120s) | 0 (—) | 0 | 0 |
 | arinKarin | arinKarin | 205 | 23 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 1 |
-| cow | cow | 98 | 33 | 25 | 25 | 0 (120s) | 0 (—) | 0 | 1 |
+| cow | cow | 99 | 34 | 26 | 26 | 0 (120s) | 0 (—) | 0 | 1 |
 | saltyRecoveryCenter | saltyRecoveryCenter | 212 | 20 | 19 | 19 | 0 (120s) | 0 (—) | 0 | 0 |
 | skeet | skeet | 138 | 22 | 18 | 18 | 0 (120s) | 0 (—) | 0 | 0 |
 | unrivaledTournaments | unrivaledTournaments | 216 | 15 | 15 | 15 | 0 (120s) | 0 (—) | 0 | 0 |
-| normalMs | normalMs | 492 | 32 | 22 | 22 | 0 (120s) | 0 (—) | 0 | 0 |
-| rood | rood | 48 | 32 | 31 | 31 | 0 (120s) | 0 (—) | 0 | 1 |
+| normalMs | normalMs | 491 | 32 | 22 | 22 | 0 (120s) | 0 (—) | 0 | 0 |
+| rood | rood | 50 | 33 | 32 | 32 | 0 (120s) | 0 (—) | 0 | 1 |
 | an11Mo | an11Mo | 53 | 31 | 30 | 30 | 1 (120s) | 0 (—) | 0 | 0 |
 | natsuXenoblade _(watch)_ | natsuXenoblade | 183 | 20 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 1 |
 | takeANappa | takeANappa | 333 | 43 | 11 | 11 | 17 (120s) | 0 (—) | 0 | 5 |
 | versusFestival | versusFestival | 526 | 8 | 8 | 8 | 0 (120s) | 0 (—) | 0 | 0 |
 | avianZebra | avianZebra | 43 | 10 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 0 |
-| kmlTournaments | kmlTournaments | 1708 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
+| kmlTournaments | kmlTournaments | 1710 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | teo1029 | teo1029 | 17 | 13 | 11 | 11 | 0 (120s) | 0 (—) | 0 | 1 |
 | mysteryRacer21 _(watch)_ | mysteryRacer21 | 315 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | xcaliburBladez _(frozen)_ | xcaliburBladez | — | — | — | 6 | — | — | — | — |
 | schoolBus | schoolBus | 308 | 12 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 4 |
-| superSalemFighters | superSalemFighters | 314 | 13 | 13 | 13 | 0 (120s) | 0 (—) | 0 | 0 |
-| redVsFantasy | redVsFantasy | 591 | 88 | 9 | 9 | 0 (120s) | 0 (—) | 0 | 30 |
+| superSalemFighters | superSalemFighters | 333 | 13 | 13 | 13 | 0 (120s) | 0 (—) | 0 | 0 |
+| redVsFantasy | redVsFantasy | 592 | 89 | 9 | 9 | 0 (120s) | 0 (—) | 0 | 31 |
 | mikeyChiFgc | mikeyChiFgc | 22 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | kang | kang | 3 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | phoenixWrong | phoenixWrong | 26 | 5 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 2 |
@@ -49,7 +49,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | redblade | redblade | 52 | 2 | 1 | 1 | 0 (120s) | 0 (—) | 0 | 0 |
 | saxxiefone | saxxiefone | 15 | 4 | 2 | 2 | 0 (120s) | 0 (—) | 0 | 2 |
 | drewShoto _(frozen)_ | drewShoto | — | — | — | 3 | — | — | — | — |
-| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 954 | — | — | — | — |
+| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 967 | — | — | — | — |
 
 _The collapse guard needs a per-intake loss of >10% AND >20 records. 9 of 33 intake(s)_
 _with records commit more than 20, so on the other 24 its second arm cannot fire at all_
@@ -65,11 +65,11 @@ catalogue still lists it, so this count can only rise. The cron does not depend 
 succeeding — on any failure there is no dump, the committed records are carried against the
 pin, and the run stays green (checklist 12d, 9c).
 
-Rebuilt from a **cursor delta**: 12 built this run, 942 carried (add-only), **954** total; pin 954. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
+Rebuilt from a **cursor delta**: 13 built this run, 954 carried (add-only), **967** total; pin 967. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
 
 Rows the build refused, counted never guessed: 0 placeholder handle(s), 0 before the 2026-07-23 floor, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump. Rows whose own game label is not this game's are refused one stage earlier, by the fetcher, and counted as 0 above (checklist 12a).
 
-Segment ids: **12** row(s) took a `videoId@startSeconds` id and **0** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
+Segment ids: **12** row(s) took a `videoId@startSeconds` id and **1** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
@@ -78,10 +78,11 @@ about footage identity, not a verdict: the RUNBACK is a legitimate collision —
 players, same two fighters, same day, winners final then grand final — so nothing is dropped
 on it. Composite segment ids stay the mechanism for index-within-VOD.
 
-- **81** signature(s) cover more than one record, **164** record(s) in all (11.2% of the archive)
+- **82** signature(s) cover more than one record, **166** record(s) in all (11.2% of the archive)
 - **0** of those span more than one intake — the case the intake key cannot see
 - every one is queued as `duplicate-candidate` and every one is still published
 
+- `kreation vs lapulga` on `kyoshi / toph`, 2026-12-05: `hif2X4bGRn4@4381` (replayTheater), `hif2X4bGRn4@5592` (replayTheater)
 - `awanderingtanuki vs guessing-game` on `ozai / toph`, 2026-12-03: `W0y_Xk3_NNU@5535` (replayTheater), `W0y_Xk3_NNU@7025` (replayTheater)
 - `kitoro vs roadery` on `nightmare-korra / zaheer`, 2026-12-02: `Hts5Xwla4ws@1676` (replayTheater), `Hts5Xwla4ws@5942` (replayTheater)
 - `eutro vs roadery` on `nightmare-korra / sokka`, 2026-12-02: `Hts5Xwla4ws@4720` (replayTheater), `Hts5Xwla4ws@6592` (replayTheater)
@@ -93,8 +94,7 @@ on it. Composite segment ids stay the mechanism for index-within-VOD.
 - `awanderingtanuki vs raymond-buller` on `korra / toph`, 2026-11-16: `7uFkoC-6Adg` (ndyTv), `vmEC8EL7zNs` (ndyTv)
 - `eutro vs kitoro` on `sokka / zaheer`, 2026-11-10: `T7uXKSH7-bM@2828` (replayTheater), `T7uXKSH7-bM@6419` (replayTheater)
 - `cow vs native` on `ozai / toph`, 2026-11-09: `-O6LE9hi6PQ@4340` (replayTheater), `-O6LE9hi6PQ@9056` (replayTheater)
-- `cassian vs raymond-buller` on `korra / korra`, 2026-11-08: `cOMyGWXRGxs@5613` (replayTheater), `cOMyGWXRGxs@7114` (replayTheater)
-- … 69 more
+- … 70 more
 
 ## Misses, per intake
 
@@ -109,26 +109,26 @@ no player to complete.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | 310 | 0 | 0 | 0 | 15 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | still | 79 | 0 | 0 | 8 | 0 | 31 | 0 | 18 | 2 | 0 | 0 | 1 | 0 |
-| ndyTv | 3859 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
+| ndyTv | 3869 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
 | toledoLocals | 936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | arinKarin | 182 | 11 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
 | cow | 65 | 1 | 0 | 0 | 0 | 7 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | saltyRecoveryCenter | 192 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | skeet | 116 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | unrivaledTournaments | 201 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| normalMs | 460 | 8 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| rood | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
+| normalMs | 459 | 8 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| rood | 17 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | an11Mo | 22 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | natsuXenoblade | 163 | 10 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | takeANappa | 290 | 0 | 0 | 17 | 0 | 13 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
 | versusFestival | 518 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | avianZebra | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| kmlTournaments | 1701 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| kmlTournaments | 1703 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | teo1029 | 4 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | mysteryRacer21 | 308 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | schoolBus | 296 | 2 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| superSalemFighters | 301 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy | 503 | 0 | 0 | 0 | 0 | 78 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| superSalemFighters | 320 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| redVsFantasy | 503 | 0 | 0 | 0 | 0 | 79 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | mikeyChiFgc | 19 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kang | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | phoenixWrong | 21 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -151,12 +151,12 @@ covering a channel — which is why this is printed rather than merely collected
 | ndyTv | handle-outside | 84 | 0 | 0 | 0 | 0 (0.0%) | 0 | 84 |
 | toledoLocals | handle-outside | 92 | 0 | 0 | 0 | 0 (0.0%) | 0 | 92 |
 | arinKarin | handle-outside | 20 | 0 | 0 | 0 | 0 (0.0%) | 0 | 20 |
-| cow | handle-outside | 50 | 0 | 0 | 0 | 0 (0.0%) | 0 | 50 |
+| cow | handle-outside | 52 | 0 | 0 | 0 | 0 (0.0%) | 0 | 52 |
 | saltyRecoveryCenter | handle-outside | 38 | 0 | 0 | 0 | 0 (0.0%) | 0 | 38 |
 | skeet | handle-outside | 36 | 0 | 0 | 0 | 0 (0.0%) | 0 | 36 |
 | unrivaledTournaments | handle-outside | 30 | 0 | 0 | 0 | 0 (0.0%) | 0 | 30 |
 | normalMs | handle-outside | 44 | 0 | 0 | 0 | 0 (0.0%) | 0 | 44 |
-| rood | handle-outside | 42 | 0 | 20 | 0 | 0 (0.0%) | 1 | 62 |
+| rood | handle-outside | 44 | 0 | 20 | 0 | 0 (0.0%) | 1 | 64 |
 | an11Mo | handle-outside | 60 | 0 | 0 | 0 | 0 (0.0%) | 0 | 60 |
 | natsuXenoblade | handle-outside | 12 | 0 | 0 | 0 | 0 (0.0%) | 0 | 12 |
 | takeANappa | chars-outside | 8 | 14 | 0 | 0 | 0 (0.0%) | 0 | 22 |
@@ -192,7 +192,7 @@ while the record is kept.
 | intake | sides with a support | kept | owner mismatch | overlaps queued | description-tier records |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | still | 0 | 0 | 0 | 1 | 0 |
-| cow | 48 | 48 | 0 | 0 | 0 |
+| cow | 50 | 50 | 0 | 0 | 0 |
 | skeet | 2 | 2 | 0 | 0 | 0 |
 | normalMs | 28 | 28 | 0 | 0 | 0 |
 | rood | 32 | 32 | 0 | 1 | 0 |
@@ -241,7 +241,7 @@ or ceiling would admit.
 | arinKarin · records | 0 | 0 | 0 | 1 | 6 | 3 | 0 | 0 |
 | arinKarin · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | arinKarin · other misses | 0 | 0 | 0 | 0 | 9 | 2 | 1 | 1 |
-| cow · records | 0 | 0 | 0 | 0 | 3 | 6 | 10 | 6 |
+| cow · records | 0 | 0 | 0 | 0 | 3 | 6 | 10 | 7 |
 | cow · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | cow · other misses | 0 | 0 | 0 | 0 | 1 | 1 | 1 | 5 |
 | saltyRecoveryCenter · records | 0 | 0 | 0 | 7 | 12 | 0 | 0 | 0 |
@@ -256,7 +256,7 @@ or ceiling would admit.
 | normalMs · records | 0 | 0 | 0 | 0 | 13 | 6 | 3 | 0 |
 | normalMs · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | normalMs · other misses | 0 | 0 | 2 | 0 | 3 | 3 | 2 | 0 |
-| rood · records | 0 | 0 | 0 | 2 | 19 | 7 | 3 | 0 |
+| rood · records | 0 | 0 | 0 | 2 | 19 | 8 | 3 | 0 |
 | rood · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | rood · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | an11Mo · records | 0 | 0 | 0 | 0 | 1 | 8 | 14 | 7 |
@@ -291,7 +291,7 @@ or ceiling would admit.
 | superSalemFighters · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | redVsFantasy · records | 0 | 0 | 0 | 0 | 3 | 1 | 4 | 1 |
 | redVsFantasy · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy · other misses | 0 | 0 | 0 | 0 | 9 | 15 | 23 | 32 |
+| redVsFantasy · other misses | 0 | 0 | 0 | 0 | 9 | 16 | 23 | 32 |
 | mikeyChiFgc · records | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 0 |
 | mikeyChiFgc · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | mikeyChiFgc · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -313,7 +313,7 @@ or ceiling would admit.
 
 ## Handles
 
-- word count per side: 1 → 924 · 2 → 56 · 3 → 10 · 4 → 3 · 5 → 5 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS). The real 4- and 5-word handles measured here are "OneDrive Isnt Signed In" and "Data Xigbar In Real Life"; a bump at 5 is where decoration leaks show first.
+- word count per side: 1 → 927 · 2 → 57 · 3 → 10 · 4 → 3 · 5 → 5 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS). The real 4- and 5-word handles measured here are "OneDrive Isnt Signed In" and "Data Xigbar In Real Life"; a bump at 5 is where decoration leaks show first.
 - 37 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue. The predicate refuses by NAME only — `♱` (U+2671) is a REAL handle on arinKarin and in the catalogue, and the shared all-punctuation rule would delete it (checklist 12k).
 
@@ -324,7 +324,7 @@ Held for review: none.
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-2 events with placements read; 3 of 707 registry players carry a title (2 wins). 1 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+2 events with placements read; 3 of 712 registry players carry a title (2 wins). 1 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
 **Titled:** `precho` 1W/0R · `sachio` 0W/1R · `xcaliburbladez` 1W/0R
 
@@ -384,8 +384,9 @@ construction — it names two fighters by definition and would drown the table.
 - `9sUXgo-WLyo` no-vs: [Avatar Legends] Paragon Online Tournament #4 run with Korra (SchoolBus)
 - `SAPklV2CGKk` no-vs: [Avatar Legends] HIGH LEVEL KORRA MIRROR (SchoolBus vs Dinotail)
 
-**redVsFantasy** — 30
+**redVsFantasy** — 31
 
+- `kBOJzmIDu6U` no-vs: Reacting to - "Avatar Aang is Conceptually BROKEN" | Avatar Legends the Fighting Game
 - `yVNQ6fyCBas` no-vs: How Many Zuko's Does it Take for RED to Learn a Combo...? | Avatar Legends the Fighting Game
 - `8uO0BpxK_1c` no-vs: Can Brazilian Zaheer Secure a Pro Bending Circuit Spot...? | Avatar Legends the Fighting Game
 - `g_p3WP3ikMA` no-vs: Korra Basics/Moveset Guide! (Part 1 of 2) | Avatar Legends the Fighting Game
@@ -395,7 +396,6 @@ construction — it names two fighters by definition and would drown the table.
 - `4fEUlWI3ssY` no-vs: Can I get Top 8 with a Week 1 Zuko..? | Avatar Legends the Fighting Game
 - `eRqKJA3D7_o` no-vs: Zuko IS TOP 1 in Avatar Legends the Fighting Game
 - `w7wdHWuR1vw` no-vs: Aegis Run using Zuko (Sponsored by STG and !CORSAIR)  | Avatar Legends TFG
-- `9Hkxxhqq0Zg` no-vs: Small Breakdown of the Toph MU | Avatar Legends the Fighting Game
 
 **phoenixWrong** — 2
 
@@ -455,11 +455,11 @@ be able to parse into a record. `Hakoda` waited here until the index printed it 
 - 1× `FACING MIGHTY SWEG JUST BEFORE CLOCKIN IN MEGA`
 - 1× `FASTEST on Netplay Swergin`
 - 1× `Featuring RED Princess Slim LKBlue DrsxDragon`
-- … 162 more
+- … 163 more
 
 > xcaliburBladez: frozen since 2026-08-23, 6 record(s) carried.
 > kovac: frozen since 2026-08-08, 2 record(s) carried.
 > towito: frozen since 2026-08-15, 2 record(s) carried.
 > drewShoto: frozen since 2026-09-07, 3 record(s) carried.
 
-_Generated 2026-12-05T18:00:05.399Z_
+_Generated 2026-12-06T17:53:56.689Z_

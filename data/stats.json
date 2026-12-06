@@ -1,8 +1,8 @@
 {
   "totals": {
-    "replays": 1466,
+    "replays": 1481,
     "characters": 12,
-    "players": 707,
+    "players": 712,
     "byPatch": {
       "2026-07-23": 53,
       "2026-07-29": 52,
@@ -10,23 +10,23 @@
       "2026-09-02": 403,
       "2026-10-07": 335,
       "2026-10-28": 202,
-      "2026-11-05": 171
+      "2026-11-05": 186
     },
     "supports": 36,
-    "sidesWithSupport": 2143
+    "sidesWithSupport": 2171
   },
   "characterUsage": {
-    "toph": 419,
-    "azula": 302,
-    "ozai": 239,
-    "kyoshi": 321,
-    "korra": 335,
+    "sokka": 157,
+    "katara": 271,
+    "toph": 425,
+    "zuko": 189,
+    "kyoshi": 331,
+    "aang": 199,
+    "azula": 305,
+    "ozai": 241,
+    "korra": 336,
     "zaheer": 338,
     "nightmare-korra": 127,
-    "sokka": 156,
-    "katara": 270,
-    "aang": 196,
-    "zuko": 186,
     "avatar-aang": 54
   },
   "byPatchUsage": {
@@ -113,23 +113,71 @@
       "avatar-aang": 7
     },
     "2026-11-05": {
-      "toph": 57,
-      "azula": 19,
-      "ozai": 34,
-      "kyoshi": 46,
-      "korra": 17,
+      "sokka": 27,
+      "katara": 14,
+      "toph": 63,
+      "zuko": 34,
+      "kyoshi": 56,
+      "aang": 29,
+      "azula": 22,
+      "ozai": 36,
+      "korra": 18,
       "zaheer": 50,
       "nightmare-korra": 22,
-      "sokka": 26,
-      "katara": 13,
-      "aang": 26,
-      "zuko": 31,
       "avatar-aang": 2
     }
   },
   "playerCharacters": {
+    "kfujr": {
+      "sokka": 1
+    },
+    "agent": {
+      "katara": 8
+    },
     "cow": {
-      "toph": 72
+      "toph": 73
+    },
+    "lapulga": {
+      "toph": 10
+    },
+    "allan": {
+      "zuko": 1,
+      "ozai": 4,
+      "zaheer": 1
+    },
+    "gk-tj": {
+      "kyoshi": 1
+    },
+    "rayto16": {
+      "kyoshi": 7
+    },
+    "bitofaconundrum": {
+      "aang": 1
+    },
+    "eon": {
+      "azula": 3
+    },
+    "wig": {
+      "aang": 7
+    },
+    "alonso": {
+      "zuko": 6
+    },
+    "luack": {
+      "kyoshi": 2
+    },
+    "kreation": {
+      "kyoshi": 11
+    },
+    "shimmy-hendricks": {
+      "aang": 2
+    },
+    "kenecr-t": {
+      "ozai": 13
+    },
+    "cwang-red": {
+      "korra": 8,
+      "azula": 5
     },
     "red": {
       "azula": 10,
@@ -271,29 +319,17 @@
       "zuko": 6,
       "kyoshi": 2
     },
-    "shimmy-hendricks": {
-      "aang": 1
-    },
     "nine": {
       "katara": 1
     },
     "pork-lazer": {
       "azula": 2
     },
-    "wig": {
-      "aang": 6
-    },
-    "kreation": {
-      "kyoshi": 8
-    },
     "kidgoggles": {
       "kyoshi": 2
     },
     "sum-thing-wong": {
       "zuko": 3
-    },
-    "kenecr-t": {
-      "ozai": 11
     },
     "updatefailed": {
       "nightmare-korra": 4
@@ -313,9 +349,6 @@
     },
     "cloak": {
       "azula": 1
-    },
-    "agent": {
-      "katara": 7
     },
     "pokemaniachd": {
       "zaheer": 8
@@ -338,17 +371,8 @@
     "k7-showoff": {
       "zaheer": 11
     },
-    "lapulga": {
-      "toph": 5
-    },
     "tutturu": {
       "aang": 2
-    },
-    "rayto16": {
-      "kyoshi": 3
-    },
-    "alonso": {
-      "zuko": 4
     },
     "rescue-ace": {
       "zaheer": 3
@@ -503,10 +527,6 @@
     },
     "kaepoguru": {
       "toph": 1
-    },
-    "allan": {
-      "ozai": 4,
-      "zaheer": 1
     },
     "karsin": {
       "zuko": 1
@@ -702,10 +722,6 @@
     },
     "p-town-hero": {
       "zaheer": 3
-    },
-    "cwang-red": {
-      "korra": 7,
-      "azula": 5
     },
     "realtimmythicc": {
       "kyoshi": 5
@@ -2304,32 +2320,32 @@
     }
   },
   "supportUsage": {
+    "suki": 22,
+    "kanna": 91,
+    "badgermole": 88,
+    "the-boulder": 112,
+    "rangi": 138,
+    "gyatso": 90,
+    "lo-and-li": 103,
+    "momo": 45,
+    "june": 86,
+    "imperial-firebender": 74,
+    "naga": 203,
     "ursa": 91,
     "general-zhao": 39,
-    "rangi": 129,
     "kelsang": 53,
-    "naga": 202,
-    "badgermole": 87,
     "p'li": 59,
     "yun": 56,
-    "lo-and-li": 100,
     "the-hippo": 110,
     "dark-spirit": 56,
-    "imperial-firebender": 72,
-    "suki": 21,
     "ming-hua": 72,
     "princess-yue": 63,
-    "kanna": 90,
     "vaatu": 33,
     "ghazan": 140,
     "master-pakku": 56,
-    "the-boulder": 107,
-    "momo": 44,
     "joo-dee": 30,
     "firelord-sozin": 53,
     "ran-and-shaw": 23,
-    "gyatso": 88,
-    "june": 84,
     "appa": 39,
     "mai": 40,
     "roku": 37,
