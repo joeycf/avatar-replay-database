@@ -1,8 +1,8 @@
 {
   "totals": {
-    "replays": 1481,
+    "replays": 1501,
     "characters": 12,
-    "players": 712,
+    "players": 715,
     "byPatch": {
       "2026-07-23": 53,
       "2026-07-29": 52,
@@ -10,24 +10,24 @@
       "2026-09-02": 403,
       "2026-10-07": 335,
       "2026-10-28": 202,
-      "2026-11-05": 186
+      "2026-11-05": 206
     },
     "supports": 36,
-    "sidesWithSupport": 2171
+    "sidesWithSupport": 2211
   },
   "characterUsage": {
-    "sokka": 157,
-    "katara": 271,
-    "toph": 425,
-    "zuko": 189,
-    "kyoshi": 331,
-    "aang": 199,
-    "azula": 305,
-    "ozai": 241,
-    "korra": 336,
-    "zaheer": 338,
-    "nightmare-korra": 127,
-    "avatar-aang": 54
+    "kyoshi": 342,
+    "toph": 430,
+    "katara": 272,
+    "ozai": 247,
+    "avatar-aang": 56,
+    "azula": 308,
+    "aang": 200,
+    "zuko": 196,
+    "nightmare-korra": 128,
+    "sokka": 159,
+    "korra": 337,
+    "zaheer": 338
   },
   "byPatchUsage": {
     "2026-07-23": {
@@ -113,26 +113,80 @@
       "avatar-aang": 7
     },
     "2026-11-05": {
-      "sokka": 27,
-      "katara": 14,
-      "toph": 63,
-      "zuko": 34,
-      "kyoshi": 56,
-      "aang": 29,
-      "azula": 22,
-      "ozai": 36,
-      "korra": 18,
-      "zaheer": 50,
-      "nightmare-korra": 22,
-      "avatar-aang": 2
+      "kyoshi": 67,
+      "toph": 68,
+      "katara": 15,
+      "ozai": 42,
+      "avatar-aang": 4,
+      "azula": 25,
+      "aang": 30,
+      "zuko": 41,
+      "nightmare-korra": 23,
+      "sokka": 29,
+      "korra": 19,
+      "zaheer": 50
     }
   },
   "playerCharacters": {
-    "kfujr": {
-      "sokka": 1
+    "jundo": {
+      "kyoshi": 29
+    },
+    "lykehere": {
+      "toph": 6
     },
     "agent": {
-      "katara": 8
+      "katara": 9
+    },
+    "guessing-game": {
+      "ozai": 18
+    },
+    "76darhk": {
+      "toph": 6
+    },
+    "nkogo": {
+      "avatar-aang": 2
+    },
+    "moldynugget": {
+      "kyoshi": 20
+    },
+    "boaz070": {
+      "azula": 3
+    },
+    "heartless": {
+      "aang": 7
+    },
+    "hatemani": {
+      "zuko": 17
+    },
+    "inahk": {
+      "kyoshi": 20
+    },
+    "ulrisse": {
+      "azula": 1
+    },
+    "elfry": {
+      "nightmare-korra": 6
+    },
+    "kroutis": {
+      "toph": 12
+    },
+    "kfujr": {
+      "sokka": 3
+    },
+    "pepe-uehara": {
+      "toph": 5
+    },
+    "persi": {
+      "azula": 25
+    },
+    "joko": {
+      "toph": 1
+    },
+    "adisan": {
+      "zuko": 8
+    },
+    "1600axthon": {
+      "korra": 26
     },
     "cow": {
       "toph": 73
@@ -183,15 +237,6 @@
       "azula": 10,
       "korra": 9
     },
-    "guessing-game": {
-      "ozai": 12
-    },
-    "jundo": {
-      "kyoshi": 25
-    },
-    "moldynugget": {
-      "kyoshi": 16
-    },
     "raymond-buller": {
       "korra": 38
     },
@@ -202,23 +247,8 @@
     "vik-jagi": {
       "zaheer": 12
     },
-    "inahk": {
-      "kyoshi": 17
-    },
-    "persi": {
-      "azula": 24
-    },
-    "lykehere": {
-      "toph": 5
-    },
-    "kroutis": {
-      "toph": 11
-    },
     "thunder-kitty": {
       "nightmare-korra": 4
-    },
-    "1600axthon": {
-      "korra": 25
     },
     "liamgrayson": {
       "ozai": 11
@@ -402,9 +432,6 @@
       "toph": 2,
       "aang": 4
     },
-    "hatemani": {
-      "zuko": 14
-    },
     "psyf": {
       "toph": 4
     },
@@ -548,9 +575,6 @@
     },
     "shrub": {
       "ozai": 1
-    },
-    "adisan": {
-      "zuko": 4
     },
     "suleymon": {
       "zaheer": 2
@@ -817,9 +841,6 @@
     "nxtrack": {
       "nightmare-korra": 2
     },
-    "heartless": {
-      "aang": 6
-    },
     "koro-sdtc": {
       "zuko": 1
     },
@@ -880,9 +901,6 @@
     },
     "saximus": {
       "toph": 1
-    },
-    "elfry": {
-      "nightmare-korra": 5
     },
     "alfatwelve": {
       "nightmare-korra": 2
@@ -1121,9 +1139,6 @@
     "anterdes": {
       "kyoshi": 1
     },
-    "boaz070": {
-      "azula": 2
-    },
     "kaka": {
       "kyoshi": 1
     },
@@ -1150,9 +1165,6 @@
     },
     "neskred": {
       "kyoshi": 1
-    },
-    "76darhk": {
-      "toph": 5
     },
     "miller2b": {
       "zuko": 15,
@@ -1235,9 +1247,6 @@
     },
     "shugarwuggs-li-loo": {
       "azula": 1
-    },
-    "pepe-uehara": {
-      "toph": 4
     },
     "moe-inkling-firelord": {
       "azula": 1
@@ -2320,40 +2329,40 @@
     }
   },
   "supportUsage": {
-    "suki": 22,
-    "kanna": 91,
-    "badgermole": 88,
-    "the-boulder": 112,
-    "rangi": 138,
+    "rangi": 142,
+    "the-hippo": 111,
+    "kanna": 92,
+    "general-zhao": 45,
+    "badgermole": 91,
+    "guru-pathik": 10,
+    "kelsang": 57,
+    "ursa": 92,
+    "appa": 40,
+    "ran-and-shaw": 24,
+    "yun": 59,
+    "joo-dee": 31,
+    "dark-spirit": 57,
+    "suki": 24,
+    "lo-and-li": 104,
+    "the-boulder": 113,
+    "june": 90,
+    "naga": 204,
+    "mai": 42,
     "gyatso": 90,
-    "lo-and-li": 103,
     "momo": 45,
-    "june": 86,
     "imperial-firebender": 74,
-    "naga": 203,
-    "ursa": 91,
-    "general-zhao": 39,
-    "kelsang": 53,
     "p'li": 59,
-    "yun": 56,
-    "the-hippo": 110,
-    "dark-spirit": 56,
     "ming-hua": 72,
     "princess-yue": 63,
     "vaatu": 33,
     "ghazan": 140,
     "master-pakku": 56,
-    "joo-dee": 30,
     "firelord-sozin": 53,
-    "ran-and-shaw": 23,
-    "appa": 39,
-    "mai": 40,
     "roku": 37,
     "tonraq": 24,
     "master-piandao": 6,
     "raava": 9,
     "hakoda": 7,
-    "guru-pathik": 8,
     "dark-avatar-unalaq": 13,
     "katara": 2
   }

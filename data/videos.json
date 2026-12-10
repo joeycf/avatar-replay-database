@@ -1,5 +1,1205 @@
 [
   {
+    "id": "IlDHNVty54I@0",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Jundo (Kyoshi/Rangi) vs LykeHere (Toph/The Hippo) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 0,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "jundo",
+        "handle": "Jundo",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "lykehere",
+        "handle": "LykeHere",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-hippo",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "rangi",
+      "the-hippo"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@1154",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Agent (Katara/Kanna) vs Guessing__Game (Ozai/General Zhao) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 1154,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "agent",
+        "handle": "Agent",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "guessing-game",
+        "handle": "Guessing__Game",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kanna",
+      "general-zhao"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@1536",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ 76Darhk (Toph/Badgermole) vs Nkogo (Avatar Aang/Guru Pathik) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 1536,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "76darhk",
+        "handle": "76Darhk",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "nkogo",
+        "handle": "Nkogo",
+        "characters": [
+          "avatar-aang"
+        ],
+        "support": "guru-pathik",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "avatar-aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "badgermole",
+      "guru-pathik"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@1997",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ moldynugget (Kyoshi/Kelsang) vs Boaz070 (Azula/Ursa) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 1997,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "moldynugget",
+        "handle": "moldynugget",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "boaz070",
+        "handle": "Boaz070",
+        "characters": [
+          "azula"
+        ],
+        "support": "ursa",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "ursa"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@2415",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Heartless (Aang/Appa) vs Hatemani (Zuko/Ran and Shaw) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 2415,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "heartless",
+        "handle": "Heartless",
+        "characters": [
+          "aang"
+        ],
+        "support": "appa",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "hatemani",
+        "handle": "Hatemani",
+        "characters": [
+          "zuko"
+        ],
+        "support": "ran-and-shaw",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "appa",
+      "ran-and-shaw"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@3052",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Inahk (Kyoshi/Yun) vs Guessing__Game (Ozai/General Zhao) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 3052,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "inahk",
+        "handle": "Inahk",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "yun",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "guessing-game",
+        "handle": "Guessing__Game",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "yun",
+      "general-zhao"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@3537",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Ulrisse (Azula/Joo Dee) vs Elfry (Nightmare Korra/Dark Spirit) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 3537,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "ulrisse",
+        "handle": "Ulrisse",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "elfry",
+        "handle": "Elfry",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-spirit",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "joo-dee",
+      "dark-spirit"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@3903",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ kroutis (Toph/Badgermole) vs Nkogo (Avatar Aang/Guru Pathik) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 3903,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "kroutis",
+        "handle": "kroutis",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "nkogo",
+        "handle": "Nkogo",
+        "characters": [
+          "avatar-aang"
+        ],
+        "support": "guru-pathik",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "avatar-aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "badgermole",
+      "guru-pathik"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@4562",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Kfujr (Sokka/Suki) vs Pepe Uehara (Toph/Badgermole) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 4562,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "kfujr",
+        "handle": "Kfujr",
+        "characters": [
+          "sokka"
+        ],
+        "support": "suki",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "pepe-uehara",
+        "handle": "Pepe Uehara",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "suki",
+      "badgermole"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@5239",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ moldynugget (Kyoshi/Kelsang) vs Jundo (Kyoshi/Rangi) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 5239,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "moldynugget",
+        "handle": "moldynugget",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "jundo",
+        "handle": "Jundo",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "rangi"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@541",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Persi (Azula/Lo and Li) vs Joko (Toph/The Boulder) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 541,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "persi",
+        "handle": "Persi",
+        "characters": [
+          "azula"
+        ],
+        "support": "lo-and-li",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "joko",
+        "handle": "Joko",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "lo-and-li",
+      "the-boulder"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@5859",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Adisan (Zuko/June) vs Guessing__Game (Ozai/General Zhao) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 5859,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "adisan",
+        "handle": "Adisan",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "guessing-game",
+        "handle": "Guessing__Game",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "june",
+      "general-zhao"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@6375",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Inahk (Kyoshi/Yun) vs 1600Axthon (Korra/Naga) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 6375,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "inahk",
+        "handle": "Inahk",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "yun",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "1600axthon",
+        "handle": "1600Axthon",
+        "characters": [
+          "korra"
+        ],
+        "support": "naga",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "yun",
+      "naga"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@6693",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Kfujr (Sokka/Suki) vs Hatemani (Zuko/Mai) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 6693,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "kfujr",
+        "handle": "Kfujr",
+        "characters": [
+          "sokka"
+        ],
+        "support": "suki",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "hatemani",
+        "handle": "Hatemani",
+        "characters": [
+          "zuko"
+        ],
+        "support": "mai",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "suki",
+      "mai"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@7194",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Inahk (Kyoshi/Yun) vs Guessing__Game (Ozai/General Zhao) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 7194,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "inahk",
+        "handle": "Inahk",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "yun",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "guessing-game",
+        "handle": "Guessing__Game",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "yun",
+      "general-zhao"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@7530",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Hatemani (Zuko/Mai) vs Jundo (Kyoshi/Rangi) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 7530,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "hatemani",
+        "handle": "Hatemani",
+        "characters": [
+          "zuko"
+        ],
+        "support": "mai",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "jundo",
+        "handle": "Jundo",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "mai",
+      "rangi"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@8116",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Adisan (Zuko/June) vs moldynugget (Kyoshi/Kelsang) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 8116,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "adisan",
+        "handle": "Adisan",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "moldynugget",
+        "handle": "moldynugget",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "june",
+      "kelsang"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@8714",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Guessing__Game (Ozai/General Zhao) vs Jundo (Kyoshi/Rangi) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 8714,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "guessing-game",
+        "handle": "Guessing__Game",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "jundo",
+        "handle": "Jundo",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "general-zhao",
+      "rangi"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@9300",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Adisan (Zuko/June) vs Guessing__Game (Ozai/General Zhao) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 9300,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "adisan",
+        "handle": "Adisan",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "guessing-game",
+        "handle": "Guessing__Game",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "june",
+      "general-zhao"
+    ]
+  },
+  {
+    "id": "IlDHNVty54I@9639",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ moldynugget (Kyoshi/Kelsang) vs Adisan (Zuko/June) ▰ ParagOnline EMEA Tournament",
+    "date": "2026-12-07",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "IlDHNVty54I",
+    "startSeconds": 9639,
+    "event": "ParagOnline EMEA Tournament",
+    "sides": [
+      {
+        "player": "moldynugget",
+        "handle": "moldynugget",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "adisan",
+        "handle": "Adisan",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "june"
+    ]
+  },
+  {
     "id": "DMQalpBZ2u0",
     "channel": "replayTheater",
     "intake": "replayTheater",
@@ -65,7 +1265,7 @@
     "date": "2026-12-06",
     "publishedAt": "2026-12-06T17:00:44Z",
     "durationSec": 4658,
-    "viewCount": 504,
+    "viewCount": 543,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -123,7 +1323,7 @@
     "date": "2026-12-05",
     "publishedAt": "2026-12-05T19:44:19Z",
     "durationSec": 958,
-    "viewCount": 21,
+    "viewCount": 22,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -895,7 +2095,7 @@
     "date": "2026-12-03",
     "publishedAt": "2026-12-03T21:00:15Z",
     "durationSec": 3640,
-    "viewCount": 1973,
+    "viewCount": 1996,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -6526,7 +7726,7 @@
     "date": "2026-11-27",
     "publishedAt": "2026-11-27T14:00:25Z",
     "durationSec": 5026,
-    "viewCount": 303,
+    "viewCount": 305,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -6700,7 +7900,7 @@
     "date": "2026-11-26",
     "publishedAt": "2026-11-26T17:30:06Z",
     "durationSec": 1054,
-    "viewCount": 358,
+    "viewCount": 359,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -6874,7 +8074,7 @@
     "date": "2026-11-25",
     "publishedAt": "2026-11-25T14:00:10Z",
     "durationSec": 3260,
-    "viewCount": 470,
+    "viewCount": 471,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -8696,7 +9896,7 @@
     "date": "2026-11-22",
     "publishedAt": "2026-11-22T17:09:59Z",
     "durationSec": 1364,
-    "viewCount": 3184,
+    "viewCount": 3208,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -9114,7 +10314,7 @@
     "date": "2026-11-21",
     "publishedAt": "2026-11-21T19:00:40Z",
     "durationSec": 4537,
-    "viewCount": 302,
+    "viewCount": 307,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -9992,7 +11192,7 @@
     "date": "2026-11-18",
     "publishedAt": "2026-11-18T22:08:47Z",
     "durationSec": 613,
-    "viewCount": 71,
+    "viewCount": 72,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -11462,7 +12662,7 @@
     "date": "2026-11-15",
     "publishedAt": "2026-11-15T16:51:29Z",
     "durationSec": 4438,
-    "viewCount": 4709,
+    "viewCount": 4723,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -16554,7 +17754,7 @@
     "date": "2026-11-08",
     "publishedAt": "2026-11-08T16:59:41Z",
     "durationSec": 4377,
-    "viewCount": 4221,
+    "viewCount": 4252,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -18530,7 +19730,7 @@
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T17:00:18Z",
     "durationSec": 1479,
-    "viewCount": 504,
+    "viewCount": 505,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -24091,7 +25291,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T19:19:57Z",
     "durationSec": 3209,
-    "viewCount": 2425,
+    "viewCount": 2431,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -24149,7 +25349,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T20:06:39Z",
     "durationSec": 7279,
-    "viewCount": 1283,
+    "viewCount": 1294,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -25706,7 +26906,7 @@
     "date": "2026-10-26",
     "publishedAt": "2026-10-26T07:41:31Z",
     "durationSec": 1830,
-    "viewCount": 3457,
+    "viewCount": 3459,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -28453,7 +29653,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T20:38:49Z",
     "durationSec": 293,
-    "viewCount": 528,
+    "viewCount": 536,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -28626,7 +29826,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T01:00:27Z",
     "durationSec": 708,
-    "viewCount": 1545,
+    "viewCount": 1560,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -29870,7 +31070,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T06:00:03Z",
     "durationSec": 472,
-    "viewCount": 5335,
+    "viewCount": 5363,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -30922,7 +32122,7 @@
     "date": "2026-10-24",
     "publishedAt": "2026-10-24T20:19:53Z",
     "durationSec": 619,
-    "viewCount": 704,
+    "viewCount": 712,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -31142,7 +32342,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T03:30:30Z",
     "durationSec": 322,
-    "viewCount": 384,
+    "viewCount": 386,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -31194,7 +32394,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T00:00:18Z",
     "durationSec": 327,
-    "viewCount": 686,
+    "viewCount": 687,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -31246,7 +32446,7 @@
     "date": "2026-10-21",
     "publishedAt": "2026-10-21T20:26:10Z",
     "durationSec": 273,
-    "viewCount": 1107,
+    "viewCount": 1114,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -31298,7 +32498,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T20:31:18Z",
     "durationSec": 323,
-    "viewCount": 313,
+    "viewCount": 314,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -31350,7 +32550,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:21:43Z",
     "durationSec": 599,
-    "viewCount": 1954,
+    "viewCount": 1960,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -32362,7 +33562,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:13:32Z",
     "durationSec": 298,
-    "viewCount": 748,
+    "viewCount": 750,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -34991,7 +36191,7 @@
     "date": "2026-10-18",
     "publishedAt": "2026-10-18T16:05:43Z",
     "durationSec": 3755,
-    "viewCount": 2018,
+    "viewCount": 2019,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -38961,7 +40161,7 @@
     "date": "2026-10-14",
     "publishedAt": "2026-10-14T02:30:24Z",
     "durationSec": 1878,
-    "viewCount": 2502,
+    "viewCount": 2503,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -42271,7 +43471,7 @@
     "date": "2026-10-08",
     "publishedAt": "2026-10-08T22:00:34Z",
     "durationSec": 3298,
-    "viewCount": 282,
+    "viewCount": 283,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -42484,7 +43684,7 @@
     "date": "2026-10-07",
     "publishedAt": "2026-10-07T22:21:45Z",
     "durationSec": 1759,
-    "viewCount": 1502,
+    "viewCount": 1503,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -45713,7 +46913,7 @@
     "date": "2026-10-01",
     "publishedAt": "2026-10-01T15:00:37Z",
     "durationSec": 4153,
-    "viewCount": 125,
+    "viewCount": 127,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -47200,7 +48400,7 @@
     "date": "2026-09-30",
     "publishedAt": "2026-09-30T18:13:23Z",
     "durationSec": 1972,
-    "viewCount": 107,
+    "viewCount": 108,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -47587,7 +48787,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-10-01T13:00:39Z",
     "durationSec": 3683,
-    "viewCount": 204,
+    "viewCount": 206,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -47639,7 +48839,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T01:30:34Z",
     "durationSec": 696,
-    "viewCount": 1656,
+    "viewCount": 1661,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -47691,7 +48891,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T13:45:16Z",
     "durationSec": 602,
-    "viewCount": 4391,
+    "viewCount": 4396,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -47963,7 +49163,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T15:00:05Z",
     "durationSec": 506,
-    "viewCount": 796,
+    "viewCount": 802,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -49455,7 +50655,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T19:00:36Z",
     "durationSec": 586,
-    "viewCount": 917,
+    "viewCount": 921,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -50105,7 +51305,7 @@
     "date": "2026-09-25",
     "publishedAt": "2026-09-25T23:08:27Z",
     "durationSec": 1275,
-    "viewCount": 30288,
+    "viewCount": 30332,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -52123,7 +53323,7 @@
     "date": "2026-09-22",
     "publishedAt": "2026-09-22T02:45:27Z",
     "durationSec": 297,
-    "viewCount": 1262,
+    "viewCount": 1277,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -52394,7 +53594,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T15:27:36Z",
     "durationSec": 606,
-    "viewCount": 960,
+    "viewCount": 967,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -52614,7 +53814,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T20:00:35Z",
     "durationSec": 1317,
-    "viewCount": 4959,
+    "viewCount": 4962,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -53910,7 +55110,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T15:34:11Z",
     "durationSec": 2030,
-    "viewCount": 6251,
+    "viewCount": 6259,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -53968,7 +55168,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T03:00:32Z",
     "durationSec": 555,
-    "viewCount": 2069,
+    "viewCount": 2071,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -54020,7 +55220,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T23:45:15Z",
     "durationSec": 580,
-    "viewCount": 351,
+    "viewCount": 353,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55270,7 +56470,7 @@
     "date": "2026-09-19",
     "publishedAt": "2026-09-19T14:45:21Z",
     "durationSec": 1058,
-    "viewCount": 6947,
+    "viewCount": 6950,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -56684,7 +57884,7 @@
     "date": "2026-09-16",
     "publishedAt": "2026-09-16T12:30:26Z",
     "durationSec": 1736,
-    "viewCount": 2444,
+    "viewCount": 2445,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -59597,7 +60797,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:07:20Z",
     "durationSec": 400,
-    "viewCount": 72,
+    "viewCount": 73,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -59703,7 +60903,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:31:11Z",
     "durationSec": 411,
-    "viewCount": 183,
+    "viewCount": 186,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -59807,7 +61007,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T06:01:36Z",
     "durationSec": 2019,
-    "viewCount": 4482,
+    "viewCount": 4483,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -60021,7 +61221,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:05:27Z",
     "durationSec": 418,
-    "viewCount": 456,
+    "viewCount": 458,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -60287,7 +61487,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:08:00Z",
     "durationSec": 516,
-    "viewCount": 945,
+    "viewCount": 950,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -60553,7 +61753,7 @@
     "date": "2026-09-11",
     "publishedAt": "2026-09-11T01:26:25Z",
     "durationSec": 379,
-    "viewCount": 1070,
+    "viewCount": 1074,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -60605,7 +61805,7 @@
     "date": "2026-09-11",
     "publishedAt": "2026-09-11T15:00:10Z",
     "durationSec": 491,
-    "viewCount": 2243,
+    "viewCount": 2246,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -62561,7 +63761,7 @@
     "date": "2026-09-06",
     "publishedAt": "2026-09-06T15:10:50Z",
     "durationSec": 731,
-    "viewCount": 6732,
+    "viewCount": 6734,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -62671,7 +63871,7 @@
     "date": "2026-09-06",
     "publishedAt": "2026-09-06T13:12:05Z",
     "durationSec": 3112,
-    "viewCount": 8990,
+    "viewCount": 9004,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -62845,7 +64045,7 @@
     "date": "2026-09-05",
     "publishedAt": "2026-09-05T19:28:21Z",
     "durationSec": 377,
-    "viewCount": 2644,
+    "viewCount": 2647,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -64953,7 +66153,7 @@
     "date": "2026-09-04",
     "publishedAt": "2026-09-04T14:53:14Z",
     "durationSec": 869,
-    "viewCount": 68,
+    "viewCount": 69,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -65114,7 +66314,7 @@
     "date": "2026-09-04",
     "publishedAt": "2026-09-04T14:32:25Z",
     "durationSec": 3806,
-    "viewCount": 5256,
+    "viewCount": 5259,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -67106,7 +68306,7 @@
     "date": "2026-08-29",
     "publishedAt": "2026-08-29T03:00:19Z",
     "durationSec": 618,
-    "viewCount": 4420,
+    "viewCount": 4423,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -67158,7 +68358,7 @@
     "date": "2026-08-29",
     "publishedAt": "2026-08-29T16:43:56Z",
     "durationSec": 789,
-    "viewCount": 11519,
+    "viewCount": 11521,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -67274,7 +68474,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T14:06:01Z",
     "durationSec": 545,
-    "viewCount": 2210,
+    "viewCount": 2213,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -67326,7 +68526,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T23:00:27Z",
     "durationSec": 525,
-    "viewCount": 2140,
+    "viewCount": 2143,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -67378,7 +68578,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T19:12:39Z",
     "durationSec": 2380,
-    "viewCount": 9587,
+    "viewCount": 9588,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -67430,7 +68630,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T19:00:14Z",
     "durationSec": 355,
-    "viewCount": 5143,
+    "viewCount": 5144,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -68920,7 +70120,7 @@
     "date": "2026-08-27",
     "publishedAt": "2026-08-27T19:54:18Z",
     "durationSec": 2469,
-    "viewCount": 18858,
+    "viewCount": 18873,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69146,7 +70346,7 @@
     "date": "2026-08-26",
     "publishedAt": "2026-08-26T00:00:13Z",
     "durationSec": 561,
-    "viewCount": 5357,
+    "viewCount": 5359,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69198,7 +70398,7 @@
     "date": "2026-08-25",
     "publishedAt": "2026-08-25T15:00:03Z",
     "durationSec": 361,
-    "viewCount": 2824,
+    "viewCount": 2826,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69250,7 +70450,7 @@
     "date": "2026-08-25",
     "publishedAt": "2026-08-25T02:00:19Z",
     "durationSec": 384,
-    "viewCount": 648,
+    "viewCount": 650,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70702,7 +71902,7 @@
     "date": "2026-08-24",
     "publishedAt": "2026-08-24T15:00:26Z",
     "durationSec": 676,
-    "viewCount": 1424,
+    "viewCount": 1425,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70754,7 +71954,7 @@
     "date": "2026-08-24",
     "publishedAt": "2026-09-18T14:00:03Z",
     "durationSec": 500,
-    "viewCount": 64,
+    "viewCount": 65,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -71772,7 +72972,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-09-12T22:00:11Z",
     "durationSec": 4206,
-    "viewCount": 535,
+    "viewCount": 538,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72194,7 +73394,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T15:00:09Z",
     "durationSec": 288,
-    "viewCount": 701,
+    "viewCount": 702,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72402,7 +73602,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T00:52:39Z",
     "durationSec": 2641,
-    "viewCount": 13203,
+    "viewCount": 13208,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72616,7 +73816,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T02:00:03Z",
     "durationSec": 602,
-    "viewCount": 6244,
+    "viewCount": 6246,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72832,7 +74032,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T18:31:41Z",
     "durationSec": 1079,
-    "viewCount": 3100,
+    "viewCount": 3103,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72948,7 +74148,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T18:36:13Z",
     "durationSec": 2180,
-    "viewCount": 4948,
+    "viewCount": 4952,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -73534,7 +74734,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T21:00:05Z",
     "durationSec": 495,
-    "viewCount": 3523,
+    "viewCount": 3524,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -74060,7 +75260,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-08-31T19:00:10Z",
     "durationSec": 2469,
-    "viewCount": 6545,
+    "viewCount": 6546,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -74112,7 +75312,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-09-02T15:00:16Z",
     "durationSec": 385,
-    "viewCount": 658,
+    "viewCount": 661,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -74326,7 +75526,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-08-20T15:00:10Z",
     "durationSec": 546,
-    "viewCount": 2235,
+    "viewCount": 2236,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -74430,7 +75630,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-09-02T17:00:12Z",
     "durationSec": 604,
-    "viewCount": 299,
+    "viewCount": 301,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -75766,7 +76966,7 @@
     "date": "2026-08-16",
     "publishedAt": "2026-08-16T14:49:23Z",
     "durationSec": 220,
-    "viewCount": 80,
+    "viewCount": 82,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76298,7 +77498,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T03:00:34Z",
     "durationSec": 580,
-    "viewCount": 334,
+    "viewCount": 335,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76402,7 +77602,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T15:00:14Z",
     "durationSec": 351,
-    "viewCount": 1990,
+    "viewCount": 1991,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76454,7 +77654,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T17:33:56Z",
     "durationSec": 1873,
-    "viewCount": 2529,
+    "viewCount": 2530,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76512,7 +77712,7 @@
     "date": "2026-08-14",
     "publishedAt": "2026-08-14T12:00:38Z",
     "durationSec": 592,
-    "viewCount": 6809,
+    "viewCount": 6810,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76674,7 +77874,7 @@
     "date": "2026-08-14",
     "publishedAt": "2026-08-14T22:00:24Z",
     "durationSec": 516,
-    "viewCount": 521,
+    "viewCount": 522,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76888,7 +78088,7 @@
     "date": "2026-08-13",
     "publishedAt": "2026-08-13T12:00:37Z",
     "durationSec": 326,
-    "viewCount": 173,
+    "viewCount": 175,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -77358,7 +78558,7 @@
     "date": "2026-08-13",
     "publishedAt": "2026-08-13T15:00:03Z",
     "durationSec": 308,
-    "viewCount": 270,
+    "viewCount": 272,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -77566,7 +78766,7 @@
     "date": "2026-08-13",
     "publishedAt": "2026-08-13T19:40:20Z",
     "durationSec": 1630,
-    "viewCount": 507,
+    "viewCount": 508,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -77740,7 +78940,7 @@
     "date": "2026-08-12",
     "publishedAt": "2026-08-12T07:51:26Z",
     "durationSec": 2027,
-    "viewCount": 10513,
+    "viewCount": 10514,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78064,7 +79264,7 @@
     "date": "2026-08-11",
     "publishedAt": "2026-08-11T00:37:29Z",
     "durationSec": 2001,
-    "viewCount": 4601,
+    "viewCount": 4603,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78180,7 +79380,7 @@
     "date": "2026-08-09",
     "publishedAt": "2026-08-09T12:00:25Z",
     "durationSec": 398,
-    "viewCount": 412,
+    "viewCount": 414,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78344,7 +79544,7 @@
     "date": "2026-08-09",
     "publishedAt": "2026-08-09T02:45:18Z",
     "durationSec": 1160,
-    "viewCount": 139,
+    "viewCount": 140,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78396,7 +79596,7 @@
     "date": "2026-08-09",
     "publishedAt": "2026-08-09T05:00:09Z",
     "durationSec": 515,
-    "viewCount": 5114,
+    "viewCount": 5116,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78564,7 +79764,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T23:00:11Z",
     "durationSec": 790,
-    "viewCount": 2060,
+    "viewCount": 2062,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78720,7 +79920,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T05:00:18Z",
     "durationSec": 633,
-    "viewCount": 1730,
+    "viewCount": 1731,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78772,7 +79972,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T17:00:14Z",
     "durationSec": 387,
-    "viewCount": 1111,
+    "viewCount": 1114,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78824,7 +80024,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T20:12:21Z",
     "durationSec": 2357,
-    "viewCount": 10649,
+    "viewCount": 10652,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79038,7 +80238,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T23:00:27Z",
     "durationSec": 470,
-    "viewCount": 5668,
+    "viewCount": 5671,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79090,7 +80290,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T18:06:48Z",
     "durationSec": 4067,
-    "viewCount": 10685,
+    "viewCount": 10700,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79148,7 +80348,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T07:40:48Z",
     "durationSec": 2539,
-    "viewCount": 4437,
+    "viewCount": 4438,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79206,7 +80406,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T11:00:16Z",
     "durationSec": 468,
-    "viewCount": 891,
+    "viewCount": 892,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79426,7 +80626,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T18:12:57Z",
     "durationSec": 1562,
-    "viewCount": 96,
+    "viewCount": 97,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79478,7 +80678,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T11:00:20Z",
     "durationSec": 900,
-    "viewCount": 3816,
+    "viewCount": 3826,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79634,7 +80834,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T21:56:36Z",
     "durationSec": 378,
-    "viewCount": 255,
+    "viewCount": 257,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -79686,7 +80886,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T16:48:18Z",
     "durationSec": 1875,
-    "viewCount": 270,
+    "viewCount": 271,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -79738,7 +80938,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T04:12:55Z",
     "durationSec": 2637,
-    "viewCount": 9967,
+    "viewCount": 9968,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -80068,7 +81268,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T18:47:56Z",
     "durationSec": 769,
-    "viewCount": 9513,
+    "viewCount": 9521,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -80120,7 +81320,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T23:57:23Z",
     "durationSec": 2592,
-    "viewCount": 1531,
+    "viewCount": 1536,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -80236,7 +81436,7 @@
     "date": "2026-08-03",
     "publishedAt": "2026-08-03T16:27:44Z",
     "durationSec": 1391,
-    "viewCount": 368,
+    "viewCount": 370,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -80346,7 +81546,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T17:48:48Z",
     "durationSec": 3750,
-    "viewCount": 3434,
+    "viewCount": 3435,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -80514,7 +81714,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T02:53:14Z",
     "durationSec": 4421,
-    "viewCount": 687,
+    "viewCount": 688,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -80566,7 +81766,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T12:00:37Z",
     "durationSec": 1264,
-    "viewCount": 1185,
+    "viewCount": 1186,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -80786,7 +81986,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T01:00:17Z",
     "durationSec": 647,
-    "viewCount": 408,
+    "viewCount": 409,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -80890,7 +82090,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T19:00:32Z",
     "durationSec": 413,
-    "viewCount": 523,
+    "viewCount": 524,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -81046,7 +82246,7 @@
     "date": "2026-07-31",
     "publishedAt": "2026-07-31T16:27:58Z",
     "durationSec": 914,
-    "viewCount": 5497,
+    "viewCount": 5522,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -81370,7 +82570,7 @@
     "date": "2026-07-30",
     "publishedAt": "2026-07-30T12:00:25Z",
     "durationSec": 280,
-    "viewCount": 648,
+    "viewCount": 659,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -82231,7 +83431,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T06:24:45Z",
     "durationSec": 1693,
-    "viewCount": 27497,
+    "viewCount": 27503,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -82289,7 +83489,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T19:12:27Z",
     "durationSec": 701,
-    "viewCount": 8397,
+    "viewCount": 8406,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -82457,7 +83657,7 @@
     "date": "2026-07-28",
     "publishedAt": "2026-07-28T16:50:29Z",
     "durationSec": 789,
-    "viewCount": 3530,
+    "viewCount": 3537,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -83466,7 +84666,7 @@
     "date": "2026-07-27",
     "publishedAt": "2026-07-27T23:55:49Z",
     "durationSec": 567,
-    "viewCount": 954,
+    "viewCount": 955,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -83673,7 +84873,7 @@
     "date": "2026-07-26",
     "publishedAt": "2026-07-26T15:26:24Z",
     "durationSec": 1046,
-    "viewCount": 13140,
+    "viewCount": 13142,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -85229,7 +86429,7 @@
     "date": "2026-07-25",
     "publishedAt": "2026-07-25T15:28:12Z",
     "durationSec": 978,
-    "viewCount": 7873,
+    "viewCount": 7875,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -85339,7 +86539,7 @@
     "date": "2026-07-24",
     "publishedAt": "2026-07-24T15:49:31Z",
     "durationSec": 3355,
-    "viewCount": 9548,
+    "viewCount": 9551,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [

@@ -494,6 +494,93 @@
     "durationSec": 2130
   },
   {
+    "id": "IlDHNVty54I@3052",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Inahk (Kyoshi/Yun) vs Guessing__Game (Ozai/General Zhao) ▰ ParagOnline EMEA Tournament",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "handles": [
+      "Inahk",
+      "Guessing__Game"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "guessing-game",
+          "inahk"
+        ],
+        "characters": [
+          "kyoshi",
+          "ozai"
+        ],
+        "playedOn": "2026-12-07"
+      },
+      "ids": [
+        "IlDHNVty54I@3052",
+        "IlDHNVty54I@7194"
+      ]
+    }
+  },
+  {
+    "id": "IlDHNVty54I@5859",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Adisan (Zuko/June) vs Guessing__Game (Ozai/General Zhao) ▰ ParagOnline EMEA Tournament",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "handles": [
+      "Adisan",
+      "Guessing__Game"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "adisan",
+          "guessing-game"
+        ],
+        "characters": [
+          "ozai",
+          "zuko"
+        ],
+        "playedOn": "2026-12-07"
+      },
+      "ids": [
+        "IlDHNVty54I@5859",
+        "IlDHNVty54I@9300"
+      ]
+    }
+  },
+  {
+    "id": "IlDHNVty54I@8116",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Adisan (Zuko/June) vs moldynugget (Kyoshi/Kelsang) ▰ ParagOnline EMEA Tournament",
+    "publishedAt": "2026-12-07T16:46:51Z",
+    "durationSec": 10106,
+    "handles": [
+      "Adisan",
+      "moldynugget"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "adisan",
+          "moldynugget"
+        ],
+        "characters": [
+          "kyoshi",
+          "zuko"
+        ],
+        "playedOn": "2026-12-07"
+      },
+      "ids": [
+        "IlDHNVty54I@8116",
+        "IlDHNVty54I@9639"
+      ]
+    }
+  },
+  {
     "id": "hif2X4bGRn4@4381",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",

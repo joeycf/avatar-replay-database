@@ -318,7 +318,12 @@
   },
   {
     "id": "boaz070",
-    "handle": "boaz070"
+    "handle": "boaz070",
+    "extra": {
+      "aliases": [
+        "Boaz070"
+      ]
+    }
   },
   {
     "id": "bob1299",
@@ -1247,6 +1252,10 @@
     "handle": "JOE MAMA"
   },
   {
+    "id": "joko",
+    "handle": "Joko"
+  },
+  {
     "id": "jonconboi",
     "handle": "JonConBoi"
   },
@@ -1864,6 +1873,10 @@
   {
     "id": "nine",
     "handle": "NiNe"
+  },
+  {
+    "id": "nkogo",
+    "handle": "Nkogo"
   },
   {
     "id": "nolbie",
@@ -2801,6 +2814,10 @@
   {
     "id": "tyrantmk",
     "handle": "TyrantMK"
+  },
+  {
+    "id": "ulrisse",
+    "handle": "Ulrisse"
   },
   {
     "id": "unijorse",
