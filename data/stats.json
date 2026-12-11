@@ -1,6 +1,6 @@
 {
   "totals": {
-    "replays": 1501,
+    "replays": 1502,
     "characters": 12,
     "players": 715,
     "byPatch": {
@@ -10,22 +10,22 @@
       "2026-09-02": 403,
       "2026-10-07": 335,
       "2026-10-28": 202,
-      "2026-11-05": 206
+      "2026-11-05": 207
     },
     "supports": 36,
-    "sidesWithSupport": 2211
+    "sidesWithSupport": 2213
   },
   "characterUsage": {
+    "azula": 309,
+    "sokka": 160,
     "kyoshi": 342,
     "toph": 430,
     "katara": 272,
     "ozai": 247,
     "avatar-aang": 56,
-    "azula": 308,
     "aang": 200,
     "zuko": 196,
     "nightmare-korra": 128,
-    "sokka": 159,
     "korra": 337,
     "zaheer": 338
   },
@@ -113,21 +113,27 @@
       "avatar-aang": 7
     },
     "2026-11-05": {
+      "azula": 26,
+      "sokka": 30,
       "kyoshi": 67,
       "toph": 68,
       "katara": 15,
       "ozai": 42,
       "avatar-aang": 4,
-      "azula": 25,
       "aang": 30,
       "zuko": 41,
       "nightmare-korra": 23,
-      "sokka": 29,
       "korra": 19,
       "zaheer": 50
     }
   },
   "playerCharacters": {
+    "boaz070": {
+      "azula": 4
+    },
+    "kfujr": {
+      "sokka": 4
+    },
     "jundo": {
       "kyoshi": 29
     },
@@ -149,9 +155,6 @@
     "moldynugget": {
       "kyoshi": 20
     },
-    "boaz070": {
-      "azula": 3
-    },
     "heartless": {
       "aang": 7
     },
@@ -169,9 +172,6 @@
     },
     "kroutis": {
       "toph": 12
-    },
-    "kfujr": {
-      "sokka": 3
     },
     "pepe-uehara": {
       "toph": 5
@@ -2329,6 +2329,8 @@
     }
   },
   "supportUsage": {
+    "ursa": 93,
+    "suki": 25,
     "rangi": 142,
     "the-hippo": 111,
     "kanna": 92,
@@ -2336,13 +2338,11 @@
     "badgermole": 91,
     "guru-pathik": 10,
     "kelsang": 57,
-    "ursa": 92,
     "appa": 40,
     "ran-and-shaw": 24,
     "yun": 59,
     "joo-dee": 31,
     "dark-spirit": 57,
-    "suki": 24,
     "lo-and-li": 104,
     "the-boulder": 113,
     "june": 90,
