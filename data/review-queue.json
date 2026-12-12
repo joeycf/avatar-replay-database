@@ -581,6 +581,35 @@
     }
   },
   {
+    "id": "T_Hh-ajOymg@10921",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Ryuki (Aang/Momo) vs K7 Showoff (Zaheer/Ming-Hua) ▰ TNS Flow State #7",
+    "publishedAt": "2026-12-07T20:30:27Z",
+    "durationSec": 11798,
+    "handles": [
+      "Ryuki",
+      "K7 Showoff"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "k7-showoff",
+          "ryuki"
+        ],
+        "characters": [
+          "aang",
+          "zaheer"
+        ],
+        "playedOn": "2026-12-07"
+      },
+      "ids": [
+        "T_Hh-ajOymg@10921",
+        "T_Hh-ajOymg@6859"
+      ]
+    }
+  },
+  {
     "id": "hif2X4bGRn4@4381",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",

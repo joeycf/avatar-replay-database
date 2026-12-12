@@ -1,9 +1,9 @@
 {
   "game": "avatar",
   "name": "Avatar Legends: The Fighting Game",
-  "replays": 1502,
-  "players": 715,
+  "replays": 1525,
+  "players": 717,
   "characters": 12,
-  "updated": "2026-12-09",
+  "updated": "2026-12-11",
   "engine": "v0.19.0"
 }

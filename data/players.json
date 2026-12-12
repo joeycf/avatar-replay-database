@@ -57,6 +57,10 @@
     "handle": "adarsh"
   },
   {
+    "id": "adeveis-wingzero",
+    "handle": "Adeveis Wingzero"
+  },
+  {
     "id": "adisan",
     "handle": "Adisan"
   },
@@ -299,6 +303,10 @@
   {
     "id": "bitofaconundrum",
     "handle": "bitofaconundrum"
+  },
+  {
+    "id": "blaizzy",
+    "handle": "Blaizzy"
   },
   {
     "id": "blisterdark",
@@ -634,10 +642,10 @@
   },
   {
     "id": "deerskin",
-    "handle": "Deerskin",
+    "handle": "DeerSkin",
     "extra": {
       "aliases": [
-        "DeerSkin"
+        "Deerskin"
       ]
     }
   },
@@ -1169,10 +1177,10 @@
   },
   {
     "id": "infinite",
-    "handle": "Infinite",
+    "handle": "infinite",
     "extra": {
       "aliases": [
-        "infinite"
+        "Infinite"
       ]
     }
   },
