@@ -1,5 +1,662 @@
 [
   {
+    "id": "LMn61o1KgoM",
+    "channel": "an11Mo",
+    "intake": "an11Mo",
+    "title": "Avatar Legends | An11-_-MO (Aang/Gyatso) Vs. Croque-Monsieur (Ozai/Imperial Fire Bender) FT5",
+    "date": "2026-12-13",
+    "publishedAt": "2026-12-13T13:00:06Z",
+    "durationSec": 1178,
+    "viewCount": 77,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "sides": [
+      {
+        "player": "an11-mo",
+        "handle": "An11-_-MO",
+        "characters": [
+          "aang"
+        ],
+        "support": "gyatso",
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "aang"
+          ],
+          "slotOrder": "handle-outside",
+          "supportTier": "title",
+          "complete": true
+        }
+      },
+      {
+        "player": "croque-monsieur",
+        "handle": "Croque-Monsieur",
+        "characters": [
+          "ozai"
+        ],
+        "support": null,
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "ozai"
+          ],
+          "slotOrder": "handle-outside",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "gyatso",
+      null
+    ]
+  },
+  {
+    "id": "eusQPkuemac@1027",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ LiamGrayson (Ozai/Imperial Firebender) vs juno! (Katara/Kanna) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 1027,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "liamgrayson",
+        "handle": "LiamGrayson",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "juno",
+        "handle": "juno!",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "imperial-firebender",
+      "kanna"
+    ]
+  },
+  {
+    "id": "eusQPkuemac@1417",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Kitoro (Zaheer/P'Li) vs Squidy (Korra/Naga) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 1417,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "kitoro",
+        "handle": "Kitoro",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "p'li",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "squidy",
+        "handle": "Squidy",
+        "characters": [
+          "korra"
+        ],
+        "support": "naga",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "p'li",
+      "naga"
+    ]
+  },
+  {
+    "id": "eusQPkuemac@1993",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Roadery (Nightmare Korra/Dark Spirit) vs juno! (Katara/Kanna) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 1993,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "roadery",
+        "handle": "Roadery",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-spirit",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "juno",
+        "handle": "juno!",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "dark-spirit",
+      "kanna"
+    ]
+  },
+  {
+    "id": "eusQPkuemac@2547",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ TaylorNZ (Ozai/Firelord Sozin) vs LiamGrayson (Ozai/Imperial Firebender) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 2547,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "taylornz",
+        "handle": "TaylorNZ",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "liamgrayson",
+        "handle": "LiamGrayson",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "firelord-sozin",
+      "imperial-firebender"
+    ]
+  },
+  {
+    "id": "eusQPkuemac@3033",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Tommy (Azula/Joo Dee) vs Roadery (Nightmare Korra/Dark Spirit) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 3033,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "tommy",
+        "handle": "Tommy",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "roadery",
+        "handle": "Roadery",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-spirit",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "joo-dee",
+      "dark-spirit"
+    ]
+  },
+  {
+    "id": "eusQPkuemac@3566",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ juno! (Katara/Kanna) vs Kitoro (Zaheer/Ming-Hua) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 3566,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "juno",
+        "handle": "juno!",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kitoro",
+        "handle": "Kitoro",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ming-hua",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kanna",
+      "ming-hua"
+    ]
+  },
+  {
+    "id": "eusQPkuemac@4006",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Roadery (Nightmare Korra/Dark Spirit) vs Squidy (Korra/Naga) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 4006,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "roadery",
+        "handle": "Roadery",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-spirit",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "squidy",
+        "handle": "Squidy",
+        "characters": [
+          "korra"
+        ],
+        "support": "naga",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "dark-spirit",
+      "naga"
+    ]
+  },
+  {
+    "id": "eusQPkuemac@4357",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Roadery (Kyoshi/Rangi) vs juno! (Katara/Kanna) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 4357,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "roadery",
+        "handle": "Roadery",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "juno",
+        "handle": "juno!",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "rangi",
+      "kanna"
+    ]
+  },
+  {
+    "id": "eusQPkuemac@4897",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Roadery (Kyoshi/Rangi) vs Kitoro (Zaheer/Ghazan) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 4897,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "roadery",
+        "handle": "Roadery",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kitoro",
+        "handle": "Kitoro",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "rangi",
+      "ghazan"
+    ]
+  },
+  {
+    "id": "eusQPkuemac@639",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Motion (Korra/Naga) vs TaylorNZ (Ozai/Firelord Sozin) ▰ Soul Read #7",
+    "date": "2026-12-12",
+    "publishedAt": "2026-12-12T06:46:15Z",
+    "durationSec": 5635,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "eusQPkuemac",
+    "startSeconds": 639,
+    "event": "Soul Read #7",
+    "sides": [
+      {
+        "player": "motion",
+        "handle": "Motion",
+        "characters": [
+          "korra"
+        ],
+        "support": "naga",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "taylornz",
+        "handle": "TaylorNZ",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "naga",
+      "firelord-sozin"
+    ]
+  },
+  {
     "id": "QUucCOUJW-k",
     "channel": "an11Mo",
     "intake": "an11Mo",
@@ -7,7 +664,7 @@
     "date": "2026-12-11",
     "publishedAt": "2026-12-11T11:00:26Z",
     "durationSec": 1311,
-    "viewCount": 179,
+    "viewCount": 201,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -2701,7 +3358,7 @@
     "date": "2026-12-06",
     "publishedAt": "2026-12-06T17:00:44Z",
     "durationSec": 4658,
-    "viewCount": 623,
+    "viewCount": 631,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -3531,7 +4188,7 @@
     "date": "2026-12-03",
     "publishedAt": "2026-12-03T21:00:15Z",
     "durationSec": 3640,
-    "viewCount": 2062,
+    "viewCount": 2078,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -9162,7 +9819,7 @@
     "date": "2026-11-27",
     "publishedAt": "2026-11-27T14:00:25Z",
     "durationSec": 5026,
-    "viewCount": 312,
+    "viewCount": 313,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -9510,7 +10167,7 @@
     "date": "2026-11-25",
     "publishedAt": "2026-11-25T14:00:10Z",
     "durationSec": 3260,
-    "viewCount": 474,
+    "viewCount": 476,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -11332,7 +11989,7 @@
     "date": "2026-11-22",
     "publishedAt": "2026-11-22T17:09:59Z",
     "durationSec": 1364,
-    "viewCount": 3295,
+    "viewCount": 3330,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -12628,7 +13285,7 @@
     "date": "2026-11-18",
     "publishedAt": "2026-11-18T22:08:47Z",
     "durationSec": 613,
-    "viewCount": 76,
+    "viewCount": 78,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -13398,7 +14055,7 @@
     "date": "2026-11-16",
     "publishedAt": "2026-11-16T23:18:10Z",
     "durationSec": 362,
-    "viewCount": 7,
+    "viewCount": 8,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -13554,7 +14211,7 @@
     "date": "2026-11-16",
     "publishedAt": "2026-11-16T23:17:31Z",
     "durationSec": 431,
-    "viewCount": 1,
+    "viewCount": 2,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -13658,7 +14315,7 @@
     "date": "2026-11-16",
     "publishedAt": "2026-11-16T23:18:00Z",
     "durationSec": 315,
-    "viewCount": 3,
+    "viewCount": 4,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -13710,7 +14367,7 @@
     "date": "2026-11-16",
     "publishedAt": "2026-11-16T23:17:12Z",
     "durationSec": 359,
-    "viewCount": 3,
+    "viewCount": 4,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -14098,7 +14755,7 @@
     "date": "2026-11-15",
     "publishedAt": "2026-11-15T16:51:29Z",
     "durationSec": 4438,
-    "viewCount": 4791,
+    "viewCount": 4820,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -19190,7 +19847,7 @@
     "date": "2026-11-08",
     "publishedAt": "2026-11-08T16:59:41Z",
     "durationSec": 4377,
-    "viewCount": 4309,
+    "viewCount": 4318,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -25593,7 +26250,7 @@
     "date": "2026-10-29",
     "publishedAt": "2026-10-29T02:19:41Z",
     "durationSec": 516,
-    "viewCount": 855,
+    "viewCount": 862,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -26727,7 +27384,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T19:19:57Z",
     "durationSec": 3209,
-    "viewCount": 2446,
+    "viewCount": 2447,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -26785,7 +27442,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T20:06:39Z",
     "durationSec": 7279,
-    "viewCount": 1316,
+    "viewCount": 1318,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -31262,7 +31919,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T01:00:27Z",
     "durationSec": 708,
-    "viewCount": 1586,
+    "viewCount": 1588,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -32506,7 +33163,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T06:00:03Z",
     "durationSec": 472,
-    "viewCount": 5474,
+    "viewCount": 5487,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -33558,7 +34215,7 @@
     "date": "2026-10-24",
     "publishedAt": "2026-10-24T20:19:53Z",
     "durationSec": 619,
-    "viewCount": 730,
+    "viewCount": 729,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -33778,7 +34435,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T03:30:30Z",
     "durationSec": 322,
-    "viewCount": 395,
+    "viewCount": 396,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -33934,7 +34591,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T20:31:18Z",
     "durationSec": 323,
-    "viewCount": 319,
+    "viewCount": 320,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -33986,7 +34643,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:21:43Z",
     "durationSec": 599,
-    "viewCount": 1975,
+    "viewCount": 1976,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -34998,7 +35655,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:13:32Z",
     "durationSec": 298,
-    "viewCount": 758,
+    "viewCount": 764,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -37627,7 +38284,7 @@
     "date": "2026-10-18",
     "publishedAt": "2026-10-18T16:05:43Z",
     "durationSec": 3755,
-    "viewCount": 2025,
+    "viewCount": 2028,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -44025,7 +44682,7 @@
     "date": "2026-10-10",
     "publishedAt": "2026-10-10T19:28:34Z",
     "durationSec": 639,
-    "viewCount": 29,
+    "viewCount": 31,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -44849,7 +45506,7 @@
     "date": "2026-10-08",
     "publishedAt": "2026-10-08T15:30:07Z",
     "durationSec": 6530,
-    "viewCount": 766,
+    "viewCount": 767,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -47479,7 +48136,7 @@
     "date": "2026-10-04",
     "publishedAt": "2026-10-04T16:04:52Z",
     "durationSec": 1500,
-    "viewCount": 3440,
+    "viewCount": 3443,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -50107,7 +50764,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T13:00:21Z",
     "durationSec": 13024,
-    "viewCount": 2713,
+    "viewCount": 2712,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -50275,7 +50932,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T01:30:34Z",
     "durationSec": 696,
-    "viewCount": 1667,
+    "viewCount": 1669,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -50327,7 +50984,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T13:45:16Z",
     "durationSec": 602,
-    "viewCount": 4405,
+    "viewCount": 4410,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -50437,7 +51094,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T17:00:05Z",
     "durationSec": 638,
-    "viewCount": 1697,
+    "viewCount": 1699,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -50541,7 +51198,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T14:58:57Z",
     "durationSec": 3365,
-    "viewCount": 8454,
+    "viewCount": 8455,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -52091,7 +52748,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T19:00:36Z",
     "durationSec": 586,
-    "viewCount": 927,
+    "viewCount": 929,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -52143,7 +52800,7 @@
     "date": "2026-09-26",
     "publishedAt": "2026-09-26T03:21:51Z",
     "durationSec": 2339,
-    "viewCount": 1984,
+    "viewCount": 1985,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -52741,7 +53398,7 @@
     "date": "2026-09-25",
     "publishedAt": "2026-09-25T23:08:27Z",
     "durationSec": 1275,
-    "viewCount": 30432,
+    "viewCount": 30458,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -54759,7 +55416,7 @@
     "date": "2026-09-22",
     "publishedAt": "2026-09-22T02:45:27Z",
     "durationSec": 297,
-    "viewCount": 1315,
+    "viewCount": 1328,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55030,7 +55687,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T15:27:36Z",
     "durationSec": 606,
-    "viewCount": 973,
+    "viewCount": 974,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55250,7 +55907,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T20:00:35Z",
     "durationSec": 1317,
-    "viewCount": 4971,
+    "viewCount": 4972,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -56546,7 +57203,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T15:34:11Z",
     "durationSec": 2030,
-    "viewCount": 6268,
+    "viewCount": 6271,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -56604,7 +57261,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T03:00:32Z",
     "durationSec": 555,
-    "viewCount": 2072,
+    "viewCount": 2073,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57906,7 +58563,7 @@
     "date": "2026-09-19",
     "publishedAt": "2026-09-19T14:45:21Z",
     "durationSec": 1058,
-    "viewCount": 6951,
+    "viewCount": 6952,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -59320,7 +59977,7 @@
     "date": "2026-09-16",
     "publishedAt": "2026-09-16T12:30:26Z",
     "durationSec": 1736,
-    "viewCount": 2449,
+    "viewCount": 2450,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -60192,7 +60849,7 @@
     "date": "2026-09-14",
     "publishedAt": "2026-09-14T20:30:42Z",
     "durationSec": 859,
-    "viewCount": 1250,
+    "viewCount": 1249,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -62553,7 +63210,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:08:25Z",
     "durationSec": 719,
-    "viewCount": 42,
+    "viewCount": 43,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -62657,7 +63314,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:05:27Z",
     "durationSec": 418,
-    "viewCount": 460,
+    "viewCount": 463,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -62923,7 +63580,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:08:00Z",
     "durationSec": 516,
-    "viewCount": 957,
+    "viewCount": 964,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -64329,7 +64986,7 @@
     "date": "2026-09-09",
     "publishedAt": "2026-09-09T02:00:16Z",
     "durationSec": 3156,
-    "viewCount": 3301,
+    "viewCount": 3304,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -65197,7 +65854,7 @@
     "date": "2026-09-06",
     "publishedAt": "2026-09-06T15:10:50Z",
     "durationSec": 731,
-    "viewCount": 6734,
+    "viewCount": 6735,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -65307,7 +65964,7 @@
     "date": "2026-09-06",
     "publishedAt": "2026-09-06T13:12:05Z",
     "durationSec": 3112,
-    "viewCount": 9024,
+    "viewCount": 9029,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -65481,7 +66138,7 @@
     "date": "2026-09-05",
     "publishedAt": "2026-09-05T19:28:21Z",
     "durationSec": 377,
-    "viewCount": 2649,
+    "viewCount": 2652,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -67750,7 +68407,7 @@
     "date": "2026-09-04",
     "publishedAt": "2026-09-04T14:32:25Z",
     "durationSec": 3806,
-    "viewCount": 5274,
+    "viewCount": 5276,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -68518,7 +69175,7 @@
     "date": "2026-09-01",
     "publishedAt": "2026-09-01T18:30:43Z",
     "durationSec": 1778,
-    "viewCount": 99,
+    "viewCount": 100,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69516,7 +70173,7 @@
     "date": "2026-08-30",
     "publishedAt": "2026-08-30T14:36:45Z",
     "durationSec": 3230,
-    "viewCount": 15623,
+    "viewCount": 15626,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69626,7 +70283,7 @@
     "date": "2026-08-29",
     "publishedAt": "2026-08-29T03:21:14Z",
     "durationSec": 2048,
-    "viewCount": 7359,
+    "viewCount": 7363,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69742,7 +70399,7 @@
     "date": "2026-08-29",
     "publishedAt": "2026-08-29T03:00:19Z",
     "durationSec": 618,
-    "viewCount": 4424,
+    "viewCount": 4425,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69910,7 +70567,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T14:06:01Z",
     "durationSec": 545,
-    "viewCount": 2231,
+    "viewCount": 2234,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -69962,7 +70619,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T23:00:27Z",
     "durationSec": 525,
-    "viewCount": 2144,
+    "viewCount": 2145,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70014,7 +70671,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T19:12:39Z",
     "durationSec": 2380,
-    "viewCount": 9593,
+    "viewCount": 9595,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70066,7 +70723,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T19:00:14Z",
     "durationSec": 355,
-    "viewCount": 5154,
+    "viewCount": 5156,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -71556,7 +72213,7 @@
     "date": "2026-08-27",
     "publishedAt": "2026-08-27T19:54:18Z",
     "durationSec": 2469,
-    "viewCount": 18904,
+    "viewCount": 18910,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -71782,7 +72439,7 @@
     "date": "2026-08-26",
     "publishedAt": "2026-08-26T00:00:13Z",
     "durationSec": 561,
-    "viewCount": 5364,
+    "viewCount": 5367,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -71834,7 +72491,7 @@
     "date": "2026-08-25",
     "publishedAt": "2026-08-25T15:00:03Z",
     "durationSec": 361,
-    "viewCount": 2828,
+    "viewCount": 2829,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72972,7 +73629,7 @@
     "date": "2026-08-24",
     "publishedAt": "2026-09-19T00:00:02Z",
     "durationSec": 455,
-    "viewCount": 85,
+    "viewCount": 86,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -73656,7 +74313,7 @@
     "date": "2026-08-24",
     "publishedAt": "2026-09-19T17:00:23Z",
     "durationSec": 1454,
-    "viewCount": 83,
+    "viewCount": 86,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -73766,7 +74423,7 @@
     "date": "2026-08-23",
     "publishedAt": "2026-08-23T04:10:25Z",
     "durationSec": 2343,
-    "viewCount": 2697,
+    "viewCount": 2698,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -74726,7 +75383,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-09-03T17:00:23Z",
     "durationSec": 522,
-    "viewCount": 377,
+    "viewCount": 379,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -75038,7 +75695,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T00:52:39Z",
     "durationSec": 2641,
-    "viewCount": 13242,
+    "viewCount": 13255,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -75142,7 +75799,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T12:40:44Z",
     "durationSec": 2291,
-    "viewCount": 854,
+    "viewCount": 856,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -75252,7 +75909,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T02:00:03Z",
     "durationSec": 602,
-    "viewCount": 6254,
+    "viewCount": 6257,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -75746,7 +76403,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T18:38:03Z",
     "durationSec": 326,
-    "viewCount": 148,
+    "viewCount": 150,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76326,7 +76983,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T11:00:34Z",
     "durationSec": 307,
-    "viewCount": 1505,
+    "viewCount": 1503,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76748,7 +77405,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-09-02T15:00:16Z",
     "durationSec": 385,
-    "viewCount": 665,
+    "viewCount": 666,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -77014,7 +77671,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-08-20T23:00:01Z",
     "durationSec": 520,
-    "viewCount": 8403,
+    "viewCount": 8406,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -77332,7 +77989,7 @@
     "date": "2026-08-18",
     "publishedAt": "2026-08-26T12:30:13Z",
     "durationSec": 1830,
-    "viewCount": 1269,
+    "viewCount": 1270,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78194,7 +78851,7 @@
     "date": "2026-08-16",
     "publishedAt": "2026-08-16T09:31:57Z",
     "durationSec": 1083,
-    "viewCount": 454,
+    "viewCount": 455,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78616,7 +79273,7 @@
     "date": "2026-08-16",
     "publishedAt": "2026-08-16T03:00:26Z",
     "durationSec": 430,
-    "viewCount": 1817,
+    "viewCount": 1818,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79038,7 +79695,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T15:00:14Z",
     "durationSec": 351,
-    "viewCount": 1991,
+    "viewCount": 1993,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79090,7 +79747,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T17:33:56Z",
     "durationSec": 1873,
-    "viewCount": 2530,
+    "viewCount": 2531,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81032,7 +81689,7 @@
     "date": "2026-08-09",
     "publishedAt": "2026-08-09T05:00:09Z",
     "durationSec": 515,
-    "viewCount": 5121,
+    "viewCount": 5122,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81460,7 +82117,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T20:12:21Z",
     "durationSec": 2357,
-    "viewCount": 10661,
+    "viewCount": 10666,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81570,7 +82227,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T05:00:23Z",
     "durationSec": 388,
-    "viewCount": 232,
+    "viewCount": 233,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81622,7 +82279,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T17:00:28Z",
     "durationSec": 431,
-    "viewCount": 606,
+    "viewCount": 609,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81674,7 +82331,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T23:00:27Z",
     "durationSec": 470,
-    "viewCount": 5675,
+    "viewCount": 5679,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81726,7 +82383,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T18:06:48Z",
     "durationSec": 4067,
-    "viewCount": 10730,
+    "viewCount": 10741,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81842,7 +82499,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T11:00:16Z",
     "durationSec": 468,
-    "viewCount": 895,
+    "viewCount": 896,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82010,7 +82667,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T17:00:23Z",
     "durationSec": 347,
-    "viewCount": 350,
+    "viewCount": 351,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82114,7 +82771,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T11:00:20Z",
     "durationSec": 900,
-    "viewCount": 3843,
+    "viewCount": 3846,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82166,7 +82823,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T23:00:21Z",
     "durationSec": 389,
-    "viewCount": 482,
+    "viewCount": 487,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82270,7 +82927,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T21:56:36Z",
     "durationSec": 378,
-    "viewCount": 257,
+    "viewCount": 258,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -82374,7 +83031,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T04:12:55Z",
     "durationSec": 2637,
-    "viewCount": 9969,
+    "viewCount": 9973,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -82542,7 +83199,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T07:23:48Z",
     "durationSec": 2316,
-    "viewCount": 8796,
+    "viewCount": 8798,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -82704,7 +83361,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T18:47:56Z",
     "durationSec": 769,
-    "viewCount": 9550,
+    "viewCount": 9556,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -82756,7 +83413,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T23:57:23Z",
     "durationSec": 2592,
-    "viewCount": 1538,
+    "viewCount": 1540,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -82872,7 +83529,7 @@
     "date": "2026-08-03",
     "publishedAt": "2026-08-03T16:27:44Z",
     "durationSec": 1391,
-    "viewCount": 370,
+    "viewCount": 371,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -82924,7 +83581,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T22:56:29Z",
     "durationSec": 1378,
-    "viewCount": 392,
+    "viewCount": 399,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83150,7 +83807,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T02:53:14Z",
     "durationSec": 4421,
-    "viewCount": 690,
+    "viewCount": 691,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83202,7 +83859,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T12:00:37Z",
     "durationSec": 1264,
-    "viewCount": 1189,
+    "viewCount": 1191,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83364,7 +84021,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T03:14:34Z",
     "durationSec": 2234,
-    "viewCount": 550,
+    "viewCount": 553,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83526,7 +84183,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T19:00:32Z",
     "durationSec": 413,
-    "viewCount": 525,
+    "viewCount": 526,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83578,7 +84235,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T02:36:25Z",
     "durationSec": 1395,
-    "viewCount": 2648,
+    "viewCount": 2649,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83682,7 +84339,7 @@
     "date": "2026-07-31",
     "publishedAt": "2026-07-31T16:27:58Z",
     "durationSec": 914,
-    "viewCount": 5536,
+    "viewCount": 5543,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83740,7 +84397,7 @@
     "date": "2026-07-31",
     "publishedAt": "2026-07-31T05:07:49Z",
     "durationSec": 1823,
-    "viewCount": 7176,
+    "viewCount": 7179,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83902,7 +84559,7 @@
     "date": "2026-07-30",
     "publishedAt": "2026-07-30T19:00:20Z",
     "durationSec": 426,
-    "viewCount": 889,
+    "viewCount": 890,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -84006,7 +84663,7 @@
     "date": "2026-07-30",
     "publishedAt": "2026-07-30T12:00:25Z",
     "durationSec": 280,
-    "viewCount": 683,
+    "viewCount": 689,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -84867,7 +85524,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T06:24:45Z",
     "durationSec": 1693,
-    "viewCount": 27526,
+    "viewCount": 27536,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -84925,7 +85582,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T19:12:27Z",
     "durationSec": 701,
-    "viewCount": 8434,
+    "viewCount": 8455,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -85093,7 +85750,7 @@
     "date": "2026-07-28",
     "publishedAt": "2026-07-28T16:50:29Z",
     "durationSec": 789,
-    "viewCount": 3539,
+    "viewCount": 3541,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -86102,7 +86759,7 @@
     "date": "2026-07-27",
     "publishedAt": "2026-07-27T23:55:49Z",
     "durationSec": 567,
-    "viewCount": 967,
+    "viewCount": 970,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -86309,7 +86966,7 @@
     "date": "2026-07-26",
     "publishedAt": "2026-07-26T15:26:24Z",
     "durationSec": 1046,
-    "viewCount": 13148,
+    "viewCount": 13149,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -87975,7 +88632,7 @@
     "date": "2026-07-24",
     "publishedAt": "2026-07-24T15:49:31Z",
     "durationSec": 3355,
-    "viewCount": 9561,
+    "viewCount": 9566,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [

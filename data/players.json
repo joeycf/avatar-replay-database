@@ -581,6 +581,10 @@
     "handle": "Crocks"
   },
   {
+    "id": "croque-monsieur",
+    "handle": "Croque-Monsieur"
+  },
+  {
     "id": "cwang-red",
     "handle": "CWang RED"
   },
@@ -1740,6 +1744,10 @@
     "handle": "Morflow"
   },
   {
+    "id": "motion",
+    "handle": "Motion"
+  },
+  {
     "id": "mpgame",
     "handle": "MPGame"
   },
@@ -2685,6 +2693,10 @@
   {
     "id": "tavtavtavtav",
     "handle": "tavtavtavtav"
+  },
+  {
+    "id": "taylornz",
+    "handle": "TaylorNZ"
   },
   {
     "id": "tdah21",
