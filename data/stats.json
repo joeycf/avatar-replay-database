@@ -1,6 +1,6 @@
 {
   "totals": {
-    "replays": 1536,
+    "replays": 1537,
     "characters": 12,
     "players": 720,
     "byPatch": {
@@ -10,13 +10,13 @@
       "2026-09-02": 403,
       "2026-10-07": 335,
       "2026-10-28": 202,
-      "2026-11-05": 241
+      "2026-11-05": 242
     },
     "supports": 36,
-    "sidesWithSupport": 2280
+    "sidesWithSupport": 2282
   },
   "characterUsage": {
-    "aang": 207,
+    "aang": 209,
     "ozai": 256,
     "katara": 278,
     "zaheer": 348,
@@ -113,7 +113,7 @@
       "avatar-aang": 7
     },
     "2026-11-05": {
-      "aang": 37,
+      "aang": 39,
       "ozai": 51,
       "katara": 21,
       "zaheer": 60,
@@ -129,7 +129,11 @@
   },
   "playerCharacters": {
     "an11-mo": {
-      "aang": 32
+      "aang": 33
+    },
+    "gxblack": {
+      "aang": 5,
+      "toph": 2
     },
     "croque-monsieur": {
       "ozai": 1
@@ -479,10 +483,6 @@
     },
     "kingkc": {
       "avatar-aang": 4
-    },
-    "gxblack": {
-      "toph": 2,
-      "aang": 4
     },
     "psyf": {
       "toph": 4
@@ -2345,7 +2345,8 @@
     }
   },
   "supportUsage": {
-    "gyatso": 92,
+    "gyatso": 93,
+    "appa": 41,
     "imperial-firebender": 79,
     "kanna": 98,
     "p'li": 60,
@@ -2363,7 +2364,6 @@
     "badgermole": 92,
     "guru-pathik": 10,
     "kelsang": 58,
-    "appa": 40,
     "ran-and-shaw": 24,
     "yun": 59,
     "lo-and-li": 104,
