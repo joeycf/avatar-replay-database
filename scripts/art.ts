@@ -117,10 +117,11 @@ const LICENCE = {
  * WHEN TO LOOK AGAIN, DERIVED RATHER THAN CHOSEN.
  *
  * A licence re-check needs a date and this vendor has published no review
- * cadence, so the date is taken from the one vendor sentence that bounds
- * anything: the EARLIEST backstop in scripts/expiries.ts UNRELEASED — 2026-12-31,
- * which is the arithmetic on "for FREE later this year", published 2026-07-23,
- * for the free DLC fighter Tagah.
+ * cadence, so the date is taken from the vendor sentence that bounds soonest:
+ * the EARLIEST backstop in scripts/expiries.ts UNRELEASED — 2026-12-21, which is
+ * the arithmetic on "in Patch 5.0, available December 21" (Steam, 2026-12-20)
+ * for the free DLC fighter Tagah. Before that post it was 2026-12-31, from his
+ * "for FREE later this year" (2026-07-23).
  *
  * The link is not decorative. A new fighter is new character art, and a vendor
  * that is going to publish a press or fan kit publishes it around a release.

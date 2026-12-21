@@ -45,10 +45,11 @@
  *
  * ── THE UNRELEASED GATE NEEDS A WINDOW, NOT A DATE (checklist 11d) ────────
  * Every sibling's version of this table is keyed on a release date, because
- * every sibling's vendor published one. THIS VENDOR HAS PUBLISHED NONE, for any
- * of its six announced fighters. Its exact words are "over the course of the
- * season" and "later this year". The only "Fall 2026" in existence is on a fan
- * wiki — and it has already leaked into this repo once, at
+ * every sibling's vendor published one. THIS VENDOR PUBLISHED NONE, for any of
+ * its six announced fighters, until it dated Tagah on 2026-12-20 ("in Patch
+ * 5.0, available December 21"). Its exact words for the Year 1 Pass are still
+ * "over the course of the season". The only "Fall 2026" in existence is on a
+ * fan wiki — and it has already leaked into this repo once, at
  * design/handoff/tokens.css:67, which describes Tagah as "Fall 2026 (announced
  * 2026-07-23, exact date pending)". That sentence is a third-party guess
  * wearing a design handoff's authority, and re-reading it as a vendor date is
@@ -217,7 +218,31 @@ export interface UnreleasedFighter {
 // half of December, when The Game Awards has aired in recent years. The 11-18
 // post says the game is nominated there, which makes that the next stage the
 // vendor is likely to talk on.
-const REVIEW_AFTER = '2026-12-14';
+// LOOKED AGAIN 2026-12-21, after Holiday Matsuri (December 18-20), and no
+// fighter has shipped yet: roster-check is CURRENT (12 fighter achievements, 12
+// in characters.json), the store sentence, its "Choose from 12 playable
+// characters" and the `dlc` array ([5017890]) are unchanged, the public build
+// is still 26465934 (11-05), and the corpus scan of 1,543 records sights no
+// gated name. TAGAH NOW HAS A DATE. The 12-14 teaser (ZdTuTLJPrdY) said only
+// that he "will soon join Avatar Legends: The Fighting Game in Patch 5.0". The
+// reveal it promised for the Holiday Matsuri weekend went up on 12-20
+// (hF62IQPJxJQ: "Claim him for free (and keep him forever) from Dec 21 - Dec
+// 27!"), and the vendor's Steam post that day, "New Trailer: Tagah arrives Dec
+// 21!", says "Tagah joins Avatar Legends: The Fighting Game in Patch 5.0,
+// available December 21!". His row now carries that sentence and the backstop
+// it bounds, so it goes due on its own from 12-22 until he is promoted. The
+// "MAY HAVE SHIPPED" line report.md has printed for `tagah` since the 12-15
+// refresh is parser residue, not a record: on 12-18 it traced to two
+// REDvsFantasy reactions to the teaser (1v_Lk7X_MlQ, MEo6T6KZ3bs). Nothing
+// dates a Pass fighter or closes the vote: neither the reveal nor the Steam
+// post mentions the Pass, the 10-28 vote video says only that voting "is open
+// now", and paramountgames.com still sells a "Voting Privilege for Year 1 Pass
+// Character" with its "Physical Launch: 2027" pre-order. RE-DATED to
+// 2027-01-04, the first Monday of the new year and the last date that Steam
+// post puts on the vendor's calendar (the game's Winter Sale discount "ends
+// January 4"). Tagah's promotion reads the Patch 5.0 notes first; if they date
+// a Pass fighter or name the vote's winner, bring this forward then.
+const REVIEW_AFTER = '2027-01-04';
 const YEAR_1_PASS_SENTENCE =
   'Adds five iconic characters over the course of the season: Iroh, Ty Lee, ' +
   'Lin Beifong, Bolin and the winner of the Year 1 Character Vote.';
@@ -298,14 +323,17 @@ export const UNRELEASED: UnreleasedFighter[] = [
     id: 'tagah',
     name: 'Tagah',
     aliases: [],
-    window: 'for FREE later this year',
-    source: 'https://x.com/avatar_fighters/status/2080398201811558791',
-    // "later this year", published 2026-07-23, cannot still be true on
-    // 2027-01-01. Arithmetic on the vendor's own sentence.
-    backstop: '2026-12-31',
+    window: 'in Patch 5.0, available December 21',
+    source: 'https://store.steampowered.com/news/app/2424420/view/391413824907903567',
+    // "Tagah joins Avatar Legends: The Fighting Game in Patch 5.0, available
+    // December 21!", posted on Steam 2026-12-20, cannot still be true on
+    // 2026-12-22. Arithmetic on the vendor's own sentence. Until that post the
+    // only bounding sentence was "for FREE later this year" (2026-07-23), which
+    // gave 2026-12-31.
+    backstop: '2026-12-21',
     reviewAfter: REVIEW_AFTER,
     accent: '#F7E6C3',
-    note: 'Free DLC, announced 2026-07-23 on the vendor\'s X account and its YouTube (RCqSVv1GnlY). DO NOT RE-READ design/handoff/tokens.css:67 AS A SOURCE — it says "Fall 2026", the vendor never did, and that phrase exists only on a fan wiki. Not part of the Year 1 Pass.',
+    note: 'Free DLC, announced 2026-07-23 on the vendor\'s X account ("for FREE later this year", https://x.com/avatar_fighters/status/2080398201811558791) and its YouTube (RCqSVv1GnlY). The 2026-12-14 teaser (ZdTuTLJPrdY) put him in Patch 5.0; the 2026-12-20 reveal (hF62IQPJxJQ) and Steam post date it December 21 and make him free to claim "From Dec 21 - Dec 27" ("Once claimed, it\'s yours to keep"). When Patch 5.0 ships it needs its own PATCHES row as well as this promotion. DO NOT RE-READ design/handoff/tokens.css:67 AS A SOURCE — it says "Fall 2026", the vendor never did, and that phrase exists only on a fan wiki. Not part of the Year 1 Pass.',
   },
 ];
 

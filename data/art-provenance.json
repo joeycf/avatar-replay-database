@@ -11,7 +11,7 @@
   "expiry": {
     "kind": "missing-fan-kit",
     "id": "art-licence",
-    "date": "2026-12-31",
+    "date": "2026-12-21",
     "action": "Re-read https://reference.paramount.com/terms-of-use in full and re-check the vendor and publisher sites for a fan kit or press kit. If the terms still prohibit reuse, bump this date (it is imported from the earliest backstop in scripts/expiries.ts UNRELEASED, so moving that row moves this) and re-run `npm run data:art`. If a kit HAS appeared, read its terms firsthand, record the reading beside this one, and only then consider an enumerate-never-construct chain — the generated tiles stay until a licence says otherwise. Never clear this by deleting it."
   },
   "tiles": 17,

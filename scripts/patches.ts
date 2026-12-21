@@ -245,15 +245,15 @@ export const STALE_PATCH_DAYS = 40;
  * STALE_PATCH_DAYS.
  *
  * NORMALLY WRITTEN BY `npm run data:patch-check -- --confirm-quiet`, NOT BY
- * HAND; that flag refuses on any unclean run. This initial value is the one
- * exception and it is a measurement, not a default: on 2026-09-18 the feed
- * returned 21 posts (20 community announcements plus one PC Gamer item), of
+ * HAND; that flag refuses on any unclean run. The initial value, 2026-09-18,
+ * was the one exception and it was a measurement, not a default: that day the
+ * feed returned 21 posts (20 community announcements plus one PC Gamer item), of
  * which exactly two are patches — both already in the table — and the two posts
  * published since Patch 2.5 ("Game Update - September 2, 2026" itself, posted a
  * day late, and "September Content Schedule") were read. The Steam public branch
  * clock agreed: buildid 25062979, timeupdated 2026-09-02T10:00:11Z.
  */
-export const CONFIRMED_QUIET_THROUGH = '2026-09-18';
+export const CONFIRMED_QUIET_THROUGH = '2026-12-21';
 
 /**
  * Rows the vendor announced somewhere other than its storefront, keyed by the
