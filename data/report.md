@@ -1,37 +1,11 @@
-## ⚠ ACTION REQUIRED
-
-7 self-expiring gate(s) are due:
-
-- **iroh** (unreleased-character, due 2026-12-14)
-  REVIEW — this is a look-again date, NOT a release date. The vendor's own words are still "over the course of the season" (https://store.steampowered.com/api/appdetails?appids=2424420) and it has published no date. Run `npm run data:roster-check` — it reads Valve's achievement schema for app 2424420, which gains an `ach_match_won_<token>` row the day a fighter ships and is the only complete machine-readable enumeration of this roster. IF THEY HAVE SHIPPED: add a ROSTER row in scripts/characters.ts with the vendor's SHORT display name (the achievement text and the patch notes, never the handoff's longer form), its `steamToken` from that schema, its `siteKey` if the paramountgames widget now lists it, its nation, and the aliases its uploaders actually write — respecting BANNED_ALIASES, which already refuses `Beifong` because two Beifongs cannot share a surname. Add its THREE supports to SUPPORTS with an index row id each; a support with no index row stays out. The accent is already derived: --char-iroh #FCB26F in design/handoff/tokens.css and app/app.config.ts. Drop this row from UNRELEASED, then run `npm run data:characters` and `npm run data:art`. IF THEY HAVE NOT SHIPPED: re-date `reviewAfter` and say in the note what you checked — do not delete the row, and do not write a release date the vendor has not published.
-
-- **ty-lee** (unreleased-character, due 2026-12-14)
-  REVIEW — this is a look-again date, NOT a release date. The vendor's own words are still "over the course of the season" (https://store.steampowered.com/api/appdetails?appids=2424420) and it has published no date. Run `npm run data:roster-check` — it reads Valve's achievement schema for app 2424420, which gains an `ach_match_won_<token>` row the day a fighter ships and is the only complete machine-readable enumeration of this roster. IF THEY HAVE SHIPPED: add a ROSTER row in scripts/characters.ts with the vendor's SHORT display name (the achievement text and the patch notes, never the handoff's longer form), its `steamToken` from that schema, its `siteKey` if the paramountgames widget now lists it, its nation, and the aliases its uploaders actually write — respecting BANNED_ALIASES, which already refuses `Beifong` because two Beifongs cannot share a surname. Add its THREE supports to SUPPORTS with an index row id each; a support with no index row stays out. The accent is already derived: --char-ty-lee #F59ECF in design/handoff/tokens.css and app/app.config.ts. Drop this row from UNRELEASED, then run `npm run data:characters` and `npm run data:art`. IF THEY HAVE NOT SHIPPED: re-date `reviewAfter` and say in the note what you checked — do not delete the row, and do not write a release date the vendor has not published.
-
-- **lin-beifong** (unreleased-character, due 2026-12-14)
-  REVIEW — this is a look-again date, NOT a release date. The vendor's own words are still "over the course of the season" (https://store.steampowered.com/api/appdetails?appids=2424420) and it has published no date. Run `npm run data:roster-check` — it reads Valve's achievement schema for app 2424420, which gains an `ach_match_won_<token>` row the day a fighter ships and is the only complete machine-readable enumeration of this roster. IF THEY HAVE SHIPPED: add a ROSTER row in scripts/characters.ts with the vendor's SHORT display name (the achievement text and the patch notes, never the handoff's longer form), its `steamToken` from that schema, its `siteKey` if the paramountgames widget now lists it, its nation, and the aliases its uploaders actually write — respecting BANNED_ALIASES, which already refuses `Beifong` because two Beifongs cannot share a surname. Add its THREE supports to SUPPORTS with an index row id each; a support with no index row stays out. The accent is already derived: --char-lin-beifong #A8BEAC in design/handoff/tokens.css and app/app.config.ts. Drop this row from UNRELEASED, then run `npm run data:characters` and `npm run data:art`. IF THEY HAVE NOT SHIPPED: re-date `reviewAfter` and say in the note what you checked — do not delete the row, and do not write a release date the vendor has not published.
-
-- **bolin** (unreleased-character, due 2026-12-14)
-  REVIEW — this is a look-again date, NOT a release date. The vendor's own words are still "over the course of the season" (https://store.steampowered.com/api/appdetails?appids=2424420) and it has published no date. Run `npm run data:roster-check` — it reads Valve's achievement schema for app 2424420, which gains an `ach_match_won_<token>` row the day a fighter ships and is the only complete machine-readable enumeration of this roster. IF THEY HAVE SHIPPED: add a ROSTER row in scripts/characters.ts with the vendor's SHORT display name (the achievement text and the patch notes, never the handoff's longer form), its `steamToken` from that schema, its `siteKey` if the paramountgames widget now lists it, its nation, and the aliases its uploaders actually write — respecting BANNED_ALIASES, which already refuses `Beifong` because two Beifongs cannot share a surname. Add its THREE supports to SUPPORTS with an index row id each; a support with no index row stays out. The accent is already derived: --char-bolin #D3D979 in design/handoff/tokens.css and app/app.config.ts. Drop this row from UNRELEASED, then run `npm run data:characters` and `npm run data:art`. IF THEY HAVE NOT SHIPPED: re-date `reviewAfter` and say in the note what you checked — do not delete the row, and do not write a release date the vendor has not published.
-
-- **year-1-vote-winner** (unreleased-character, due 2026-12-14)
-  REVIEW — this is a look-again date, NOT a release date. The vendor's own words are still "the winner of the Year 1 Character Vote" (https://store.steampowered.com/api/appdetails?appids=2424420) and it has published no date. Run `npm run data:roster-check` — it reads Valve's achievement schema for app 2424420, which gains an `ach_match_won_<token>` row the day a fighter ships and is the only complete machine-readable enumeration of this roster. IF THEY HAVE SHIPPED: add a ROSTER row in scripts/characters.ts with the vendor's SHORT display name (the achievement text and the patch notes, never the handoff's longer form), its `steamToken` from that schema, its `siteKey` if the paramountgames widget now lists it, its nation, and the aliases its uploaders actually write — respecting BANNED_ALIASES, which already refuses `Beifong` because two Beifongs cannot share a surname. Add its THREE supports to SUPPORTS with an index row id each; a support with no index row stays out. Get an accent from a Claude Design session — never invent one — and add --char-<id> to design/handoff/tokens.css AND accents in app/app.config.ts; scripts/characters.ts fails on either one missing. Drop this row from UNRELEASED, then run `npm run data:characters` and `npm run data:art`. IF THEY HAVE NOT SHIPPED: re-date `reviewAfter` and say in the note what you checked — do not delete the row, and do not write a release date the vendor has not published.
-
-- **tagah** (unreleased-character, due 2026-12-14)
-  REVIEW — this is a look-again date, NOT a release date. The vendor's own words are still "for FREE later this year" (https://x.com/avatar_fighters/status/2080398201811558791) and it has published no date. Run `npm run data:roster-check` — it reads Valve's achievement schema for app 2424420, which gains an `ach_match_won_<token>` row the day a fighter ships and is the only complete machine-readable enumeration of this roster. IF THEY HAVE SHIPPED: add a ROSTER row in scripts/characters.ts with the vendor's SHORT display name (the achievement text and the patch notes, never the handoff's longer form), its `steamToken` from that schema, its `siteKey` if the paramountgames widget now lists it, its nation, and the aliases its uploaders actually write — respecting BANNED_ALIASES, which already refuses `Beifong` because two Beifongs cannot share a surname. Add its THREE supports to SUPPORTS with an index row id each; a support with no index row stays out. The accent is already derived: --char-tagah #F7E6C3 in design/handoff/tokens.css and app/app.config.ts. Drop this row from UNRELEASED, then run `npm run data:characters` and `npm run data:art`. IF THEY HAVE NOT SHIPPED: re-date `reviewAfter` and say in the note what you checked — do not delete the row, and do not write a release date the vendor has not published.
-
-- **patch-table** (stale-patch-table, due 2026-11-05)
-  The newest patch in scripts/patches.ts is 2026-11-05, 45 days old (threshold 40). Run `npm run data:patch-check` against the vendor's own feed. IF A PATCH SHIPPED and is not in the table, every replay since is filed under the previous token — it renders, it filters, and it is wrong. IF GENUINELY NOTHING SHIPPED, run it as `npm run data:patch-check -- --confirm-quiet` and commit scripts/patches.ts: that records today and quiets this for 40 days. Do not raise STALE_PATCH_DAYS to silence it — patches.ts measured it off this table's own gaps (6, 8 and 27 days) at n = 3 and says so.
-
-
 ## ⚠ AN UNRELEASED FIGHTER MAY HAVE SHIPPED
 
 - **tagah** appears in parser residue. Promote it — see scripts/expiries.ts.
 
 # Avatar Legends pipeline report
 
-- **1543** published record(s) · **721** player(s) · **12** fighter(s) · **36** support(s)
-- **1163** record(s) state at least one support (75.4%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
+- **1545** published record(s) · **721** player(s) · **12** fighter(s) · **36** support(s)
+- **1165** record(s) state at least one support (75.4%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
 - **124** mirror match(es) (8.0%)
 - **145** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
@@ -51,25 +25,25 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | still | still | 201 | 122 | 62 | 62 | 8 (120s) | 0 (—) | 0 | 28 |
 | ndyTv | ndyTv | 3997 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
 | toledoLocals | toledoLocals | 982 | 46 | 46 | 46 | 0 (120s) | 0 (—) | 0 | 0 |
-| arinKarin | arinKarin | 205 | 23 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 1 |
+| arinKarin | arinKarin | 206 | 23 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 1 |
 | cow | cow | 100 | 35 | 26 | 26 | 0 (120s) | 0 (—) | 0 | 1 |
 | saltyRecoveryCenter | saltyRecoveryCenter | 212 | 20 | 19 | 19 | 0 (120s) | 0 (—) | 0 | 0 |
 | skeet | skeet | 138 | 22 | 18 | 18 | 0 (120s) | 0 (—) | 0 | 0 |
 | unrivaledTournaments | unrivaledTournaments | 232 | 15 | 15 | 15 | 0 (120s) | 0 (—) | 0 | 0 |
 | normalMs | normalMs | 496 | 32 | 22 | 22 | 0 (120s) | 0 (—) | 0 | 0 |
 | rood | rood | 63 | 33 | 32 | 32 | 0 (120s) | 0 (—) | 0 | 1 |
-| an11Mo | an11Mo | 57 | 34 | 33 | 33 | 1 (120s) | 0 (—) | 0 | 0 |
+| an11Mo | an11Mo | 58 | 35 | 33 | 33 | 1 (120s) | 0 (—) | 0 | 0 |
 | natsuXenoblade _(watch)_ | natsuXenoblade | 183 | 20 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 1 |
 | takeANappa | takeANappa | 335 | 44 | 11 | 11 | 17 (120s) | 0 (—) | 0 | 5 |
 | versusFestival | versusFestival | 527 | 8 | 8 | 8 | 0 (120s) | 0 (—) | 0 | 0 |
 | avianZebra | avianZebra | 43 | 10 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 0 |
-| kmlTournaments | kmlTournaments | 1849 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
+| kmlTournaments | kmlTournaments | 1866 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | teo1029 | teo1029 | 17 | 13 | 11 | 11 | 0 (120s) | 0 (—) | 0 | 1 |
 | mysteryRacer21 _(watch)_ | mysteryRacer21 | 315 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | xcaliburBladez _(frozen)_ | xcaliburBladez | — | — | — | 6 | — | — | — | — |
 | schoolBus | schoolBus | 308 | 12 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 4 |
-| superSalemFighters | superSalemFighters | 347 | 13 | 13 | 13 | 0 (120s) | 0 (—) | 0 | 0 |
-| redVsFantasy | redVsFantasy | 603 | 100 | 9 | 9 | 0 (120s) | 0 (—) | 0 | 34 |
+| superSalemFighters | superSalemFighters | 364 | 13 | 13 | 13 | 0 (120s) | 0 (—) | 0 | 0 |
+| redVsFantasy | redVsFantasy | 605 | 102 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 34 |
 | mikeyChiFgc | mikeyChiFgc | 23 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | kang | kang | 3 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | phoenixWrong | phoenixWrong | 26 | 5 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 2 |
@@ -79,7 +53,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | redblade | redblade | 52 | 2 | 1 | 1 | 0 (120s) | 0 (—) | 0 | 0 |
 | saxxiefone | saxxiefone | 15 | 4 | 2 | 2 | 0 (120s) | 0 (—) | 0 | 2 |
 | drewShoto _(frozen)_ | drewShoto | — | — | — | 3 | — | — | — | — |
-| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 1026 | — | — | — | — |
+| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 1027 | — | — | — | — |
 
 _The collapse guard needs a per-intake loss of >10% AND >20 records. 9 of 33 intake(s)_
 _with records commit more than 20, so on the other 24 its second arm cannot fire at all_
@@ -95,11 +69,11 @@ catalogue still lists it, so this count can only rise. The cron does not depend 
 succeeding — on any failure there is no dump, the committed records are carried against the
 pin, and the run stays green (checklist 12d, 9c).
 
-Rebuilt from a **cursor delta**: 6 built this run, 1020 carried (add-only), **1026** total; pin 1026. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
+Rebuilt from a **cursor delta**: 1 built this run, 1026 carried (add-only), **1027** total; pin 1027. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
 
 Rows the build refused, counted never guessed: 0 placeholder handle(s), 0 before the 2026-07-23 floor, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump. Rows whose own game label is not this game's are refused one stage earlier, by the fetcher, and counted as 0 above (checklist 12a).
 
-Segment ids: **6** row(s) took a `videoId@startSeconds` id and **0** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
+Segment ids: **0** row(s) took a `videoId@startSeconds` id and **1** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
@@ -141,24 +115,24 @@ no player to complete.
 | still | 79 | 0 | 0 | 8 | 0 | 31 | 0 | 18 | 2 | 0 | 0 | 1 | 0 |
 | ndyTv | 3922 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
 | toledoLocals | 936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| arinKarin | 182 | 11 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
+| arinKarin | 183 | 11 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
 | cow | 65 | 1 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | saltyRecoveryCenter | 192 | 0 | 0 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | skeet | 116 | 0 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | unrivaledTournaments | 217 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | normalMs | 464 | 8 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | rood | 30 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
-| an11Mo | 23 | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| an11Mo | 23 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | natsuXenoblade | 163 | 10 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | takeANappa | 291 | 0 | 0 | 17 | 0 | 14 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
 | versusFestival | 519 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | avianZebra | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| kmlTournaments | 1842 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| kmlTournaments | 1859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | teo1029 | 4 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | mysteryRacer21 | 308 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | schoolBus | 296 | 2 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
-| superSalemFighters | 334 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy | 503 | 0 | 0 | 0 | 0 | 90 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| superSalemFighters | 351 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| redVsFantasy | 503 | 0 | 0 | 0 | 0 | 91 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | mikeyChiFgc | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kang | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | phoenixWrong | 21 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -197,7 +171,7 @@ covering a channel — which is why this is printed rather than merely collected
 | mysteryRacer21 | handle-outside | 14 | 0 | 0 | 0 | 0 (0.0%) | 0 | 14 |
 | schoolBus | handle-first-bare | 8 | 4 | 0 | 0 | 0 (0.0%) | 0 | 12 |
 | superSalemFighters | handle-outside | 26 | 0 | 0 | 0 | 0 (0.0%) | 0 | 26 |
-| redVsFantasy | handle-outside | 16 | 0 | 2 | 0 | 0 (0.0%) | 0 | 18 |
+| redVsFantasy | handle-outside | 18 | 0 | 2 | 0 | 0 (0.0%) | 0 | 20 |
 | mikeyChiFgc | handle-outside | 6 | 0 | 0 | 0 | 0 (0.0%) | 0 | 6 |
 | kang | handle-outside | 6 | 0 | 0 | 0 | 0 (0.0%) | 0 | 6 |
 | phoenixWrong | handle-outside | 6 | 0 | 0 | 0 | 0 (0.0%) | 0 | 6 |
@@ -231,7 +205,7 @@ while the record is kept.
 | takeANappa | 22 | 22 | 0 | 0 | 0 |
 | avianZebra | 20 | 20 | 0 | 0 | 0 |
 | teo1029 | 20 | 20 | 0 | 0 | 0 |
-| redVsFantasy | 1 | 1 | 0 | 0 | 0 |
+| redVsFantasy | 3 | 3 | 0 | 0 | 0 |
 | mikeyChiFgc | 6 | 6 | 0 | 0 | 0 |
 | kang | 6 | 6 | 0 | 0 | 0 |
 | phoenixWrong | 6 | 6 | 0 | 0 | 0 |
@@ -291,7 +265,7 @@ or ceiling would admit.
 | rood · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | an11Mo · records | 0 | 0 | 0 | 0 | 1 | 11 | 14 | 7 |
 | an11Mo · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| an11Mo · other misses | 0 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| an11Mo · other misses | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 |
 | natsuXenoblade · records | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 3 |
 | natsuXenoblade · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | natsuXenoblade · other misses | 0 | 0 | 0 | 0 | 1 | 1 | 4 | 8 |
@@ -319,9 +293,9 @@ or ceiling would admit.
 | superSalemFighters · records | 0 | 0 | 0 | 6 | 6 | 1 | 0 | 0 |
 | superSalemFighters · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | superSalemFighters · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy · records | 0 | 0 | 0 | 0 | 3 | 1 | 4 | 1 |
+| redVsFantasy · records | 0 | 0 | 0 | 0 | 3 | 1 | 5 | 1 |
 | redVsFantasy · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy · other misses | 0 | 0 | 0 | 0 | 11 | 19 | 24 | 37 |
+| redVsFantasy · other misses | 0 | 0 | 0 | 0 | 11 | 19 | 24 | 38 |
 | mikeyChiFgc · records | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 0 |
 | mikeyChiFgc · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | mikeyChiFgc · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -343,7 +317,7 @@ or ceiling would admit.
 
 ## Handles
 
-- word count per side: 1 → 933 · 2 → 57 · 3 → 10 · 4 → 3 · 5 → 5 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS). The real 4- and 5-word handles measured here are "OneDrive Isnt Signed In" and "Data Xigbar In Real Life"; a bump at 5 is where decoration leaks show first.
+- word count per side: 1 → 935 · 2 → 57 · 3 → 10 · 4 → 3 · 5 → 5 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS). The real 4- and 5-word handles measured here are "OneDrive Isnt Signed In" and "Data Xigbar In Real Life"; a bump at 5 is where decoration leaks show first.
 - 38 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue. The predicate refuses by NAME only — `♱` (U+2671) is a REAL handle on arinKarin and in the catalogue, and the shared all-punctuation rule would delete it (checklist 12k).
 
@@ -485,11 +459,11 @@ be able to parse into a record. `Hakoda` waited here until the index printed it 
 - 1× `FACING MIGHTY SWEG JUST BEFORE CLOCKIN IN MEGA`
 - 1× `FASTEST on Netplay Swergin`
 - 1× `Featuring RED Princess Slim LKBlue DrsxDragon`
-- … 176 more
+- … 178 more
 
 > xcaliburBladez: frozen since 2026-08-23, 6 record(s) carried.
 > kovac: frozen since 2026-08-08, 2 record(s) carried.
 > towito: frozen since 2026-08-15, 2 record(s) carried.
 > drewShoto: frozen since 2026-09-07, 3 record(s) carried.
 
-_Generated 2026-12-20T15:17:02.520Z_
+_Generated 2026-12-21T18:57:19.314Z_

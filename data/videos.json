@@ -1,5 +1,121 @@
 [
   {
+    "id": "eHcZFm95aLk",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Datrex (Ozai/Firelord Sozin) vs Kfujr (Sokka/Suki) ▰ FT10",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T23:41:22Z",
+    "durationSec": 1964,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "channelName": "KfujrTK",
+    "sides": [
+      {
+        "player": "datrex",
+        "handle": "Datrex",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kfujr",
+        "handle": "Kfujr",
+        "characters": [
+          "sokka"
+        ],
+        "support": "suki",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "firelord-sozin",
+      "suki"
+    ]
+  },
+  {
+    "id": "PkIjJ9nLnG0",
+    "channel": "redVsFantasy",
+    "intake": "redVsFantasy",
+    "title": "Hikari (Zuko June) vs RED (Korra Tonraq) FT10 | Avatar Legends the Fighting Game",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T21:00:26Z",
+    "durationSec": 2511,
+    "viewCount": 550,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "sides": [
+      {
+        "player": "hikari",
+        "handle": "Hikari",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "zuko"
+          ],
+          "slotOrder": "handle-outside",
+          "supportTier": "title",
+          "complete": true
+        }
+      },
+      {
+        "player": "red",
+        "handle": "RED",
+        "characters": [
+          "korra"
+        ],
+        "support": "tonraq",
+        "provenance": {
+          "tier": "title",
+          "tiers": [
+            "title"
+          ],
+          "fromTitle": [
+            "korra"
+          ],
+          "slotOrder": "handle-outside",
+          "supportTier": "title",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "june",
+      "tonraq"
+    ]
+  },
+  {
     "id": "Dr4QnwFHHCA",
     "channel": "an11Mo",
     "intake": "an11Mo",
@@ -7,7 +123,7 @@
     "date": "2026-12-15",
     "publishedAt": "2026-12-15T10:30:34Z",
     "durationSec": 1560,
-    "viewCount": 228,
+    "viewCount": 234,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -1082,7 +1198,7 @@
     "date": "2026-12-11",
     "publishedAt": "2026-12-11T11:00:26Z",
     "durationSec": 1311,
-    "viewCount": 237,
+    "viewCount": 239,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -3776,7 +3892,7 @@
     "date": "2026-12-06",
     "publishedAt": "2026-12-06T17:00:44Z",
     "durationSec": 4658,
-    "viewCount": 686,
+    "viewCount": 691,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -3834,7 +3950,7 @@
     "date": "2026-12-05",
     "publishedAt": "2026-12-05T19:44:19Z",
     "durationSec": 958,
-    "viewCount": 30,
+    "viewCount": 33,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -4606,7 +4722,7 @@
     "date": "2026-12-03",
     "publishedAt": "2026-12-03T21:00:15Z",
     "durationSec": 3640,
-    "viewCount": 2118,
+    "viewCount": 2125,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -6163,7 +6279,7 @@
     "date": "2026-11-30",
     "publishedAt": "2026-11-30T06:44:38Z",
     "durationSec": 925,
-    "viewCount": 35,
+    "viewCount": 37,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -10237,7 +10353,7 @@
     "date": "2026-11-27",
     "publishedAt": "2026-11-27T14:00:25Z",
     "durationSec": 5026,
-    "viewCount": 316,
+    "viewCount": 318,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -10411,7 +10527,7 @@
     "date": "2026-11-26",
     "publishedAt": "2026-11-26T17:30:06Z",
     "durationSec": 1054,
-    "viewCount": 363,
+    "viewCount": 364,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -10643,7 +10759,7 @@
     "date": "2026-11-24",
     "publishedAt": "2026-11-24T17:30:35Z",
     "durationSec": 1947,
-    "viewCount": 417,
+    "viewCount": 419,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -12407,7 +12523,7 @@
     "date": "2026-11-22",
     "publishedAt": "2026-11-22T17:09:59Z",
     "durationSec": 1364,
-    "viewCount": 3453,
+    "viewCount": 3461,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -12825,7 +12941,7 @@
     "date": "2026-11-21",
     "publishedAt": "2026-11-21T19:00:40Z",
     "durationSec": 4537,
-    "viewCount": 331,
+    "viewCount": 333,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -15173,7 +15289,7 @@
     "date": "2026-11-15",
     "publishedAt": "2026-11-15T16:51:29Z",
     "durationSec": 4438,
-    "viewCount": 4958,
+    "viewCount": 4969,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -20265,7 +20381,7 @@
     "date": "2026-11-08",
     "publishedAt": "2026-11-08T16:59:41Z",
     "durationSec": 4377,
-    "viewCount": 4402,
+    "viewCount": 4424,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -23019,7 +23135,7 @@
     "date": "2026-11-03",
     "publishedAt": "2026-11-03T19:29:53Z",
     "durationSec": 1228,
-    "viewCount": 2522,
+    "viewCount": 2523,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -26668,7 +26784,7 @@
     "date": "2026-10-29",
     "publishedAt": "2026-10-29T02:19:41Z",
     "durationSec": 516,
-    "viewCount": 867,
+    "viewCount": 869,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -26725,7 +26841,7 @@
     "date": "2026-10-29",
     "publishedAt": "2026-10-29T02:20:02Z",
     "durationSec": 618,
-    "viewCount": 133,
+    "viewCount": 134,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -27802,7 +27918,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T19:19:57Z",
     "durationSec": 3209,
-    "viewCount": 2466,
+    "viewCount": 2468,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -27860,7 +27976,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T20:06:39Z",
     "durationSec": 7279,
-    "viewCount": 1350,
+    "viewCount": 1354,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -29417,7 +29533,7 @@
     "date": "2026-10-26",
     "publishedAt": "2026-10-26T07:41:31Z",
     "durationSec": 1830,
-    "viewCount": 3470,
+    "viewCount": 3471,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -32337,7 +32453,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T01:00:27Z",
     "durationSec": 708,
-    "viewCount": 1636,
+    "viewCount": 1650,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -33581,7 +33697,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T06:00:03Z",
     "durationSec": 472,
-    "viewCount": 5665,
+    "viewCount": 5689,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -34633,7 +34749,7 @@
     "date": "2026-10-24",
     "publishedAt": "2026-10-24T20:19:53Z",
     "durationSec": 619,
-    "viewCount": 745,
+    "viewCount": 751,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -34853,7 +34969,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T03:30:30Z",
     "durationSec": 322,
-    "viewCount": 405,
+    "viewCount": 407,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -34905,7 +35021,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T00:00:18Z",
     "durationSec": 327,
-    "viewCount": 701,
+    "viewCount": 702,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -35061,7 +35177,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:21:43Z",
     "durationSec": 599,
-    "viewCount": 2036,
+    "viewCount": 2045,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -36073,7 +36189,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:13:32Z",
     "durationSec": 298,
-    "viewCount": 786,
+    "viewCount": 792,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -38702,7 +38818,7 @@
     "date": "2026-10-18",
     "publishedAt": "2026-10-18T16:05:43Z",
     "durationSec": 3755,
-    "viewCount": 2041,
+    "viewCount": 2042,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -41487,7 +41603,7 @@
     "date": "2026-10-15",
     "publishedAt": "2026-10-15T10:50:09Z",
     "durationSec": 383,
-    "viewCount": 12,
+    "viewCount": 13,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -41695,7 +41811,7 @@
     "date": "2026-10-14",
     "publishedAt": "2026-10-14T00:56:09Z",
     "durationSec": 739,
-    "viewCount": 17,
+    "viewCount": 18,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -42672,7 +42788,7 @@
     "date": "2026-10-14",
     "publishedAt": "2026-10-14T02:30:24Z",
     "durationSec": 1878,
-    "viewCount": 2507,
+    "viewCount": 2508,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -43790,7 +43906,7 @@
     "date": "2026-10-12",
     "publishedAt": "2026-10-12T19:34:15Z",
     "durationSec": 476,
-    "viewCount": 966,
+    "viewCount": 967,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -45872,7 +45988,7 @@
     "date": "2026-10-09",
     "publishedAt": "2026-10-09T21:00:24Z",
     "durationSec": 2350,
-    "viewCount": 923,
+    "viewCount": 924,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -45924,7 +46040,7 @@
     "date": "2026-10-08",
     "publishedAt": "2026-10-08T15:30:07Z",
     "durationSec": 6530,
-    "viewCount": 773,
+    "viewCount": 774,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -45982,7 +46098,7 @@
     "date": "2026-10-08",
     "publishedAt": "2026-10-08T22:00:34Z",
     "durationSec": 3298,
-    "viewCount": 285,
+    "viewCount": 287,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -48554,7 +48670,7 @@
     "date": "2026-10-04",
     "publishedAt": "2026-10-04T16:04:52Z",
     "durationSec": 1500,
-    "viewCount": 3447,
+    "viewCount": 3448,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -49424,7 +49540,7 @@
     "date": "2026-10-01",
     "publishedAt": "2026-10-01T15:00:37Z",
     "durationSec": 4153,
-    "viewCount": 130,
+    "viewCount": 131,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -50963,7 +51079,7 @@
     "date": "2026-09-30",
     "publishedAt": "2026-09-30T12:48:36Z",
     "durationSec": 2664,
-    "viewCount": 2344,
+    "viewCount": 2345,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -51072,7 +51188,7 @@
     "date": "2026-09-30",
     "publishedAt": "2026-09-30T21:00:27Z",
     "durationSec": 897,
-    "viewCount": 2362,
+    "viewCount": 2363,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -51350,7 +51466,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T01:30:34Z",
     "durationSec": 696,
-    "viewCount": 1683,
+    "viewCount": 1684,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -51402,7 +51518,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T13:45:16Z",
     "durationSec": 602,
-    "viewCount": 4444,
+    "viewCount": 4448,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -51512,7 +51628,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T17:00:05Z",
     "durationSec": 638,
-    "viewCount": 1702,
+    "viewCount": 1706,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -51674,7 +51790,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T15:00:05Z",
     "durationSec": 506,
-    "viewCount": 814,
+    "viewCount": 815,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -53166,7 +53282,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T19:00:36Z",
     "durationSec": 586,
-    "viewCount": 948,
+    "viewCount": 962,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -53816,7 +53932,7 @@
     "date": "2026-09-25",
     "publishedAt": "2026-09-25T23:08:27Z",
     "durationSec": 1275,
-    "viewCount": 30731,
+    "viewCount": 30772,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55834,7 +55950,7 @@
     "date": "2026-09-22",
     "publishedAt": "2026-09-22T02:45:27Z",
     "durationSec": 297,
-    "viewCount": 1414,
+    "viewCount": 1434,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55886,7 +56002,7 @@
     "date": "2026-09-22",
     "publishedAt": "2026-09-22T17:23:01Z",
     "durationSec": 961,
-    "viewCount": 368,
+    "viewCount": 369,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55938,7 +56054,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T23:09:12Z",
     "durationSec": 2359,
-    "viewCount": 4603,
+    "viewCount": 4605,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -56105,7 +56221,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T15:27:36Z",
     "durationSec": 606,
-    "viewCount": 997,
+    "viewCount": 998,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -56325,7 +56441,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T20:00:35Z",
     "durationSec": 1317,
-    "viewCount": 4984,
+    "viewCount": 4986,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57621,7 +57737,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T15:34:11Z",
     "durationSec": 2030,
-    "viewCount": 6318,
+    "viewCount": 6328,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57679,7 +57795,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T03:00:32Z",
     "durationSec": 555,
-    "viewCount": 2084,
+    "viewCount": 2086,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57731,7 +57847,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T23:45:15Z",
     "durationSec": 580,
-    "viewCount": 364,
+    "viewCount": 365,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -58981,7 +59097,7 @@
     "date": "2026-09-19",
     "publishedAt": "2026-09-19T14:45:21Z",
     "durationSec": 1058,
-    "viewCount": 6968,
+    "viewCount": 6969,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -60337,7 +60453,7 @@
     "date": "2026-09-16",
     "publishedAt": "2026-09-16T21:55:26Z",
     "durationSec": 1344,
-    "viewCount": 124,
+    "viewCount": 126,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -60395,7 +60511,7 @@
     "date": "2026-09-16",
     "publishedAt": "2026-09-16T12:30:26Z",
     "durationSec": 1736,
-    "viewCount": 2457,
+    "viewCount": 2459,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -61371,7 +61487,7 @@
     "date": "2026-09-14",
     "publishedAt": "2026-09-14T20:30:14Z",
     "durationSec": 389,
-    "viewCount": 177,
+    "viewCount": 178,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -63250,7 +63366,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T03:33:06Z",
     "durationSec": 790,
-    "viewCount": 1523,
+    "viewCount": 1524,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -63888,7 +64004,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:02:32Z",
     "durationSec": 690,
-    "viewCount": 175,
+    "viewCount": 176,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -64264,7 +64380,7 @@
     "date": "2026-09-11",
     "publishedAt": "2026-09-11T01:26:25Z",
     "durationSec": 379,
-    "viewCount": 1085,
+    "viewCount": 1087,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -66324,7 +66440,7 @@
     "date": "2026-09-06",
     "publishedAt": "2026-09-06T04:52:21Z",
     "durationSec": 1532,
-    "viewCount": 1667,
+    "viewCount": 1668,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -66382,7 +66498,7 @@
     "date": "2026-09-06",
     "publishedAt": "2026-09-06T13:12:05Z",
     "durationSec": 3112,
-    "viewCount": 9072,
+    "viewCount": 9086,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -66556,7 +66672,7 @@
     "date": "2026-09-05",
     "publishedAt": "2026-09-05T19:28:21Z",
     "durationSec": 377,
-    "viewCount": 2668,
+    "viewCount": 2667,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -70591,7 +70707,7 @@
     "date": "2026-08-30",
     "publishedAt": "2026-08-30T14:36:45Z",
     "durationSec": 3230,
-    "viewCount": 15656,
+    "viewCount": 15658,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70869,7 +70985,7 @@
     "date": "2026-08-29",
     "publishedAt": "2026-08-29T16:43:56Z",
     "durationSec": 789,
-    "viewCount": 11534,
+    "viewCount": 11537,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -70985,7 +71101,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T14:06:01Z",
     "durationSec": 545,
-    "viewCount": 2246,
+    "viewCount": 2247,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -71141,7 +71257,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T19:00:14Z",
     "durationSec": 355,
-    "viewCount": 5160,
+    "viewCount": 5164,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72631,7 +72747,7 @@
     "date": "2026-08-27",
     "publishedAt": "2026-08-27T19:54:18Z",
     "durationSec": 2469,
-    "viewCount": 19000,
+    "viewCount": 19016,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72741,7 +72857,7 @@
     "date": "2026-08-26",
     "publishedAt": "2026-08-26T08:14:33Z",
     "durationSec": 1871,
-    "viewCount": 1556,
+    "viewCount": 1557,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -72857,7 +72973,7 @@
     "date": "2026-08-26",
     "publishedAt": "2026-08-26T00:00:13Z",
     "durationSec": 561,
-    "viewCount": 5375,
+    "viewCount": 5380,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -74413,7 +74529,7 @@
     "date": "2026-08-24",
     "publishedAt": "2026-08-24T15:00:26Z",
     "durationSec": 676,
-    "viewCount": 1435,
+    "viewCount": 1440,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -75431,7 +75547,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-09-13T20:00:38Z",
     "durationSec": 616,
-    "viewCount": 196,
+    "viewCount": 197,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76009,7 +76125,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-09-12T19:00:28Z",
     "durationSec": 4470,
-    "viewCount": 483,
+    "viewCount": 484,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76113,7 +76229,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T00:52:39Z",
     "durationSec": 2641,
-    "viewCount": 13291,
+    "viewCount": 13304,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76327,7 +76443,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T02:00:03Z",
     "durationSec": 602,
-    "viewCount": 6261,
+    "viewCount": 6265,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76659,7 +76775,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T18:36:13Z",
     "durationSec": 2180,
-    "viewCount": 4969,
+    "viewCount": 4970,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -77089,7 +77205,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T15:00:09Z",
     "durationSec": 405,
-    "viewCount": 5393,
+    "viewCount": 5394,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -77297,7 +77413,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T04:00:02Z",
     "durationSec": 266,
-    "viewCount": 1740,
+    "viewCount": 1745,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78037,7 +78153,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-08-20T15:00:10Z",
     "durationSec": 546,
-    "viewCount": 2239,
+    "viewCount": 2241,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78089,7 +78205,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-08-20T23:00:01Z",
     "durationSec": 520,
-    "viewCount": 8409,
+    "viewCount": 8411,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78193,7 +78309,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-09-03T19:00:31Z",
     "durationSec": 1516,
-    "viewCount": 346,
+    "viewCount": 347,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78245,7 +78361,7 @@
     "date": "2026-08-19",
     "publishedAt": "2026-08-19T21:39:02Z",
     "durationSec": 3082,
-    "viewCount": 1904,
+    "viewCount": 1906,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78303,7 +78419,7 @@
     "date": "2026-08-18",
     "publishedAt": "2026-08-18T11:30:35Z",
     "durationSec": 2452,
-    "viewCount": 929,
+    "viewCount": 930,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78939,7 +79055,7 @@
     "date": "2026-08-18",
     "publishedAt": "2026-08-18T16:50:21Z",
     "durationSec": 1924,
-    "viewCount": 3016,
+    "viewCount": 3018,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79691,7 +79807,7 @@
     "date": "2026-08-16",
     "publishedAt": "2026-08-16T03:00:26Z",
     "durationSec": 430,
-    "viewCount": 1819,
+    "viewCount": 1822,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79905,7 +80021,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T19:00:10Z",
     "durationSec": 461,
-    "viewCount": 2564,
+    "viewCount": 2565,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -79957,7 +80073,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T22:00:32Z",
     "durationSec": 740,
-    "viewCount": 2855,
+    "viewCount": 2856,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -80223,7 +80339,7 @@
     "date": "2026-08-14",
     "publishedAt": "2026-08-14T12:00:38Z",
     "durationSec": 592,
-    "viewCount": 6818,
+    "viewCount": 6819,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -80275,7 +80391,7 @@
     "date": "2026-08-14",
     "publishedAt": "2026-08-14T03:00:33Z",
     "durationSec": 503,
-    "viewCount": 4455,
+    "viewCount": 4457,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81277,7 +81393,7 @@
     "date": "2026-08-13",
     "publishedAt": "2026-08-13T19:40:20Z",
     "durationSec": 1630,
-    "viewCount": 514,
+    "viewCount": 517,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81393,7 +81509,7 @@
     "date": "2026-08-12",
     "publishedAt": "2026-08-12T15:32:25Z",
     "durationSec": 754,
-    "viewCount": 3449,
+    "viewCount": 3450,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81451,7 +81567,7 @@
     "date": "2026-08-12",
     "publishedAt": "2026-08-12T07:51:26Z",
     "durationSec": 2027,
-    "viewCount": 10523,
+    "viewCount": 10525,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81775,7 +81891,7 @@
     "date": "2026-08-11",
     "publishedAt": "2026-08-11T00:37:29Z",
     "durationSec": 2001,
-    "viewCount": 4606,
+    "viewCount": 4607,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82107,7 +82223,7 @@
     "date": "2026-08-09",
     "publishedAt": "2026-08-09T05:00:09Z",
     "durationSec": 515,
-    "viewCount": 5153,
+    "viewCount": 5163,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82275,7 +82391,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T23:00:11Z",
     "durationSec": 790,
-    "viewCount": 2074,
+    "viewCount": 2077,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82379,7 +82495,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T11:00:03Z",
     "durationSec": 310,
-    "viewCount": 639,
+    "viewCount": 640,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82431,7 +82547,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T05:00:18Z",
     "durationSec": 633,
-    "viewCount": 1746,
+    "viewCount": 1747,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82535,7 +82651,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T20:12:21Z",
     "durationSec": 2357,
-    "viewCount": 10710,
+    "viewCount": 10719,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82645,7 +82761,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T05:00:23Z",
     "durationSec": 388,
-    "viewCount": 233,
+    "viewCount": 234,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82749,7 +82865,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T23:00:27Z",
     "durationSec": 470,
-    "viewCount": 5683,
+    "viewCount": 5684,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82801,7 +82917,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T18:06:48Z",
     "durationSec": 4067,
-    "viewCount": 10848,
+    "viewCount": 10870,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82917,7 +83033,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T11:00:16Z",
     "durationSec": 468,
-    "viewCount": 906,
+    "viewCount": 911,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83189,7 +83305,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T11:00:20Z",
     "durationSec": 900,
-    "viewCount": 3906,
+    "viewCount": 3911,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83241,7 +83357,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T23:00:21Z",
     "durationSec": 389,
-    "viewCount": 487,
+    "viewCount": 488,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83345,7 +83461,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T21:56:36Z",
     "durationSec": 378,
-    "viewCount": 264,
+    "viewCount": 266,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83449,7 +83565,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T04:12:55Z",
     "durationSec": 2637,
-    "viewCount": 9985,
+    "viewCount": 9992,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83507,7 +83623,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T01:35:40Z",
     "durationSec": 2260,
-    "viewCount": 4820,
+    "viewCount": 4823,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83617,7 +83733,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T07:23:48Z",
     "durationSec": 2316,
-    "viewCount": 8808,
+    "viewCount": 8810,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -83779,7 +83895,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T18:47:56Z",
     "durationSec": 769,
-    "viewCount": 9608,
+    "viewCount": 9623,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -84057,7 +84173,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T17:48:48Z",
     "durationSec": 3750,
-    "viewCount": 3456,
+    "viewCount": 3460,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -84225,7 +84341,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T02:53:14Z",
     "durationSec": 4421,
-    "viewCount": 693,
+    "viewCount": 694,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -84277,7 +84393,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T12:00:37Z",
     "durationSec": 1264,
-    "viewCount": 1193,
+    "viewCount": 1194,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -84601,7 +84717,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T19:00:32Z",
     "durationSec": 413,
-    "viewCount": 534,
+    "viewCount": 535,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -84757,7 +84873,7 @@
     "date": "2026-07-31",
     "publishedAt": "2026-07-31T16:27:58Z",
     "durationSec": 914,
-    "viewCount": 5587,
+    "viewCount": 5597,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -85081,7 +85197,7 @@
     "date": "2026-07-30",
     "publishedAt": "2026-07-30T12:00:25Z",
     "durationSec": 280,
-    "viewCount": 730,
+    "viewCount": 731,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -85942,7 +86058,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T06:24:45Z",
     "durationSec": 1693,
-    "viewCount": 27598,
+    "viewCount": 27612,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -86000,7 +86116,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T19:12:27Z",
     "durationSec": 701,
-    "viewCount": 8485,
+    "viewCount": 8491,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -86168,7 +86284,7 @@
     "date": "2026-07-28",
     "publishedAt": "2026-07-28T16:50:29Z",
     "durationSec": 789,
-    "viewCount": 3544,
+    "viewCount": 3549,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -86644,7 +86760,7 @@
     "date": "2026-07-27",
     "publishedAt": "2026-07-27T18:24:59Z",
     "durationSec": 4388,
-    "viewCount": 4932,
+    "viewCount": 4934,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -87177,7 +87293,7 @@
     "date": "2026-07-27",
     "publishedAt": "2026-07-27T23:55:49Z",
     "durationSec": 567,
-    "viewCount": 982,
+    "viewCount": 989,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -87384,7 +87500,7 @@
     "date": "2026-07-26",
     "publishedAt": "2026-07-26T15:26:24Z",
     "durationSec": 1046,
-    "viewCount": 13175,
+    "viewCount": 13180,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -88940,7 +89056,7 @@
     "date": "2026-07-25",
     "publishedAt": "2026-07-25T15:28:12Z",
     "durationSec": 978,
-    "viewCount": 7921,
+    "viewCount": 7923,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -89050,7 +89166,7 @@
     "date": "2026-07-24",
     "publishedAt": "2026-07-24T15:49:31Z",
     "durationSec": 3355,
-    "viewCount": 9603,
+    "viewCount": 9606,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [

@@ -1,6 +1,6 @@
 {
   "totals": {
-    "replays": 1543,
+    "replays": 1545,
     "characters": 12,
     "players": 721,
     "byPatch": {
@@ -10,23 +10,23 @@
       "2026-09-02": 403,
       "2026-10-07": 335,
       "2026-10-28": 202,
-      "2026-11-05": 248
+      "2026-11-05": 250
     },
     "supports": 36,
-    "sidesWithSupport": 2294
+    "sidesWithSupport": 2298
   },
   "characterUsage": {
+    "ozai": 257,
+    "sokka": 161,
+    "zuko": 204,
+    "korra": 347,
     "aang": 209,
     "kyoshi": 350,
-    "zuko": 203,
     "katara": 279,
-    "korra": 346,
     "toph": 442,
-    "ozai": 256,
     "zaheer": 348,
     "nightmare-korra": 133,
     "azula": 310,
-    "sokka": 160,
     "avatar-aang": 61
   },
   "byPatchUsage": {
@@ -113,21 +113,35 @@
       "avatar-aang": 7
     },
     "2026-11-05": {
+      "ozai": 52,
+      "sokka": 31,
+      "zuko": 49,
+      "korra": 29,
       "aang": 39,
       "kyoshi": 75,
-      "zuko": 48,
       "katara": 22,
-      "korra": 28,
       "toph": 80,
-      "ozai": 51,
       "zaheer": 60,
       "nightmare-korra": 28,
       "azula": 27,
-      "sokka": 30,
       "avatar-aang": 9
     }
   },
   "playerCharacters": {
+    "datrex": {
+      "ozai": 4
+    },
+    "kfujr": {
+      "sokka": 5
+    },
+    "hikari": {
+      "zuko": 1,
+      "korra": 1
+    },
+    "red": {
+      "korra": 11,
+      "azula": 10
+    },
     "an11-mo": {
       "aang": 33
     },
@@ -191,9 +205,6 @@
     "boaz070": {
       "azula": 4
     },
-    "kfujr": {
-      "sokka": 4
-    },
     "jundo": {
       "kyoshi": 29
     },
@@ -253,10 +264,6 @@
     },
     "arinkarin": {
       "ozai": 77
-    },
-    "red": {
-      "korra": 10,
-      "azula": 10
     },
     "solve": {
       "nightmare-korra": 4,
@@ -1179,9 +1186,6 @@
     "schmeric": {
       "sokka": 1
     },
-    "datrex": {
-      "ozai": 3
-    },
     "dai": {
       "katara": 5
     },
@@ -1805,9 +1809,6 @@
     "chunugoli": {
       "toph": 4
     },
-    "hikari": {
-      "korra": 1
-    },
     "closingregent": {
       "toph": 2
     },
@@ -2348,6 +2349,10 @@
     }
   },
   "supportUsage": {
+    "firelord-sozin": 57,
+    "suki": 26,
+    "june": 92,
+    "tonraq": 26,
     "gyatso": 93,
     "appa": 41,
     "rangi": 148,
@@ -2360,22 +2365,18 @@
     "imperial-firebender": 79,
     "p'li": 60,
     "dark-spirit": 61,
-    "firelord-sozin": 56,
     "joo-dee": 32,
     "ming-hua": 74,
     "ghazan": 147,
     "ursa": 93,
-    "suki": 25,
     "the-hippo": 115,
     "general-zhao": 45,
     "guru-pathik": 10,
     "ran-and-shaw": 24,
     "yun": 59,
     "lo-and-li": 104,
-    "june": 91,
     "roku": 42,
     "momo": 50,
-    "tonraq": 25,
     "vaatu": 34,
     "princess-yue": 63,
     "master-pakku": 56,
