@@ -355,6 +355,10 @@ interface StoreEvent {
   event_name: string;
   event_type: number;
   rtime32_start_time: number;
+  /** When the post itself went up. Differs from rtime32_start_time on a
+   *  SCHEDULED event (TNS Flow State #5: posted 2026-11-20, starts 11-23), and
+   *  the news item is dated by its post, so this is the join's day. */
+  announcement_body?: { posttime?: number };
 }
 interface Build {
   buildid: string;
@@ -1052,7 +1056,10 @@ if (isMain) {
     return null;
   });
   const byKey = new Map<string, StoreEvent>(
-    (evs ?? []).map((e) => [joinKey(dayOf(e.rtime32_start_time), flatten(e.event_name)), e]),
+    (evs ?? []).map((e) => [
+      joinKey(dayOf(e.announcement_body?.posttime ?? e.rtime32_start_time), flatten(e.event_name)),
+      e,
+    ]),
   );
 
   await sleep(1_500);
