@@ -25,14 +25,16 @@
  * drawn here from the design handoff's own accents and geometry, and the
  * no-network guard below is enforced rather than asserted in prose.
  *
- * ── SEVENTEEN, NOT TWELVE ─────────────────────────────────────────────────
- * The twelve released fighters (data/characters.json) plus the five ANNOUNCED
+ * ── SEVENTEEN, NOT THIRTEEN ───────────────────────────────────────────────
+ * The thirteen released fighters (data/characters.json) plus the four ANNOUNCED
  * ones that have a name and an accent (scripts/expiries.ts UNRELEASED). The
- * sixth unreleased row is the Year 1 vote slot: it has no name, no accent and
+ * fifth unreleased row is the Year 1 vote slot: it has no name, no accent and
  * no token on purpose, so it gets no tile — a tile for it would be a fighter
- * this file invented. Drawing the other five now is what makes release day the
+ * this file invented. Drawing the other four now is what makes release day the
  * one-line change scripts/expiries.ts promises: the accent is already derived,
  * the art already exists, and `npm run data:characters` is all that is left.
+ * Tagah proved it on 2026-12-22: his tile moved from announced to released
+ * byte-identical, because nothing on a tile says which one it is.
  *
  * ── FAIL LOUD ─────────────────────────────────────────────────────────────
  * Every id must end with a real file of the right size. A missing one is a
@@ -106,6 +108,31 @@ const LICENCE = {
     'Pixel-identical to the vendor renders (mean absolute difference 3.9-24.7, against 71-73 ' +
     "between two DIFFERENT characters), i.e. the same asset re-hosted. A wiki's own fair-use " +
     'tag does not transfer, so the copies inherit the prohibition.',
+  /** The re-read the `missing-fan-kit` expiry asked for, done on 2026-12-22
+   *  BEFORE Tagah left UNRELEASED: his backstop (2026-12-21) was that expiry's
+   *  date, and dropping his row first would have moved it to 2027-07-22 with
+   *  nothing re-read. Recorded beside the first reading, never over it. */
+  reread: {
+    day: '2026-12-22',
+    source:
+      'https://reference.paramount.com/terms-of-use now 301-redirects to ' +
+      'https://www.skydance.com/terms-of-use, whose origin answers this client 403 ' +
+      '(Akamai "Access Denied"). Read in full from the Wayback capture of ' +
+      '2026-12-22T02:04:10Z (https://web.archive.org/web/20261222020410/' +
+      "https://www.skydance.com/terms-of-use), and the publisher's own " +
+      'https://www.paramountgames.com/terms-of-use read live.',
+    finding:
+      'Unchanged. The rights holder\'s terms ("Last Updated: October 7, 2026") say any use ' +
+      'of the Content "IS STRICTLY PROHIBITED WITHOUT THE PRIOR WRITTEN CONSENT OF A DULY ' +
+      'AUTHORIZED EMPLOYEE OF SKYDANCE"; paramountgames.com\'s ("Last Updated: August 7, 2025") ' +
+      'say the same of PARAMOUNT. Still no fan-content grant, no non-commercial carve-out and ' +
+      'no attribution clause.',
+    fanKit:
+      'Still none. avatarfighters.com (16 sitemap URLs: EULAs, patch notes, the Pro Bending ' +
+      'pages, an empty internal asset shelf), paramountgames.com (24 sitemap URLs, ' +
+      '/press-releases included) and the Steam store page with its four Patch 5.0 DLC pages ' +
+      'link no fan, press or media kit.',
+  },
   /** No `artCredit` in app/app.config.ts and no notice on the OG card, because
    *  nothing on this site shows the rights holder's artwork. Recorded as an
    *  explicit null rather than omitted — the siblings all carry a string here,
@@ -118,10 +145,12 @@ const LICENCE = {
  *
  * A licence re-check needs a date and this vendor has published no review
  * cadence, so the date is taken from the vendor sentence that bounds soonest:
- * the EARLIEST backstop in scripts/expiries.ts UNRELEASED — 2026-12-21, which is
- * the arithmetic on "in Patch 5.0, available December 21" (Steam, 2026-12-20)
- * for the free DLC fighter Tagah. Before that post it was 2026-12-31, from his
- * "for FREE later this year" (2026-07-23).
+ * the EARLIEST backstop in scripts/expiries.ts UNRELEASED — 2027-07-22 since
+ * 2026-12-22, the close of "Year 1" counted from launch, which every remaining
+ * row shares. Until then it was Tagah's: 2026-12-21, the arithmetic on "in
+ * Patch 5.0, available December 21" (Steam, 2026-12-20), and before that post
+ * 2026-12-31, from his "for FREE later this year" (2026-07-23). It fell due on
+ * 12-21 and was re-read on 12-22 (LICENCE.reread) before his row was dropped.
  *
  * The link is not decorative. A new fighter is new character art, and a vendor
  * that is going to publish a press or fan kit publishes it around a release.
@@ -138,8 +167,13 @@ const EXPIRY: Expiry = {
   id: 'art-licence',
   date: FAN_KIT_RECHECK,
   action:
-    `Re-read ${LICENCE.source} in full and re-check the vendor and publisher sites for a fan ` +
-    `kit or press kit. If the terms still prohibit reuse, bump this date (it is imported from ` +
+    `Re-read the rights holder's terms in full: ${LICENCE.source} now 301-redirects to ` +
+    `https://www.skydance.com/terms-of-use, whose origin answers a non-browser client 403, so ` +
+    `read that page in a browser or from its newest Wayback capture (the ` +
+    `${LICENCE.reread.day} re-read used ` +
+    `https://web.archive.org/web/20261222020410/https://www.skydance.com/terms-of-use). Then ` +
+    `re-check the vendor and publisher sites for a fan kit or press kit. If the terms still ` +
+    `prohibit reuse, bump this date (it is imported from ` +
     `the earliest backstop in scripts/expiries.ts UNRELEASED, so moving that row moves this) ` +
     `and re-run \`npm run data:art\`. If a kit HAS appeared, read its terms firsthand, record ` +
     `the reading beside this one, and only then consider an enumerate-never-construct chain — ` +
@@ -302,11 +336,11 @@ interface TokenRow {
  * Parse design/handoff/tokens.css into (id, hex, nation).
  *
  * The section comments are load-bearing here: they are the only place the
- * vendor's nation grouping is written down for the FIVE GATED fighters, whose
- * rows are not in data/characters.json. Reading them rather than hardcoding a
- * map means a fighter moved to another family in the handoff moves on the tile
- * too — and a token outside every section is a throw rather than a tile with no
- * emblem.
+ * vendor's nation grouping is written down for the GATED fighters (four since
+ * Tagah shipped), whose rows are not in data/characters.json. Reading them
+ * rather than hardcoding a map means a fighter moved to another family in the
+ * handoff moves on the tile too — and a token outside every section is a throw
+ * rather than a tile with no emblem.
  */
 async function readTokens(): Promise<TokenRow[]> {
   const css = await readFile(TOKENS, 'utf8');
@@ -323,7 +357,7 @@ async function readTokens(): Promise<TokenRow[]> {
     if (!current) {
       throw new Error(
         `design/handoff/tokens.css: --char-${tok[1]} appears before any nation section ` +
-          `comment. The section headings are how the five GATED fighters get a nation at all ` +
+          `comment. The section headings are how the GATED fighters get a nation at all ` +
           `(they are not in data/characters.json), so a token outside one has no grouping.`,
       );
     }
@@ -533,8 +567,8 @@ async function main(): Promise<void> {
       `  ${provenance.releasedTiles} released · ${provenance.announcedTiles} announced-but-` +
       `unreleased; by nation: ${byNation}\n` +
       `  fonts verified: ${proof}\n` +
-      `  no fetch: the rights holder prohibits reuse (${LICENCE.source}, read ${LICENCE.read}); ` +
-      `citation and hashes in data/art-provenance.json`,
+      `  no fetch: the rights holder prohibits reuse (${LICENCE.source}, read ${LICENCE.read}, ` +
+      `re-read ${LICENCE.reread.day}); citation and hashes in data/art-provenance.json`,
   );
 
   // ── the expiry, LAST, so the tiles are on disk before this can stop the run ─

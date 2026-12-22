@@ -12,23 +12,32 @@
  * This vendor has nothing of the kind, and pretending otherwise is the trap:
  *
  *   paramountgames.com  FIRST-PARTY AND INCOMPLETE. Its roster widget ships a
- *                       `fighters[]` array of EIGHT and simply omits Zaheer,
- *                       Ozai, Avatar Aang and Nightmare Korra. It is the only
- *                       surface that states each fighter's ELEMENT and the only
- *                       one whose keys are our ids, so it is the NAME AND NATION
- *                       CONTROL. A checker that treated it as the roster would
- *                       report four fighters as removed, every run, forever.
- *   Steam achievements  COMPLETE, KEYLESS AND MACHINE-READABLE. Twelve
- *                       `ach_match_won_<token>` rows plus an
- *                       `ach_match_won_all` aggregate. This is THE COUNT, and it
- *                       moves the day a thirteenth fighter ships — before any
- *                       store page is rewritten and before any footage reaches
- *                       the cron.
+ *                       `fighters[]` array of EIGHT (nine since Patch 5.0 put
+ *                       tagah first) and simply omits Zaheer, Ozai, Avatar Aang
+ *                       and Nightmare Korra. It is the only surface that states
+ *                       each fighter's ELEMENT and the only one whose keys are
+ *                       our ids, so it is the NAME AND NATION CONTROL. A checker
+ *                       that treated it as the roster would report four fighters
+ *                       as removed, every run, forever.
+ *   Steam achievements  COMPLETE FOR THE LAUNCH ROSTER, KEYLESS AND
+ *                       MACHINE-READABLE. Twelve `ach_match_won_<token>` rows
+ *                       plus an `ach_match_won_all` aggregate. This was meant
+ *                       to be THE COUNT, moving the day a thirteenth fighter
+ *                       shipped — and it did not move: Patch 5.0 shipped Tagah
+ *                       on 2026-12-21 with no achievement (still 42 on
+ *                       2026-12-22), and the widget was what named him. So a
+ *                       roster row may carry `steamToken: null` for a fighter
+ *                       the schema lacks, ONLY with a siteKey, and this check
+ *                       then reads that fighter off the widget: listed there is
+ *                       present, absent there is EXTRA.
  *   Steam store prose   "Choose from 12 playable characters", a third statement
  *                       of the count in a fourth place. Used as a CONTROL on the
  *                       achievement count, never as an enumeration: prose is
  *                       what a vendor forgets to update, and this vendor's own
- *                       store page still carries the wrong release date.
+ *                       store page still carries the wrong release date. It
+ *                       still said 12 the day after Tagah shipped, so with a
+ *                       fighter that has no achievement the control is a
+ *                       window rather than one number (see main).
  *
  * IT GATES ON STRUCTURE, NEVER ON A FILENAME. paramountgames.com is a Next.js
  * app and the chunk carrying `fighters[]` is content-hashed — Stage 0 read
@@ -73,13 +82,17 @@ async function main(): Promise<void> {
 
   /** roster id → the vendor keys it claims. A row with no steamToken can never
    *  be matched against the one complete enumeration, so it is a defect in
-   *  itself rather than drift. */
+   *  itself rather than drift — UNLESS the row says so: `steamToken: null` with
+   *  a siteKey is a fighter the schema really lacks (Tagah), and the widget is
+   *  its enumeration instead. A missing field is still the defect. */
   const steamTokenOf = new Map<string, string>();
   const siteKeyOf = new Map<string, string>();
   const noToken: string[] = [];
+  const achievementless: string[] = [];
   for (const c of local) {
-    const extra = c.extra as { steamToken?: string; siteKey?: string } | undefined;
+    const extra = c.extra as { steamToken?: string | null; siteKey?: string } | undefined;
     if (extra?.steamToken) steamTokenOf.set(c.id, extra.steamToken);
+    else if (extra?.steamToken === null && extra.siteKey) achievementless.push(c.id);
     else noToken.push(c.id);
     if (extra?.siteKey) siteKeyOf.set(c.id, extra.siteKey);
   }
@@ -88,6 +101,7 @@ async function main(): Promise<void> {
       'UNREADABLE',
       `✖ ${noToken.length} roster row(s) carry no extra.steamToken: ${noToken.join(', ')}\n` +
         "  Nothing can be compared against the vendor's only complete enumeration for these.\n" +
+        '  A fighter the achievement schema really lacks carries steamToken null AND a siteKey.\n' +
         '  Fix ROSTER in scripts/characters.ts.',
     );
   }
@@ -138,20 +152,48 @@ async function main(): Promise<void> {
   // vendor's own two statements disagree, neither is a trustworthy baseline and
   // a verdict about OUR roster would mean nothing — so say so rather than
   // picking a side.
-  if (scrape.statedCount !== null && scrape.statedCount !== scrape.achievementTokens.length) {
+  //
+  // A FIGHTER WITH NO ACHIEVEMENT TURNS THAT AGREEMENT INTO A WINDOW, because
+  // two things can honestly be true and nothing here can tell which:
+  //   · the prose may not count him yet. On 2026-12-22, the day after Tagah
+  //     shipped, it still said 12 — prose is what a vendor forgets to update;
+  //   · an achievement row no roster row claims may be HIS row arriving late
+  //     rather than a new fighter's, and he and it must not be counted twice.
+  // So with T rows, U of them unclaimed, and W achievement-less fighters the
+  // widget lists, the two statements agree anywhere from T − min(U, W) (the
+  // prose counts none of the W, and min(U, W) of the rows are theirs) to T + W
+  // (all distinct, all counted). Outside that window they disagree. Inside it
+  // but under T + W − min(U, W), the fewest fighters there can be, the prose is
+  // leaving one out: that is printed and read past, because the comparison
+  // below runs on the enumerations, and an unclaimed row is DRIFT there however
+  // the prose reads, so the window cannot turn a new fighter into CURRENT.
+  const tokens = new Set(scrape.achievementTokens);
+  const ourTokens = new Set(steamTokenOf.values());
+  const listedKeys = new Set(scrape.site.map((f) => f.key));
+  const widgetOnly = achievementless.filter((id) => listedKeys.has(siteKeyOf.get(id)!));
+  const unclaimed = scrape.achievementTokens.filter((t) => !ourTokens.has(t)).length;
+  const shared = Math.min(unclaimed, widgetOnly.length);
+  const most = scrape.achievementTokens.length + widgetOnly.length;
+  const fewest = scrape.achievementTokens.length - shared;
+  const stated = scrape.statedCount;
+  if (stated !== null && (stated < fewest || stated > most)) {
     return void verdict(
       'UNREADABLE',
-      `✖ the vendor's own two counts disagree: the store says "${scrape.statedCount} playable\n` +
+      `✖ the vendor's own two counts disagree: the store says "${stated} playable\n` +
         `  characters" and the achievement schema carries ${scrape.achievementTokens.length}\n` +
-        '  per-fighter rows. One of the two moved first — which is informative and is NOT a\n' +
+        '  per-fighter rows' +
+        (widgetOnly.length
+          ? `, plus ${widgetOnly.length} fighter(s) the widget lists with no achievement\n` +
+            `  (${widgetOnly.join(', ')}), so the prose could honestly say ${fewest} to ${most}`
+          : '') +
+        '. One of the two moved first — which is informative and is NOT a\n' +
         '  baseline. Read both before changing anything here.',
     );
   }
+  const proseLags = stated !== null && stated < most - shared;
 
   // The site widget is a strict SUBSET, by design. It carrying a key we have
   // never heard of is real news; it omitting one is its normal state.
-  const tokens = new Set(scrape.achievementTokens);
-  const ourTokens = new Set(steamTokenOf.values());
   const siteKeys = new Set(scrape.site.map((f) => f.key));
   const ourSiteKeys = new Set(siteKeyOf.values());
   const siteOnly = [...siteKeys].filter((k) => !ourSiteKeys.has(k)).sort();
@@ -160,24 +202,37 @@ async function main(): Promise<void> {
       'UNREADABLE',
       `✖ paramountgames.com fighters[] carries key(s) no roster row claims: ${siteOnly.join(', ')}\n` +
         '  The widget is a partial list that only ever shrinks our way, so a NEW key there is\n' +
-        '  either a fighter that shipped without an achievement (which has never happened) or\n' +
-        '  a bundle whose object shape changed under the regex. Check the chunk by hand.',
+        '  either a fighter that shipped without an achievement (Tagah did, with Patch 5.0:\n' +
+        '  add the ROSTER row with steamToken null) or a bundle whose object shape changed\n' +
+        '  under the regex. Check the chunk by hand.',
     );
   }
 
   console.log(
-    `  ${tokens.size} fighter achievement(s) upstream · ${local.length} in characters.json · ` +
-      `${scrape.site.length} in the paramountgames widget (partial, by design)`,
+    `  ${tokens.size} fighter achievement(s) upstream · ${local.length} in characters.json` +
+      (achievementless.length
+        ? ` (${achievementless.join(', ')} with no achievement, read off the widget)`
+        : '') +
+      ` · ${scrape.site.length} in the paramountgames widget (partial, by design)`,
   );
   console.log(
     `  store prose: ${scrape.statedCount ?? 'no'} playable characters · dlc ` +
       `${scrape.dlc.join(', ') || 'none'} · ${supports.length} support(s) committed`,
   );
+  if (proseLags) {
+    console.log(
+      `  ⓘ the store prose is at least ${most - shared - stated} short of the fighters the ` +
+        `schema and the widget enumerate (${widgetOnly.join(', ')}: no achievement, listed by ` +
+        `the widget). Prose lags; the enumerations below decide`,
+    );
+  }
   if (gated.size)
     console.log(`  ${gated.size} gated in UNRELEASED: ${[...gated].sort().join(', ')}`);
 
   const missing = [...tokens].filter((t) => !ourTokens.has(t)).sort();
   const extra = [...steamTokenOf.entries()].filter(([, t]) => !tokens.has(t)).sort();
+  // An achievement-less row the widget does not list is enumerated by nothing.
+  const unlisted = achievementless.filter((id) => !widgetOnly.includes(id)).sort();
 
   // Name and nation drift, from the one surface that publishes them as data.
   // Reported as DRIFT alongside a roster change rather than instead of it: a
@@ -209,11 +264,12 @@ async function main(): Promise<void> {
     }
   }
 
-  if (!missing.length && !extra.length && !renamed.length) {
+  if (!missing.length && !extra.length && !unlisted.length && !renamed.length) {
     return void verdict(
       'CURRENT',
-      '✓ roster matches the achievement schema, and the site widget agrees on every name and ' +
-        'element it publishes',
+      '✓ roster matches the achievement schema' +
+        (widgetOnly.length ? ` (and the widget, for ${widgetOnly.join(', ')})` : '') +
+        ', and the site widget agrees on every name and element it publishes',
     );
   }
 
@@ -227,6 +283,13 @@ async function main(): Promise<void> {
       `           "Toph" and "Ozai". Full runbook in scripts/expiries.ts — and remember the`,
       `           THREE SUPPORTS: a fighter with no supports is a half-added fighter, and a`,
       `           support with no index row must stay out.`,
+      ...(achievementless.length
+        ? [
+            `           OR the schema caught up: ${achievementless.join(', ')} carries steamToken`,
+            `           null for want of a row. If the achievement text names that fighter, put`,
+            `           this token on its ROSTER row instead of adding one.`,
+          ]
+        : []),
     );
   }
   for (const [id, token] of extra) {
@@ -234,6 +297,14 @@ async function main(): Promise<void> {
       `  EXTRA    ${id} (steamToken "${token}") — in characters.json, not upstream.`,
       `           Confirm before deleting: committed records already reference this id, and a`,
       `           renamed achievement looks exactly like a removed fighter from here.`,
+    );
+  }
+  for (const id of unlisted) {
+    lines.push(
+      `  EXTRA    ${id} (no achievement, siteKey "${siteKeyOf.get(id)}") — the widget does not`,
+      `           list it either, so no vendor surface enumerates it. Confirm before deleting:`,
+      `           the widget is partial by design and may have dropped it, as it omits four`,
+      `           launch fighters.`,
     );
   }
   lines.push(...renamed);

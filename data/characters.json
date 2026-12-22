@@ -35,6 +35,20 @@
     }
   },
   {
+    "id": "tagah",
+    "name": "Tagah",
+    "imgPortrait": "/img/char/tagah.webp",
+    "accent": "#F7E6C3",
+    "extra": {
+      "aliases": [],
+      "nation": "air",
+      "released": "2026-12-21",
+      "steamToken": null,
+      "siteKey": "tagah",
+      "supports": []
+    }
+  },
+  {
     "id": "katara",
     "name": "Katara",
     "imgPortrait": "/img/char/katara.webp",

@@ -703,14 +703,18 @@ export function characterNamedHits(handle: string, matcher: AliasMatcher): strin
 //   · paramountgames.com is FIRST-PARTY AND INCOMPLETE. Its roster widget ships
 //     a `fighters[]` array of EIGHT — aang, katara, zuko, toph, korra, sokka,
 //     azula, kyoshi — and simply omits zaheer, ozai, avatar-aang and
-//     nightmare-korra. It is the only surface that states each fighter's ELEMENT
-//     and the only one whose keys are the ids we chose, so it is the name and
-//     nation control; it can never be the count.
-//   · Valve's achievement schema is COMPLETE AND KEYLESS. The public
-//     GetGlobalAchievementPercentagesForApp endpoint returns 42 achievements for
-//     app 2424420, of which thirteen are `ach_match_won_*`: twelve per-fighter
-//     and one `ach_match_won_all` aggregate. Twelve is the roster, it needs no
-//     API key, and it moves the day a thirteenth fighter ships.
+//     nightmare-korra. Patch 5.0 (2026-12-21) put tagah in front of them, nine
+//     in all. It is the only surface that states each fighter's ELEMENT and the
+//     only one whose keys are the ids we chose, so it is the name and nation
+//     control; it can never be the count — and it is how a fighter with no
+//     achievement is seen at all.
+//   · Valve's achievement schema is COMPLETE FOR THE LAUNCH ROSTER AND KEYLESS.
+//     The public GetGlobalAchievementPercentagesForApp endpoint returns 42
+//     achievements for app 2424420, of which thirteen are `ach_match_won_*`:
+//     twelve per-fighter and one `ach_match_won_all` aggregate. Twelve is the
+//     launch roster and it needs no API key. It was expected to move the day a
+//     thirteenth fighter shipped, and it did not: Tagah, the first DLC fighter,
+//     shipped with Patch 5.0 and the schema was still 42 on 2026-12-22.
 //
 // A third surface states the count in PROSE — the store description's "Choose
 // from 12 playable characters" — and is used as a control on the achievement
@@ -906,16 +910,19 @@ export function parseVendorFighters(chunk: string): VendorFighter[] {
 export interface RosterScrape {
   /** The chunk the fighters were read out of, for the error messages. */
   chunkUrl: string;
-  /** paramountgames.com `fighters[]`. EIGHT today — a partial widget. */
+  /** paramountgames.com `fighters[]`. NINE since Patch 5.0 (tagah joined the
+   *  eight) — a partial widget. */
   site: VendorFighter[];
-  /** `ach_match_won_<token>` suffixes, aggregate removed. TWELVE today, and this
-   *  is the complete enumeration. */
+  /** `ach_match_won_<token>` suffixes, aggregate removed. TWELVE, and the
+   *  complete enumeration of the launch roster; Tagah has no row. */
   achievementTokens: string[];
   /** The count the store description states in prose, or null if the sentence
    *  changed shape. */
   statedCount: number | null;
-  /** Steam DLC app ids. `[5017890]` (the Deluxe Edition Upgrade) today — a
-   *  character DLC appearing here is a Year 1 Pass fighter shipping. */
+  /** Steam DLC app ids. `[5017890]` (the Deluxe Edition Upgrade) until Patch
+   *  5.0 added four on 2026-12-21: 5557680 (Tagah Character Pack), 5557690 and
+   *  5557710 (support-skin packs) and 5599090 (a stage). A character DLC
+   *  appearing here is a fighter shipping, as 5557680 was. */
   dlc: number[];
   /** The Year 1 Pass sentence, verbatim, or null if it is no longer on the
    *  page. It is the only vendor text that names the five gated fighters. */

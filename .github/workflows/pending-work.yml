@@ -69,13 +69,15 @@ jobs:
         #
         # THIS IS ALSO THE ROSTER CHECK THE CRON CAN HONESTLY RUN. The vendor-
         # facing scripts/roster-check.ts is manual; this arm is clock-and-corpus
-        # and nothing upstream can blind it. It carries three live gates on day
-        # one: the six announced-but-unreleased fighters, each with a window
-        # rather than a date the vendor never gave (checklist 11d); the SHIPPED
-        # arm, which scans the committed corpus for a gated fighter's name
-        # appearing in real footage; and the support-table sweep, which is
-        # knowingly two rows short (katara and avatar-aang own two supports each
-        # of the three the vendor states) and must not go quiet about it.
+        # and nothing upstream can blind it. It carries three live gates: the
+        # announced-but-unreleased fighters (six on day one, five since Tagah
+        # shipped with Patch 5.0), each with a window rather than a date the
+        # vendor never gave (checklist 11d); the SHIPPED arm, which scans the
+        # committed corpus for a gated fighter's name appearing in real
+        # footage; and the support-table sweep, which counts every roster
+        # fighter short of the three supports the vendor states (two rows short
+        # on day one, closed 2026-10-15; Tagah's three since 2026-12-22) and
+        # must not go quiet about it.
         #
         # THE HELD-HANDLE ARM reads the committed data/review-queue.json: every
         # 'fighter-named-handle' item is a record the parse held because its

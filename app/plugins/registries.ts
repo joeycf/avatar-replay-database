@@ -17,8 +17,8 @@ import type { Character, KnownStats, Player } from '@engine/types';
  * registry. Both are copied into public/data by nuxt.config's build:before
  * hook and read under the base path at runtime.
  *
- * Avatar's registries are the platform's smallest — a 12-fighter roster and a
- * player list in the low hundreds — so the cost argument that dominates on
+ * Avatar's registries are the platform's smallest — a 13-fighter roster and a
+ * player list in the hundreds — so the cost argument that dominates on
  * Strive does not arise here. The support namespace is not a registry: it is
  * carried on the record and resolved through the same characters.json rows
  * (`supports`), because a support is a property of a pick, not an entity with

@@ -47,8 +47,9 @@
  * Every sibling's version of this table is keyed on a release date, because
  * every sibling's vendor published one. THIS VENDOR PUBLISHED NONE, for any of
  * its six announced fighters, until it dated Tagah on 2026-12-20 ("in Patch
- * 5.0, available December 21"). Its exact words for the Year 1 Pass are still
- * "over the course of the season". The only "Fall 2026" in existence is on a
+ * 5.0, available December 21") — and he shipped on that day and left this
+ * table on 2026-12-22. Its exact words for the Year 1 Pass are still "over the
+ * course of the season". The only "Fall 2026" in existence is on a
  * fan wiki — and it has already leaked into this repo once, at
  * design/handoff/tokens.css:67, which describes Tagah as "Fall 2026 (announced
  * 2026-07-23, exact date pending)". That sentence is a third-party guess
@@ -61,9 +62,11 @@
  *   1. SHIPPED — the fighter's own name is in the committed corpus. Footage
  *      exists before an announcement reaches anyone here, and it is measured
  *      with the SAME matcher the parser uses, not a lookalike regex.
- *   2. BACKSTOP — the vendor's own window has closed. "later this year",
- *      published 2026-07-23, cannot still be true on 2027-01-01. That is
- *      arithmetic on the vendor's sentence, not a guess at a day.
+ *   2. BACKSTOP — the vendor's own window has closed. "Year 1", counted from
+ *      the vendor's own 2026-07-23 launch, cannot still be true on 2027-07-23,
+ *      and Tagah's "available December 21" could not be on 12-22 (his row was
+ *      due from that day, the day he was promoted). That is arithmetic on the
+ *      vendor's sentence, not a guess at a day.
  *   3. REVIEW — a date to LOOK AGAIN, labelled as such in the row and in the
  *      action text. It buys nothing except somebody running
  *      `npm run data:roster-check`, which is the real detector.
@@ -82,6 +85,7 @@ import type { Expiry, ReviewQueueItem, SupportRecord } from '../types/index';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const SUPPORTS_FILE = join(ROOT, 'data/supports.json');
+const CHARACTERS_FILE = join(ROOT, 'data/characters.json');
 const REPLAYS = join(ROOT, 'data/replays.json');
 
 /**
@@ -89,8 +93,9 @@ const REPLAYS = join(ROOT, 'data/replays.json');
  * by us: "Support Characters — Choose from three support characters to
  * accompany your fighter" (Steam appdetails 2424420 detailed_description, and
  * the identical sentence on the PlayStation and Xbox store pages; re-read live
- * 2026-09-18). Twelve fighters × three is the 36 the support gate counts down
- * from.
+ * 2026-09-18). Thirteen fighters × three is the 39 the support gate counts down
+ * from: 36 for the twelve launch fighters, and Tagah's three since he shipped
+ * on 2026-12-21.
  */
 export const SUPPORTS_PER_FIGHTER = 3;
 
@@ -115,8 +120,15 @@ export const SUPPORTS_PER_FIGHTER = 3;
  * Tōkon's CONFIRMED_QUIET_THROUGH records a patch feed read as quiet
  * (tokon-replay-database/scripts/patches.ts). Bump it only after an actual
  * sweep — its whole value is that it is a claim about work done.
+ *
+ * SWEPT AGAIN 2026-12-22, for Tagah's promotion: `data:theater -- --full`, 26
+ * pages, 1,254 rows, 2,508 sides (entry ids 481582-517092, VODs uploaded
+ * 2026-07-02..2026-12-20). The support column holds the 36 rows, `Admiral Zhao`
+ * (general-zhao's alias) and 42 blank sides — no new name — and no row names
+ * Tagah, so he is the one fighter short, with none of three. The arm below
+ * counts him from the roster, not from the support table he is absent from.
  */
-export const SUPPORTS_SWEPT_THROUGH = '2026-10-15';
+export const SUPPORTS_SWEPT_THROUGH = '2026-12-22';
 
 /**
  * How long a support sweep stays fresh.
@@ -132,8 +144,10 @@ export const SUPPORTS_SWEPT_THROUGH = '2026-10-15';
 const SUPPORT_SWEEP_STALE_DAYS = 30;
 
 /**
- * Announced-but-unreleased fighters. SIX ROWS — FIVE NAMED FIGHTERS AND ONE
- * UNNAMED SLOT — AND FOUR OF THEM ARE ONE SENTENCE'S WORTH OF EVIDENCE.
+ * Announced-but-unreleased fighters. FIVE ROWS — FOUR NAMED FIGHTERS AND ONE
+ * UNNAMED SLOT — AND ALL FIVE ARE ONE SENTENCE'S WORTH OF EVIDENCE. The sixth,
+ * Tagah, shipped with Patch 5.0 on 2026-12-21 and is on the roster
+ * (scripts/characters.ts) since 2026-12-22.
  *
  * The Year 1 Pass is sold with its contents named and its schedule not:
  * "Adds five iconic characters over the course of the season: Iroh, Ty Lee, Lin
@@ -183,9 +197,9 @@ export interface UnreleasedFighter {
   note: string;
 }
 
-// The REVIEW date on the four Pass rows, the vote slot and Tagah. A look-again
-// date, never a release date: nothing here is written into `window`, and no
-// roster row will ever be created from it.
+// The REVIEW date on the four Pass rows and the vote slot (and on Tagah until he
+// shipped). A look-again date, never a release date: nothing here is written
+// into `window`, and no roster row will ever be created from it.
 //
 // FIRST SET to 2026-10-13, the day after EVO France closed (10–12 October), on a
 // third-party expectation — rooflemonger's PAX West recap (ANQaLj6tpOs,
@@ -242,6 +256,11 @@ export interface UnreleasedFighter {
 // post puts on the vendor's calendar (the game's Winter Sale discount "ends
 // January 4"). Tagah's promotion reads the Patch 5.0 notes first; if they date
 // a Pass fighter or name the vote's winner, bring this forward then.
+// READ 2026-12-22, with that promotion: Patch 5.0 shipped Tagah on 12-21 and
+// his row has left this table. Its notes (paramountgames.com, "(Patch 5.0)"),
+// the Steam post and the four new DLC (Tagah, two support-skin packs, a stage)
+// date no Pass fighter and name no vote winner, and the store's Year 1 Pass
+// sentence is unchanged, so 2027-01-04 stands.
 const REVIEW_AFTER = '2027-01-04';
 const YEAR_1_PASS_SENTENCE =
   'Adds five iconic characters over the course of the season: Iroh, Ty Lee, ' +
@@ -319,22 +338,14 @@ export const UNRELEASED: UnreleasedFighter[] = [
     reviewAfter: REVIEW_AFTER,
     note: 'Year 1 Pass slot five, unnamed. Candidates reported from the vendor\'s EVO 2026 panel: Tenzin, Kuvira, Amon, King Bumi, Asami Sato. The vote is a Digital Deluxe pre-order privilege ("Players who pre-order the Digital Deluxe Edition can vote to choose the final character in the Year 1 Pass!", Xbox 9N4WK9FB0SHV). No winner has been announced on any vendor surface. On reveal: split this row into a named one, get an accent from a Claude Design session, and leave this one deleted.',
   },
-  {
-    id: 'tagah',
-    name: 'Tagah',
-    aliases: [],
-    window: 'in Patch 5.0, available December 21',
-    source: 'https://store.steampowered.com/news/app/2424420/view/391413824907903567',
-    // "Tagah joins Avatar Legends: The Fighting Game in Patch 5.0, available
-    // December 21!", posted on Steam 2026-12-20, cannot still be true on
-    // 2026-12-22. Arithmetic on the vendor's own sentence. Until that post the
-    // only bounding sentence was "for FREE later this year" (2026-07-23), which
-    // gave 2026-12-31.
-    backstop: '2026-12-21',
-    reviewAfter: REVIEW_AFTER,
-    accent: '#F7E6C3',
-    note: 'Free DLC, announced 2026-07-23 on the vendor\'s X account ("for FREE later this year", https://x.com/avatar_fighters/status/2080398201811558791) and its YouTube (RCqSVv1GnlY). The 2026-12-14 teaser (ZdTuTLJPrdY) put him in Patch 5.0; the 2026-12-20 reveal (hF62IQPJxJQ) and Steam post date it December 21 and make him free to claim "From Dec 21 - Dec 27" ("Once claimed, it\'s yours to keep"). When Patch 5.0 ships it needs its own PATCHES row as well as this promotion. DO NOT RE-READ design/handoff/tokens.css:67 AS A SOURCE — it says "Fall 2026", the vendor never did, and that phrase exists only on a fan wiki. Not part of the Year 1 Pass.',
-  },
+  // TAGAH LEFT THIS TABLE ON 2026-12-22. Announced 2026-07-23 as free DLC "for
+  // FREE later this year" (x.com/avatar_fighters/status/2080398201811558791),
+  // dated by the vendor on 2026-12-20 ("Tagah joins Avatar Legends: The
+  // Fighting Game in Patch 5.0, available December 21!"), and shipped that day
+  // with Patch 5.0 (scripts/patches.ts). His row was due as BACKSTOP from 12-22
+  // and was cleared by promoting him, never by re-dating it. The design
+  // handoff's "Fall 2026" for him (design/handoff/tokens.css:67) was a fan
+  // wiki's guess and the vendor never said it.
 ];
 
 const today = (): string => new Date().toISOString().slice(0, 10);
@@ -418,6 +429,25 @@ async function readSupports(): Promise<SupportRecord[] | null> {
   }
 }
 
+/** Every fighter a support count is owed to: the roster's ids from
+ *  data/characters.json, plus any owner the support table names, sorted. The
+ *  roster is what puts a fighter with NO support in the list at all; the owners
+ *  keep a short fighter visible if the roster file cannot be read. */
+async function fightersOf(supports: SupportRecord[]): Promise<string[]> {
+  let roster: string[] = [];
+  try {
+    const parsed = JSON.parse(await readFile(CHARACTERS_FILE, 'utf8')) as unknown;
+    if (Array.isArray(parsed)) {
+      roster = (parsed as { id?: unknown }[])
+        .map((c) => c.id)
+        .filter((id): id is string => typeof id === 'string');
+    }
+  } catch {
+    roster = [];
+  }
+  return [...new Set([...roster, ...supports.map((s) => s.owner)])].sort();
+}
+
 /**
  * Which of the three triggers fired, carried on the row rather than left for a
  * caller to re-derive from prose.
@@ -468,41 +498,52 @@ export async function dueExpiries(asOf: string = today()): Promise<DueExpiry[]> 
       date: seen ? asOf : backstopPassed ? u.backstop! : u.reviewAfter,
       action:
         `${headline} Run \`npm run data:roster-check\` — it reads Valve's achievement schema for ` +
-        `app 2424420, which gains an \`ach_match_won_<token>\` row the day a fighter ships and ` +
-        `is the only complete machine-readable enumeration of this roster. IF THEY HAVE ` +
-        `SHIPPED: add a ROSTER row in scripts/characters.ts with the vendor's SHORT display ` +
-        `name (the achievement text and the patch notes, never the handoff's longer form), its ` +
-        `\`steamToken\` from that schema, its \`siteKey\` if the paramountgames widget now lists ` +
-        `it, its nation, and the aliases its uploaders actually write — respecting ` +
-        `BANNED_ALIASES, which already refuses \`Beifong\` because two Beifongs cannot share a ` +
-        `surname. Add its THREE supports to SUPPORTS with an index row id each; a support with ` +
-        `no index row stays out. ${
+        `app 2424420, which carries an \`ach_match_won_<token>\` row for every launch fighter, ` +
+        `and the paramountgames widget, which was the only vendor list to name Tagah when ` +
+        `Patch 5.0 shipped him with no achievement. IF THEY HAVE SHIPPED: add a ROSTER row in ` +
+        `scripts/characters.ts with the vendor's SHORT display name (the achievement text and ` +
+        `the patch notes, never the handoff's longer form), its \`steamToken\` from that schema ` +
+        `(null, never derived, when the schema has no row — it then needs the \`siteKey\`), its ` +
+        `\`siteKey\` if the paramountgames widget now lists it, its nation, and the aliases its ` +
+        `uploaders actually write — respecting BANNED_ALIASES, which already refuses ` +
+        `\`Beifong\` because two Beifongs cannot share a surname. Add its THREE supports to ` +
+        `SUPPORTS with an index row id each; a support with no index row stays out, and a ` +
+        `fighter the index has not printed at all carries \`supportsPending\` with the sweep ` +
+        `that found none. The patch that shipped it needs its own PATCHES row, and if ` +
+        `\`npm run data:art\` asks for its licence re-read, do that before dropping this row: ` +
+        `its date is this table's earliest backstop. ${
           u.accent
             ? `The accent is already derived: --char-${u.id} ${u.accent} in ` +
               `design/handoff/tokens.css and app/app.config.ts.`
             : `Get an accent from a Claude Design session — never invent one — and add ` +
               `--char-<id> to design/handoff/tokens.css AND accents in app/app.config.ts; ` +
               `scripts/characters.ts fails on either one missing.`
-        } Drop this row from UNRELEASED, then run \`npm run data:characters\` and ` +
-        `\`npm run data:art\`. IF THEY HAVE NOT SHIPPED: re-date \`reviewAfter\` and say in the ` +
-        `note what you checked — do not delete the row, and do not write a release date the ` +
-        `vendor has not published.`,
+        } Drop this row from UNRELEASED, then run \`npm run data:characters\`, ` +
+        `\`npm run data:art\` and \`npm run data:og\`. IF THEY HAVE NOT SHIPPED: re-date ` +
+        `\`reviewAfter\` and say in the note what you checked — do not delete the row, and do ` +
+        `not write a release date the vendor has not published.`,
     });
   }
 
   // ── 2. THE SUPPORT NAMESPACE'S OWN SHORTFALL ─────────────────────────────
-  // The vendor states three per fighter and the index has evidenced 34 of 36.
+  // The vendor states three per fighter. The index has evidenced all 36 of the
+  // launch roster's (34 until 2026-10-15) and none of Tagah's three.
   //
   // WHICH FIGHTERS ARE SHORT IS DATA-DRIVEN: it counts data/supports.json rather
   // than restating a number, so the row disappears the moment somebody evidences
   // a missing support and reappears if a row is ever deleted. WHEN IT FIRES is
   // the sweep cadence, not the shortfall — see SUPPORTS_SWEPT_THROUGH for why a
   // gap nobody here can close must not be a gate that is due every day.
+  //
+  // THE FIGHTERS COME FROM THE ROSTER, NOT FROM THE SUPPORT TABLE'S OWNERS. A
+  // fighter with NO support (Tagah, since 2026-12-22) owns no row there, so a
+  // list of owners never contains him and he could never be short. The owners
+  // are still added in, so an unreadable roster cannot hide a short one.
   const supports = await readSupports();
   const sweepAge = daysBetween(SUPPORTS_SWEPT_THROUGH, asOf);
   if (supports?.length && sweepAge > SUPPORT_SWEEP_STALE_DAYS) {
     const index = buildSupportIndex(supports);
-    const owners = [...new Set(supports.map((s) => s.owner))].sort();
+    const owners = await fightersOf(supports);
     for (const owner of owners) {
       const have = index.supportsOf(owner);
       if (have.length >= SUPPORTS_PER_FIGHTER) continue;
@@ -511,10 +552,10 @@ export async function dueExpiries(asOf: string = today()): Promise<DueExpiry[]> 
         id: owner,
         date: SUPPORTS_SWEPT_THROUGH,
         action:
-          `${owner} owns ${have.length} support(s) (${have.join(', ')}) and the vendor states ` +
-          `${SUPPORTS_PER_FIGHTER} ("Choose from three support characters to accompany your ` +
-          `fighter"). The index has not been swept for ${sweepAge} days. The missing one is not a ` +
-          `bug and not a guess — it is a name the index has never printed. Re-sweep ` +
+          `${owner} owns ${have.length} support(s) (${have.join(', ') || 'none'}) and the ` +
+          `vendor states ${SUPPORTS_PER_FIGHTER} ("Choose from three support characters to ` +
+          `accompany your fighter"). The index has not been swept for ${sweepAge} days. The missing ` +
+          `one is not a bug and not a guess — it is a name the index has never printed. Re-sweep ` +
           `https://replaytheater.app/api/matches?game=avatar (paged, >=1.5s apart, quota-free) ` +
           `and read the char2 column on this fighter's rows. IF A NEW NAME APPEARS: add it to ` +
           `SUPPORTS in scripts/characters.ts with its row id as evidence, and remove it from ` +
@@ -688,17 +729,17 @@ if (isMain && process.argv.includes('--check')) {
   );
   // THE STANDING GAPS ARE PRINTED ON THE HAPPY PATH TOO. A gate on a cadence is
   // quiet between sweeps by design, and "quiet" must not read as "complete" —
-  // the support table is knowingly two rows short and that has to be visible on
-  // the run that says everything is fine.
+  // the support table is knowingly short (two rows until 2026-10-15; Tagah's
+  // three since 2026-12-22) and that has to be visible on the run that says
+  // everything is fine. Counted over the roster, like the arm above.
   const committed = await readSupports();
   if (committed?.length) {
     const index = buildSupportIndex(committed);
-    const short = [...new Set(committed.map((s) => s.owner))]
-      .filter((o) => index.supportsOf(o).length < SUPPORTS_PER_FIGHTER)
-      .sort();
+    const fighters = await fightersOf(committed);
+    const short = fighters.filter((o) => index.supportsOf(o).length < SUPPORTS_PER_FIGHTER);
     console.log(
       `  supports: ${committed.length} of ${
-        [...new Set(committed.map((s) => s.owner))].length * SUPPORTS_PER_FIGHTER
+        fighters.length * SUPPORTS_PER_FIGHTER
       } evidenced, last swept ${SUPPORTS_SWEPT_THROUGH} (${daysBetween(
         SUPPORTS_SWEPT_THROUGH,
         today(),

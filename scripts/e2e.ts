@@ -361,13 +361,14 @@ check(
 // normalised; anything else it rewrites prints both values and fails here.
 //
 // THE CONFIG DECLARES MORE THAN THE ROSTER, ON PURPOSE, and that asymmetry is
-// the interesting half. app.config.ts carries an accent for the five announced-
-// but-unreleased fighters too, so the day one ships the skin is already there.
+// the interesting half. app.config.ts carries an accent for the announced-but-
+// unreleased fighters too (four since Tagah shipped on 2026-12-21), so the day
+// one ships the skin is already there.
 // An accent belonging to NEITHER the roster nor scripts/expiries.ts UNRELEASED
 // is an orphan: a typo'd id, or a fighter somebody added to one file and not the
 // other. The two files are on separate TypeScript tracks (app/ vs scripts/), so
 // this is the only place they meet.
-console.log('\n▶ accents (12 roster + the announced-but-unreleased rows)\n');
+console.log('\n▶ accents (the roster + the announced-but-unreleased rows)\n');
 const characters = JSON.parse(src('data/characters.json')) as {
   id: string;
   accent: string;

@@ -204,7 +204,8 @@ export interface Disagreement {
 /** A roster id the catalogue has no word for, and the id it writes instead.
  *  DERIVED per run, never declared — the day a fighter is renamed upstream the
  *  derivation reads the change instead of needing an edit. Nothing derives today:
- *  the catalogue writes all 12 released fighters and every one resolves. */
+ *  the catalogue writes all 12 launch fighters (it has no Tagah row yet) and
+ *  every one resolves. */
 export interface BlindSpot {
   id: string;
   mergedInto: string;

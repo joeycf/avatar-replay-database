@@ -1473,6 +1473,37 @@ const CONTROLS: Control[] = [
     names: /toph is in ROSTER and in UNRELEASED/,
     inject: () => sub('scripts/expiries.ts', "    id: 'iroh',", "    id: 'toph',"),
   },
+  {
+    // A FIGHTER WITH NO ACHIEVEMENT (Tagah, since 2026-12-22) is enumerated by
+    // the paramountgames widget alone, so his row must carry the widget's key:
+    // a null steamToken with no siteKey is a fighter no vendor surface can
+    // confirm. The day his achievement lands and the row takes a token, this
+    // injection stops being a defect and the control fails on exit 0 — move it
+    // to the next null-token row then, or delete it if there is none.
+    name: 'roster: a fighter with no achievement (steamToken null) loses the widget key that enumerates him',
+    cmd: ['tsx', 'scripts/characters.ts'],
+    files: ['data/characters.json', 'data/supports.json', 'scripts/characters.ts'],
+    names: /tagah: steamToken is null and there is no siteKey/,
+    inject: () =>
+      sub(
+        'scripts/characters.ts',
+        "    name: 'Tagah',\n    siteKey: 'tagah',\n",
+        "    name: 'Tagah',\n",
+      ),
+  },
+  {
+    // AN EMPTY SUPPORT SET IS A TABLE THAT LOST ITS OWNER COLUMN, unless the row
+    // says why: a fighter the index has never printed carries supportsPending
+    // with the sweep that found nothing, and gate 3 exempts only that. Renamed
+    // away, Tagah's empty set must be refused. The anchor is his note, which
+    // gate 3 makes him drop the day his first support lands — move the control
+    // to the next row that carries one then, or delete it.
+    name: 'roster: a fighter owns no supports and carries no supportsPending to say why',
+    cmd: ['tsx', 'scripts/characters.ts'],
+    files: ['data/characters.json', 'data/supports.json', 'scripts/characters.ts'],
+    names: /tagah owns no supports at all/,
+    inject: () => sub('scripts/characters.ts', '    supportsPending:\n', '    supportsPendingX:\n'),
+  },
 
   // ── the roster scrape (scripts/roster.ts), through the exported API ──────
   // 2026-10-15: at least twice, for ~5 minutes each, Akamai answered the BARE
@@ -2041,6 +2072,30 @@ const CONTROLS: Control[] = [
       return true;
     },
   },
+  {
+    // THE SUPPORTS ARM COUNTS FIGHTERS FROM THE ROSTER. A fighter with NO
+    // support row (Tagah, since 2026-12-22) is in no list of support owners, so
+    // an arm that counted owners could never call him short. Backdating the
+    // sweep makes the arm due, and the run must name him with none of three.
+    // Anchored on the declaration's shape, not its date, because that date is
+    // bumped by design after every sweep. When his supports land no fighter is
+    // short and this exits 0: aim it at the next fighter carrying
+    // supportsPending then, or delete it.
+    name: 'expiries: a fighter with no support row at all is still counted short (the arm reads the roster)',
+    cmd: ['tsx', 'scripts/expiries.ts', '--check'],
+    files: ['scripts/expiries.ts'],
+    names: /tagah owns 0 support\(s\) \(none\)/,
+    inject: () => {
+      const at = /^export const SUPPORTS_SWEPT_THROUGH = '\d{4}-\d{2}-\d{2}';$/m;
+      const s = read('scripts/expiries.ts');
+      if (s.split(at).length !== 2) return false;
+      write(
+        'scripts/expiries.ts',
+        s.replace(at, "export const SUPPORTS_SWEPT_THROUGH = '2026-10-15';"),
+      );
+      return true;
+    },
+  },
 
   // ── emit: the two-schema boundary (scripts/emit.ts) ──────────────────────
   {
@@ -2187,6 +2242,11 @@ const DECLARED_GAPS: string[] = [
   'art: FAIL LOUD on any vendor art fetch (checklist 15). scripts/art.ts has not shipped yet — ' +
     'when it does, the control is to point its fetcher at the prohibited source and require a ' +
     'refusal BEFORE anything is written under public/.',
+  'roster: supportsPending left beside an evidenced support. Gate 3 refuses it, and the refusal ' +
+    'was made red by hand on 2026-12-22 (badgermole’s owner moved to tagah: "tagah owns 1 ' +
+    'support(s) (badgermole) and still carries supportsPending"). It can only fire while a ROSTER ' +
+    'row carries the note, which is Tagah’s alone and goes the day his first support lands, so ' +
+    'it has no standing control; its twin, an empty set WITHOUT the note, is controlled above.',
 ];
 
 // ── snapshot / restore ──────────────────────────────────────────────────────

@@ -17,13 +17,16 @@
  *    and the Steam achievement token for all twelve. Enumerated 2026-09-16 and
  *    re-verified live 2026-09-18 against both surfaces;
  *    `npx tsx scripts/roster.ts --scrape` re-runs that enumeration and
- *    `npm run data:roster-check` turns it into a verdict.
+ *    `npm run data:roster-check` turns it into a verdict. Since 2026-12-22 also
+ *    Tagah, the first DLC fighter (Patch 5.0, 2026-12-21), who has a widget key
+ *    and NO achievement token — see `steamToken`.
  *
  * 2. SUPPORTS below: thirty-six rows, every one carrying an index row id and a
  *    video as its evidence — the vendor's store copy reads "Choose from three
- *    support characters to accompany your fighter" and there are twelve
+ *    support characters to accompany your fighter" and there are twelve launch
  *    fighters. The last two were held out until the index printed them; see the
- *    table's header.
+ *    table's header. Tagah owns none yet, because the index has printed no
+ *    Tagah row; see `supportsPending`.
  *
  * 3. design/handoff/tokens.css: the accents, read from its `--char-<id>` block.
  *    THE DESIGN TOKENS ARE THE SOURCE OF TRUTH. app/app.config.ts transcribes
@@ -143,35 +146,63 @@ interface RosterEntry {
   id: string;
   /** The vendor's short display name. See the header. */
   name: string;
-  /** `fighters[].key` on paramountgames.com. Present on the EIGHT the roster
-   *  widget lists; absent on zaheer, ozai, avatar-aang and nightmare-korra,
-   *  which the widget simply omits. An absent key is not a defect — it is why
-   *  the Steam token below is the enumeration and this is only the control. */
+  /** `fighters[].key` on paramountgames.com. Present on the NINE the roster
+   *  widget lists (tagah joined it with Patch 5.0, as the widget's first
+   *  entry); absent on zaheer, ozai, avatar-aang and nightmare-korra, which the
+   *  widget simply omits. An absent key is not a defect — it is why the Steam
+   *  token below is the enumeration and this is only the control. */
   siteKey?: string;
   /** The `ach_match_won_<token>` suffix in Valve's public achievement schema.
-   *  Present on ALL TWELVE, keyless, and the only complete machine-readable
-   *  enumeration of this roster anywhere. Two are not derivable from the id and
-   *  that is exactly why they are written down: `aang_avchar` and
-   *  `korra_nightmare`. */
-  steamToken: string;
+   *  Present on all twelve launch fighters, keyless, and their only complete
+   *  machine-readable enumeration anywhere. Two are not derivable from the id
+   *  and that is exactly why they are written down: `aang_avchar` and
+   *  `korra_nightmare`.
+   *
+   *  NULL MEANS THE SCHEMA HAS NO ROW FOR THIS FIGHTER, MEASURED — never "not
+   *  looked up", and never a token derived from the id. Tagah is the one case:
+   *  Patch 5.0 shipped him without an achievement (42 achievements and 13
+   *  `ach_match_won_*` rows before and after, read 2026-12-22 from
+   *  GetGlobalAchievementPercentagesForApp, the store's appdetails and the
+   *  community stats page). A null row MUST carry a siteKey, because the widget
+   *  is then the only vendor enumeration it has, and roster-check holds it to
+   *  that. The day the schema gains his row, roster-check reports the new token
+   *  as MISSING — put it here then. */
+  steamToken: string | null;
   nation: Nation;
-  /** ISO day the fighter became playable. All twelve shipped at launch. */
+  /** ISO day the fighter became playable. The twelve launch fighters shipped
+   *  2026-07-23; a DLC fighter takes its patch's day by the scripts/patches.ts
+   *  rule, which is the day its records start filing under that patch. */
   released: string;
   aliases: string[];
+  /** Why this fighter owns NO support row yet, with the sweep that found none.
+   *  Set only while the index has printed no row for the fighter — gate 3
+   *  refuses an empty support set without it, and refuses it beside even one
+   *  evidenced support, so it cannot outlive the first index row. The supports
+   *  arm of scripts/expiries.ts counts the fighter as short in the meantime. */
+  supportsPending?: string;
 }
 
 /**
- * The twelve launch fighters. There is no thirteenth, and the five that are
- * announced are in UNRELEASED (scripts/expiries.ts) rather than here.
+ * The twelve launch fighters and Tagah, the first DLC fighter (Patch 5.0,
+ * 2026-12-21; promoted 2026-12-22). The five still announced are in UNRELEASED
+ * (scripts/expiries.ts) rather than here.
  *
- * THE COUNT IS STATED BY THE VENDOR IN THREE PLACES and enumerated in one:
- * "Choose from 12 playable characters" appears in the Steam, PlayStation and
- * Xbox store copy; the achievement schema carries twelve `ach_match_won_*` rows
- * plus an `ach_match_won_all` aggregate; and the index source's fighter column
- * holds exactly twelve distinct values across all 516 sides. The
- * paramountgames.com roster widget shows eight and is the odd one out — it is
+ * THE LAUNCH COUNT IS STATED BY THE VENDOR IN THREE PLACES and enumerated in
+ * one: "Choose from 12 playable characters" appears in the Steam, PlayStation
+ * and Xbox store copy; the achievement schema carries twelve `ach_match_won_*`
+ * rows plus an `ach_match_won_all` aggregate; and the index source's fighter
+ * column holds exactly twelve distinct values across all 516 sides. The
+ * paramountgames.com roster widget showed eight and was the odd one out — it is
  * first-party, it is incomplete, and a checker that treated it as the roster
  * would report four fighters as removed.
+ *
+ * TAGAH BROKE THE ENUMERATION THE OTHER WAY. Patch 5.0 gave him no achievement
+ * (still 42, read 2026-12-22), the store sentence still said 12 that day, and
+ * the widget was the first vendor surface to list him: `{key:"tagah",
+ * element:"air", name:"Tagah"}`, first of its nine entries. His Steam
+ * DLC is 5557680, "Tagah Character Pack" ("Tagah as a playable character"). So
+ * the achievement schema is the complete enumeration of the LAUNCH roster only,
+ * and roster-check reads a DLC fighter's presence off the widget instead.
  *
  * `Avatar Aang` and `Nightmare Korra` ARE SEPARATE SLOTS, not modes, and four
  * independent surfaces say so: their own win achievements
@@ -205,6 +236,38 @@ const ROSTER: RosterEntry[] = [
     nation: 'air',
     released: '2026-07-23',
     aliases: [],
+  },
+  {
+    // THE FIRST DLC FIGHTER. Free to claim Dec 21-27, then $6.99 (Steam DLC
+    // 5557680, "Tagah Character Pack"); shipped with Patch 5.0, whose notes open
+    // "NEW DLC CHARACTER: TAGAH!". `Tagah` is the vendor's one spelling on every
+    // surface: the widget's fighters[].name, the Steam post and DLC page, the
+    // notes, and the 12-14 teaser, 12-20 reveal and 12-21 launch videos
+    // (ZdTuTLJPrdY, hF62IQPJxJQ, ntuwBzYzB1M).
+    id: 'tagah',
+    name: 'Tagah',
+    siteKey: 'tagah',
+    // NO ACHIEVEMENT, so null rather than a token derived from the id — see
+    // RosterEntry.steamToken. roster-check reads him off the widget instead.
+    steamToken: null,
+    // fighters[].element "air"; the DLC page's own words are "Tagah evokes a
+    // bygone era with his airbending", and tokens.css already files him under
+    // Air Nomads.
+    nation: 'air',
+    released: '2026-12-21',
+    // MINED AND EMPTY. No upload on the 28 fetched title channels names him as
+    // a played fighter between the build (2026-12-21T17:00:47Z) and the
+    // 2026-12-22 fetch: the one Avatar upload in that window is a redVsFantasy
+    // stream ("Computa Take Away Kyoshi's Flow", 8OBanHF2MC8), and the index
+    // has no Tagah row. The matcher already takes `TAGAH` and `tagah`; a
+    // spelling joins here when a title buys a record with it.
+    aliases: [],
+    supportsPending:
+      'The index has printed no Tagah row: the 2026-12-22 full sweep read 26 pages, ' +
+      '1,254 entries and 2,508 sides (entry ids 481582-517092, VODs uploaded ' +
+      '2026-07-02..2026-12-20), and its support column holds only the 36 rows below, ' +
+      "`Admiral Zhao` (general-zhao's alias) and 42 blank sides. No vendor surface names " +
+      'his supports either (the Patch 5.0 notes, the Steam post, DLC 5557680).',
   },
   // ── Water Tribe ──────────────────────────────────────────────────────────
   {
@@ -353,6 +416,11 @@ const ROSTER: RosterEntry[] = [
  * index's own support column: Hakoda once under Katara (row 502327), Guru Pathik
  * five times under Avatar Aang (earliest row 498676). They are rows below now,
  * with that evidence, and the bans are lifted.
+ *
+ * TAGAH, THE THIRTEENTH FIGHTER, HAS NO ROW HERE YET. The 2026-12-22 sweep (26
+ * pages, 1,254 rows, 2,508 sides) has no Tagah side, so there is no support
+ * column to read for him, and a support nobody has evidenced stays out exactly
+ * as Hakoda and Guru Pathik did. His ROSTER row says so in `supportsPending`.
  *
  * SPELLINGS ARE THE INDEX'S, NOT THE BRIEF'S, and the difference is not
  * academic: the brief writes `Boulder`, `Pakku`, `Ming Hua`, `Ran & Shaw`,
@@ -962,6 +1030,18 @@ async function main(): Promise<void> {
       if (owner) errs.push(`siteKey "${c.siteKey}" claimed by both ${owner} and ${c.id}`);
       seenSiteKey.set(c.siteKey, c.id);
     }
+    if (c.steamToken === null) {
+      // No achievement, measured: the widget is this row's only vendor
+      // enumeration, so a null token without a siteKey is a fighter nothing
+      // upstream can confirm (RosterEntry.steamToken).
+      if (!c.siteKey) {
+        errs.push(
+          `${c.id}: steamToken is null and there is no siteKey — a fighter with no achievement ` +
+            `row must be listed by the paramountgames widget, or no vendor surface enumerates it`,
+        );
+      }
+      continue;
+    }
     const tokenOwner = seenSteamToken.get(c.steamToken);
     if (tokenOwner)
       errs.push(`steamToken "${c.steamToken}" claimed by both ${tokenOwner} and ${c.id}`);
@@ -996,12 +1076,29 @@ async function main(): Promise<void> {
       );
     }
   }
+  //    ONE EXCEPTION, AND IT HAS TO SAY WHY: a fighter the index has not printed
+  //    yet. Tagah shipped on 2026-12-21 and no catalogue row names him, so his
+  //    set is empty because nobody has evidenced a support, not because a table
+  //    lost its owner column. `supportsPending` carries the sweep that found
+  //    none, and it is refused beside even one support so it cannot outlive the
+  //    first index row.
   for (const c of ROSTER) {
-    if (!owned.has(c.id)) {
+    if (!owned.has(c.id) && !c.supportsPending) {
       errs.push(
         `${c.id} owns no supports at all. Every side of this game picks one and the index states ` +
           `it on 100% of rows, so a fighter with an empty set is a table that lost its owner ` +
-          `column, not a fighter without supports`,
+          `column, not a fighter without supports. A fighter the index has never printed says ` +
+          `so in supportsPending, with the sweep that found nothing`,
+      );
+    } else if (owned.has(c.id) && c.supportsPending) {
+      errs.push(
+        `${c.id} owns ${owned.get(c.id)!.length} support(s) (${owned.get(c.id)!.join(', ')}) and ` +
+          `still carries supportsPending — the index has printed it now; drop the note`,
+      );
+    } else if (c.supportsPending) {
+      warns.push(
+        `${c.id} owns no support yet (${c.supportsPending.split(':')[0]}). The supports arm of ` +
+          `scripts/expiries.ts counts it short until an index row names one.`,
       );
     }
   }
@@ -1009,8 +1106,9 @@ async function main(): Promise<void> {
   // 4. THE DESIGN-TOKEN BRIDGE, BOTH DIRECTIONS AND BOTH FILES.
   //    A roster id with no token ships an unstyled fighter. A token nothing
   //    claims is either a typo or a fighter somebody forgot to add — except for
-  //    the five tokens the handoff derived for the GATED fighters, which are
-  //    supposed to sit there unclaimed until release day.
+  //    the tokens the handoff derived for the GATED fighters (four since Tagah
+  //    claimed his on 2026-12-22), which are supposed to sit there unclaimed
+  //    until release day.
   const gated = new Map(UNRELEASED.map((u) => [u.id, u]));
   for (const c of ROSTER) {
     if (!tokenAccents.has(c.id)) {

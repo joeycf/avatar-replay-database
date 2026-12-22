@@ -10,9 +10,10 @@
  *   · "The competitive <full name> replay database", then the tagline
  *   · a footer STRIPE THAT IS THE ROSTER: one segment per fighter, in roster
  *     order, each in that fighter's own accent, read from data/characters.json
- *     on every run. Twelve segments today. Reading the file rather than hard-
- *     coding the count is what stops the card going stale on the next DLC —
- *     SF6's card shipped 30 segments against a roster that had grown to 31.
+ *     on every run. Thirteen segments since Tagah (2026-12-21). Reading the file
+ *     rather than hard-coding the count is what stops the card going stale on
+ *     the next DLC — SF6's card shipped 30 segments against a roster that had
+ *     grown to 31.
  *
  * The design handoff's quadrant layout is deliberately NOT used. A card that
  * sits beside five siblings in the shell's selector has to be recognisable as

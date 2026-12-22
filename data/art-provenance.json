@@ -6,17 +6,23 @@
     "finding": "Reproduction of the rights holder's materials is \"STRICTLY PROHIBITED WITHOUT THE PRIOR WRITTEN CONSENT\". No fan-content grant, no non-commercial carve-out, no attribution clause — so there is no set of conditions under which the vendor art could be published here, and no credit line that would make it permissible.",
     "fanKit": "None published. Checked on the vendor site, the publisher site and both storefronts (2026-09-18). Every sibling art chain on this platform starts by enumerating a fan-kit page; there is no page to enumerate.",
     "wikiCopies": "Pixel-identical to the vendor renders (mean absolute difference 3.9-24.7, against 71-73 between two DIFFERENT characters), i.e. the same asset re-hosted. A wiki's own fair-use tag does not transfer, so the copies inherit the prohibition.",
+    "reread": {
+      "day": "2026-12-22",
+      "source": "https://reference.paramount.com/terms-of-use now 301-redirects to https://www.skydance.com/terms-of-use, whose origin answers this client 403 (Akamai \"Access Denied\"). Read in full from the Wayback capture of 2026-12-22T02:04:10Z (https://web.archive.org/web/20261222020410/https://www.skydance.com/terms-of-use), and the publisher's own https://www.paramountgames.com/terms-of-use read live.",
+      "finding": "Unchanged. The rights holder's terms (\"Last Updated: October 7, 2026\") say any use of the Content \"IS STRICTLY PROHIBITED WITHOUT THE PRIOR WRITTEN CONSENT OF A DULY AUTHORIZED EMPLOYEE OF SKYDANCE\"; paramountgames.com's (\"Last Updated: August 7, 2025\") say the same of PARAMOUNT. Still no fan-content grant, no non-commercial carve-out and no attribution clause.",
+      "fanKit": "Still none. avatarfighters.com (16 sitemap URLs: EULAs, patch notes, the Pro Bending pages, an empty internal asset shelf), paramountgames.com (24 sitemap URLs, /press-releases included) and the Steam store page with its four Patch 5.0 DLC pages link no fan, press or media kit."
+    },
     "credit": null
   },
   "expiry": {
     "kind": "missing-fan-kit",
     "id": "art-licence",
-    "date": "2026-12-21",
-    "action": "Re-read https://reference.paramount.com/terms-of-use in full and re-check the vendor and publisher sites for a fan kit or press kit. If the terms still prohibit reuse, bump this date (it is imported from the earliest backstop in scripts/expiries.ts UNRELEASED, so moving that row moves this) and re-run `npm run data:art`. If a kit HAS appeared, read its terms firsthand, record the reading beside this one, and only then consider an enumerate-never-construct chain — the generated tiles stay until a licence says otherwise. Never clear this by deleting it."
+    "date": "2027-07-22",
+    "action": "Re-read the rights holder's terms in full: https://reference.paramount.com/terms-of-use now 301-redirects to https://www.skydance.com/terms-of-use, whose origin answers a non-browser client 403, so read that page in a browser or from its newest Wayback capture (the 2026-12-22 re-read used https://web.archive.org/web/20261222020410/https://www.skydance.com/terms-of-use). Then re-check the vendor and publisher sites for a fan kit or press kit. If the terms still prohibit reuse, bump this date (it is imported from the earliest backstop in scripts/expiries.ts UNRELEASED, so moving that row moves this) and re-run `npm run data:art`. If a kit HAS appeared, read its terms firsthand, record the reading beside this one, and only then consider an enumerate-never-construct chain — the generated tiles stay until a licence says otherwise. Never clear this by deleting it."
   },
   "tiles": 17,
-  "releasedTiles": 12,
-  "announcedTiles": 5,
+  "releasedTiles": 13,
+  "announcedTiles": 4,
   "files": [
     {
       "id": "aang",
@@ -39,6 +45,17 @@
       "dimensions": "512×683",
       "bytes": 10612,
       "sha256": "2bf5d426bdc5f52c9421c5ee6dae7a1a311b43a1f25e7a63cfbde3195599676c"
+    },
+    {
+      "id": "tagah",
+      "name": "Tagah",
+      "nation": "air",
+      "accent": "#F7E6C3",
+      "state": "released",
+      "file": "/img/char/tagah.webp",
+      "dimensions": "512×683",
+      "bytes": 11138,
+      "sha256": "7f7aeff98c7c7ddc859a597849959118399f2be0eff0dc00b7d51e5e62a78547"
     },
     {
       "id": "katara",
@@ -193,17 +210,6 @@
       "dimensions": "512×683",
       "bytes": 10546,
       "sha256": "a77230158c3398c6ae415332844472bd4de853c166f6d4d6b28648edd5af608b"
-    },
-    {
-      "id": "tagah",
-      "name": "Tagah",
-      "nation": "air",
-      "accent": "#F7E6C3",
-      "state": "announced",
-      "file": "/img/char/tagah.webp",
-      "dimensions": "512×683",
-      "bytes": 11138,
-      "sha256": "7f7aeff98c7c7ddc859a597849959118399f2be0eff0dc00b7d51e5e62a78547"
     }
   ]
 }

@@ -59,13 +59,15 @@ played.
 
 ## The support namespace — and why it is not a second roster
 
-Every side of this game picks a **fighter** and a **support**: 12 fighters × 3
-supports = 36, and the index source states one on **100% of its rows** (244 of
-244). The obvious move is `charactersPerSide: 2`. It is wrong on four counts,
-each measured, and this is checklist 13 — the amendment this build contributed:
+Every side of this game picks a **fighter** and a **support**: 12 launch fighters
+× 3 supports = 36, and the index source states one on **100% of its rows** (244 of
+244). Tagah, the thirteenth fighter (Patch 5.0, 2026-12-21), has no support
+evidenced yet: the index had printed no Tagah row on 2026-12-22. The obvious
+move is `charactersPerSide: 2`. It is wrong on four counts, each measured, and
+this is checklist 13 — the amendment this build contributed:
 
 - A support has no page, no usage share and no mirror in the fighter namespace.
-  Folding them into `Side.characters` would double the roster to 48, prerender 36
+  Folding them into `Side.characters` would double the roster to 49, prerender 36
   pages nobody asked for, and halve every fighter's usage share.
 - **The two namespaces overlap.** `Katara` is a launch fighter _and_ Avatar
   Aang's support — 1 of 462 sides at the 2026-09-16 sweep, and the uploader's own
@@ -217,7 +219,7 @@ absolute difference 3.9–24.7 against 71–73 between different characters), so
 inherit the same prohibition. A wiki's "fair use on this wiki" tag does not
 transfer.
 
-So every tile for all 17 fighters (12 released, 5 announced) is **generated**,
+So every tile for all 17 fighters (13 released, 4 announced) is **generated**,
 any fetch of vendor art is a hard failure rather than a fallback, and
 `app/app.config.ts` declares **no `artCredit`** — the absence is the finding, not
 an omission. `scripts/e2e.ts` asserts that absence on the built site, because the

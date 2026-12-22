@@ -202,7 +202,7 @@ export default defineAppConfig({
         ],
       },
     ],
-    // Top 8 of a 12-fighter roster, and the meta chart gets the whole row —
+    // Top 8 of a 13-fighter roster, and the meta chart gets the whole row —
     // no GameStatsPanels override ships, so the `beside-timeline` anchor is
     // empty.
     stats: {
@@ -225,6 +225,9 @@ export default defineAppConfig({
       // Air Nomads
       aang: '#F7CC4B',
       zaheer: '#A6A266',
+      // Tagah, the first DLC fighter (Patch 5.0, 2026-12-21). His token lived
+      // in the announced block below until he shipped.
+      tagah: '#F7E6C3',
       // Avatar State slots — separate roster entries with their own
       // achievements, their own partner ids and their own supports.
       'avatar-aang': '#B7F0FB',
@@ -237,7 +240,6 @@ export default defineAppConfig({
       'lin-beifong': '#A8BEAC',
       iroh: '#FCB26F',
       'ty-lee': '#F59ECF',
-      tagah: '#F7E6C3',
     },
     // Era → patch hierarchy. PIPELINE-EMITTED (scripts/emit.ts →
     // data/patchGroups.json) from the same boundary authority that derives
@@ -260,6 +262,11 @@ export default defineAppConfig({
       characters: {
         'avatar-aang': 'avatar-state-aang',
         'nightmare-korra': 'avatar-state-korra',
+        // Unverified, so the band shows their game hub rather than a deep link
+        // that may 404: comboforge.gg answers the live verifier with a 429
+        // challenge, and the platform's rule since 2026-11-16 is that a new
+        // fighter goes in as null until a person opens the page in a browser.
+        tagah: null,
       },
     },
   } satisfies GameConfig,

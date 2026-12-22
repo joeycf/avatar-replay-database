@@ -838,11 +838,12 @@ export interface MatchSide {
  *
  * THIS IS THE WHOLE POINT OF CHECKLIST 13, SO IT IS WORTH SAYING WHY IT IS NOT
  * A SECOND CHARACTER. Every side of this game picks a fighter AND a support;
- * there are 36 supports (12 fighters × 3) and the index source states one on
+ * there are three supports per fighter (36 evidenced for the twelve launch
+ * fighters, none yet for Tagah, who shipped 2026-12-21), and the index source states one on
  * 100% of its rows — 244 of 244 on 2026-09-18. The obvious move is charactersPerSide 2. It is wrong on
  * four counts, each measured:
  *   · a support has no page, no usage share and no mirror in the fighter
- *     namespace. Putting them in Side.characters doubles the roster to 48,
+ *     namespace. Putting them in Side.characters doubles the roster to 49,
  *     prerenders 36 pages nobody asked for and makes every character's usage
  *     share exactly half of what it is.
  *   · the namespaces OVERLAP. 'Katara' is a launch fighter and also Avatar
@@ -992,10 +993,11 @@ export interface CharacterRecord {
     nation?: string;
     /** ISO day this fighter became playable, or null for an announced-but-
      *  unreleased row. NOT a guess: this vendor gives "over the course of the
-     *  season" and "later this year" for its five Pass fighters and Tagah, and
-     *  the only "Fall 2026" in existence is on a fan wiki. See checklist 11d —
-     *  an unreleased row carries a window or a stated backstop, never a wiki's
-     *  guess laundered into a vendor date. */
+     *  season" for its five Pass fighters, and gave Tagah "later this year"
+     *  until it dated him "available December 21" (Steam, 2026-12-20) and
+     *  shipped him that day in Patch 5.0; the only "Fall 2026" in existence is
+     *  on a fan wiki. See checklist 11d — an unreleased row carries a window or
+     *  a stated backstop, never a wiki's guess laundered into a vendor date. */
     released?: string | null;
     [k: string]: unknown;
   };
@@ -1136,7 +1138,8 @@ export interface ReviewQueueItem {
  *
  *  'unreleased-character' is the awkward one on this game and checklist 11d
  *  names why: the gate's shape wants a release date, and this vendor has given
- *  none for any of its six unreleased fighters. The expiry fires on a WINDOW or
+ *  none for any of its five unreleased fighters (the sixth, Tagah, it dated the
+ *  day before he shipped). The expiry fires on a WINDOW or
  *  a stated backstop with its reasoning attached, never on a date invented to
  *  fill the field.
  *
