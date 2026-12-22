@@ -590,7 +590,7 @@ export async function dueExpiries(asOf: string = today()): Promise<DueExpiry[]> 
         `SHIPPED, run it as \`npm run data:patch-check -- --confirm-quiet\` and commit ` +
         `scripts/patches.ts: that records today and quiets this for ${STALE_PATCH_DAYS} days. Do ` +
         `not raise STALE_PATCH_DAYS to silence it — patches.ts measured it off this table's own ` +
-        `gaps (6, 8 and 27 days) at n = 3 and says so.`,
+        `gaps, re-measures it only when validate() refuses a real gap, and says so.`,
     });
   }
 

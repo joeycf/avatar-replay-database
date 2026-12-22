@@ -1231,17 +1231,18 @@ const CONTROLS: Control[] = [
   },
   {
     // THE MEASURED-CADENCE RULE, MADE EXECUTABLE. This table already contains a
-    // 35-day gap (2026-09-02 → 2026-10-07), so a staleness threshold at or below
-    // it is red by construction — and an alarm that is red for a vendor doing
-    // nothing wrong is an alarm everybody learns to skim past.
+    // 46-day gap (2026-11-05 → 2026-12-21; 35 days, 09-02 → 10-07, until Patch
+    // 5.0), so a staleness threshold at or below it is red by construction — and
+    // an alarm that is red for a vendor doing nothing wrong is an alarm everybody
+    // learns to skim past.
     name: 'patches: the staleness alarm is set below the table’s own widest gap',
     cmd: ['tsx', 'scripts/patches.ts', '--check'],
     files: ['scripts/patches.ts'],
-    names: /STALE_PATCH_DAYS is 20 but this table already contains a 35-day gap/,
+    names: /STALE_PATCH_DAYS is 20 but this table already contains a 46-day gap/,
     inject: () =>
       sub(
         'scripts/patches.ts',
-        'export const STALE_PATCH_DAYS = 40;',
+        'export const STALE_PATCH_DAYS = 50;',
         'export const STALE_PATCH_DAYS = 20;',
       ),
   },

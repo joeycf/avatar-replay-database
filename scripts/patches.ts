@@ -13,9 +13,9 @@
  * them in types/index.ts; the committed contract for this build enumerates that
  * file and these are not in it, so one declaration, one owner.
  *
- * ── THE GRAMMAR: THE VENDOR HAS VERSIONED FOUR BUILDS OUT OF SEVEN ─────────
- * Six post-launch builds have shipped to a gameplay platform, seven rows with
- * launch. The vendor published a version string for exactly FOUR of them: one
+ * ── THE GRAMMAR: THE VENDOR HAS VERSIONED FIVE BUILDS OUT OF EIGHT ─────────
+ * Seven post-launch builds have shipped to a gameplay platform, eight rows with
+ * launch. The vendor published a version string for exactly FIVE of them: one
  * in the body of its own Steam post —
  *
  *     [h1]Patch 2.5
@@ -25,13 +25,15 @@
  * 2026-10-15), and one only in its web notes, "(Patch 4.0)", linked from a post
  * titled "THE AVATAR STATE PATCH IS HERE" (2026-10-28; added 2026-10-29), and
  * one in a body heading, "Patch 4.5 is rolling out now!", under a title that
- * dates it, "Game Update - November 5, 2026" (added 2026-11-22).
+ * dates it, "Game Update - November 5, 2026" (added 2026-11-22), and one in a
+ * title again, "Patch 5.0 is LIVE: Tagah breaks free!", with no date anywhere
+ * in the post (2026-12-21; added 2026-12-22).
  * There is no 1.x, no 2.0–2.4 and no launch version anywhere on Steam,
  * avatarfighters.com or in the press (Stage 0, 2026-09-16; the two Steam
  * bodies re-read live 2026-09-18, the 3.0 post 2026-10-15).
  *
  * So rules 4 and 4b disagree row by row: 4 says copy the vendor's version, 4b
- * says use the date when there is none, and here three of seven rows have none.
+ * says use the date when there is none, and here three of eight rows have none.
  * Checklist 4d — written by this build from this table — resolves it: DATE
  * TOKENS FOR EVERY ROW, with the vendor's version carried as a display LABEL.
  * The reasons, in order of weight:
@@ -210,12 +212,14 @@ export const LAUNCH = '2026-07-23';
 /**
  * Days without a new patch before scripts/expiries.ts calls this table stale.
  *
- * 40, from the measured cadence and nothing else. The gaps this table actually
- * contains are 6, 8, 27 and 35 days (launch → 07-29 → 08-06 → 09-02 → 10-07);
- * patch to patch alone they are 8, 27 and 35. The platform rule — stated in
+ * 50, from the measured cadence and nothing else (it was 40 until Patch 5.0;
+ * see the re-measures below). At the 3.0 re-measure the gaps this table
+ * contained were 6, 8, 27 and 35 days (launch → 07-29 → 08-06 → 09-02 → 10-07);
+ * patch to patch alone they were 8, 27 and 35. The platform rule — stated in
  * ffcotw scripts/expiries.ts and ggst scripts/seasons.ts, never in the
  * checklist — is to sit above every real gap so the alarm does not cry, and
- * below the signal of a MISS, which at the current cadence is about 70 days.
+ * below the signal of a MISS, about twice the widest real gap: some 70 days at
+ * the 3.0 re-measure, some 90 since Patch 5.0.
  *
  * Tōkon's 10 would have been red 16 days after Patch 2.5 with nothing wrong,
  * and an alarm that is red for no reason is an alarm that gets muted.
@@ -226,11 +230,21 @@ export const LAUNCH = '2026-07-23';
  * next patch again. validate() refuses a value at or below the largest gap the
  * table itself contains, so shortening it later is checked rather than trusted.
  *
+ * RE-MEASURED AT PATCH 5.0 (2026-12-22), because validate() refused 40 the
+ * moment the row went in: Patch 4.5 (11-05) to Patch 5.0 (12-21) is 46 days,
+ * the widest gap yet, and a real one — the public build sat on 26465934 from
+ * 11-05 to 12-21 and `--confirm-quiet` read the feed clean on 12-21. The gaps
+ * are now 6, 8, 27, 35, 21, 8 and 46 days. 50 sits four days over the widest
+ * (the 3.0 re-measure put 40 five days over 35) and well under the signal of a
+ * miss. The 40-day alarm did fire inside this gap (from 12-16) and
+ * `--confirm-quiet` cleared it, which is the quiet date doing its job, not a
+ * reason to have raised this.
+ *
  * This alarm is NOT the real check — `npm run data:patch-check` is. It is the
  * one that cannot go blind, because it reads only this table's own newest date
  * and the clock.
  */
-export const STALE_PATCH_DAYS = 40;
+export const STALE_PATCH_DAYS = 50;
 
 /**
  * The last day a person read the vendor's feed and found no patch missing from
@@ -304,10 +318,10 @@ export const SEASONS: SeasonBoundary[] = [
 /**
  * Every build the vendor shipped to a gameplay platform, oldest first.
  *
- * NEVER INVENT A VERSION TO FILL A GAP. Three of these seven rows have no vendor
+ * NEVER INVENT A VERSION TO FILL A GAP. Three of these eight rows have no vendor
  * version and are absent from every published version sequence; a reader
- * noticing that only four rows carry a `label` (2.5, 3.0, 4.0 and 4.5) is the intended
- * outcome. There is deliberately no validator asserting that versions
+ * noticing that only five rows carry a `label` (2.5, 3.0, 4.0, 4.5 and 5.0) is the
+ * intended outcome. There is deliberately no validator asserting that versions
  * increment — it would fail on the first honest row here.
  */
 export const PATCHES: PatchBoundary[] = [
@@ -412,7 +426,31 @@ export const PATCHES: PatchBoundary[] = [
     // that day (patch-check, read 2026-11-22). Added 2026-11-22, seventeen days late:
     // patch-check is manual, and the table's 40-day alarm would not have fired
     // until 12-07. Every record from 11-05 to 11-21 was filed under Patch 4.0
-    // until the next parse after this row.
+    // until the next parse after this row — except the index's, which parse
+    // carries verbatim: its 126 records dated 11-05..11-17 kept Patch 4.0's
+    // token until the full reconcile (`data:theater -- --full`, parse, emit) of
+    // 2026-12-22.
+  },
+  {
+    version: '2026-12-21',
+    start: '2026-12-21',
+    label: 'Patch 5.0',
+    announcedOn: 'steam',
+    url: 'https://store.steampowered.com/news/app/2424420/view/391413824907903569',
+    note: 'Tagah joins, Jharana Temple stage, Switch 2 crossplay, 8 fighters rebalanced',
+    // Steam post title, verbatim: "Patch 5.0 is LIVE: Tagah breaks free!" (gid
+    // 1852363463748610, posted 2026-12-21T17:35Z, Steam event_type 14 "Major
+    // update"). The shape of Patch 3.0 and 4.0: no `[h1]Patch` header (the body
+    // heads its list "[h2]What's new in Patch 5.0") and no date in body or
+    // title, so the version comes from the title prefix and the post day
+    // stands, recorded in patch-check's POST_DATE_OK. The title says it is
+    // already live; the public build moved to 26987795 at 2026-12-21T17:00:47Z,
+    // the linked paramountgames.com notes are headed "(Patch 5.0)" with "Last
+    // Updated: December 21, 2026", and the vendor's 12-20 post had dated it
+    // ("Tagah joins Avatar Legends: The Fighting Game in Patch 5.0, available
+    // December 21!"). Added 2026-12-22, one day late: patch-check read the post
+    // as UNREADABLE until the POST_DATE_OK row existed. Windows are whole UTC
+    // days, so anything uploaded on 12-21 before 17:00Z files here too.
   },
 ];
 
@@ -696,7 +734,7 @@ export function validate(now: string = today()): string[] {
   //     the measured-cadence rule made executable: a threshold below a gap this
   //     vendor has already taken is red by construction, and an alarm that is
   //     red for a vendor doing nothing wrong is an alarm everybody learns to
-  //     skim past. 35 days is the largest gap here today (09-02 → 10-07).
+  //     skim past. 46 days is the largest gap here today (11-05 → 12-21).
   const gaps = PATCHES.slice(1).map((p, i) => days(PATCHES[i]!.start, p.start));
   const widest = gaps.length ? Math.max(...gaps) : 0;
   if (STALE_PATCH_DAYS <= widest) {

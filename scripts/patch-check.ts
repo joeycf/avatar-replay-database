@@ -201,6 +201,15 @@ export const POST_DATE_OK: Record<string, { day: string; why: string }> = {
       '26270745 the same day, and the paramountgames.com notes page it links (Patch 4.0) says ' +
       '"Last Updated: October 28, 2026" (decided 2026-10-29).',
   },
+  '1852363463748610': {
+    day: '2026-12-21',
+    why:
+      '"Patch 5.0 is LIVE: Tagah breaks free!" has no [h1]Patch header and no date in body or ' +
+      'title. It was posted 2026-12-21T17:35Z saying the patch is already live; the public build ' +
+      'moved to 26987795 at 17:00:47Z that day, the paramountgames.com notes page it links ' +
+      '(Patch 5.0) says "Last Updated: December 21, 2026", and the vendor had dated it "available ' +
+      'December 21" on 12-20 (decided 2026-12-22).',
+  },
 };
 
 /**
