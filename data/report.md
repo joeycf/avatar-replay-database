@@ -1,3 +1,11 @@
+## ⚠ ACTION REQUIRED
+
+1 self-expiring gate(s) are due:
+
+- **tagah** (unreleased-character, due 2026-12-21)
+  BACKSTOP — the vendor said "in Patch 5.0, available December 21" (https://store.steampowered.com/news/app/2424420/view/391413824907903567) and that window closed 2026-12-21. Run `npm run data:roster-check` — it reads Valve's achievement schema for app 2424420, which gains an `ach_match_won_<token>` row the day a fighter ships and is the only complete machine-readable enumeration of this roster. IF THEY HAVE SHIPPED: add a ROSTER row in scripts/characters.ts with the vendor's SHORT display name (the achievement text and the patch notes, never the handoff's longer form), its `steamToken` from that schema, its `siteKey` if the paramountgames widget now lists it, its nation, and the aliases its uploaders actually write — respecting BANNED_ALIASES, which already refuses `Beifong` because two Beifongs cannot share a surname. Add its THREE supports to SUPPORTS with an index row id each; a support with no index row stays out. The accent is already derived: --char-tagah #F7E6C3 in design/handoff/tokens.css and app/app.config.ts. Drop this row from UNRELEASED, then run `npm run data:characters` and `npm run data:art`. IF THEY HAVE NOT SHIPPED: re-date `reviewAfter` and say in the note what you checked — do not delete the row, and do not write a release date the vendor has not published.
+
+
 ## ⚠ AN UNRELEASED FIGHTER MAY HAVE SHIPPED
 
 - **tagah** appears in parser residue. Promote it — see scripts/expiries.ts.
@@ -37,13 +45,13 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | takeANappa | takeANappa | 335 | 44 | 11 | 11 | 17 (120s) | 0 (—) | 0 | 5 |
 | versusFestival | versusFestival | 527 | 8 | 8 | 8 | 0 (120s) | 0 (—) | 0 | 0 |
 | avianZebra | avianZebra | 43 | 10 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 0 |
-| kmlTournaments | kmlTournaments | 1866 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
+| kmlTournaments | kmlTournaments | 1883 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | teo1029 | teo1029 | 17 | 13 | 11 | 11 | 0 (120s) | 0 (—) | 0 | 1 |
 | mysteryRacer21 _(watch)_ | mysteryRacer21 | 315 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | xcaliburBladez _(frozen)_ | xcaliburBladez | — | — | — | 6 | — | — | — | — |
 | schoolBus | schoolBus | 308 | 12 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 4 |
 | superSalemFighters | superSalemFighters | 364 | 13 | 13 | 13 | 0 (120s) | 0 (—) | 0 | 0 |
-| redVsFantasy | redVsFantasy | 605 | 102 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 34 |
+| redVsFantasy | redVsFantasy | 606 | 103 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 35 |
 | mikeyChiFgc | mikeyChiFgc | 23 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | kang | kang | 3 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | phoenixWrong | phoenixWrong | 26 | 5 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 2 |
@@ -53,7 +61,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | redblade | redblade | 52 | 2 | 1 | 1 | 0 (120s) | 0 (—) | 0 | 0 |
 | saxxiefone | saxxiefone | 15 | 4 | 2 | 2 | 0 (120s) | 0 (—) | 0 | 2 |
 | drewShoto _(frozen)_ | drewShoto | — | — | — | 3 | — | — | — | — |
-| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 1027 | — | — | — | — |
+| replayTheater _(index, carried)_ | replayTheater | — | — | — | 1027 | — | — | — | — |
 
 _The collapse guard needs a per-intake loss of >10% AND >20 records. 9 of 33 intake(s)_
 _with records commit more than 20, so on the other 24 its second arm cannot fire at all_
@@ -69,11 +77,7 @@ catalogue still lists it, so this count can only rise. The cron does not depend 
 succeeding — on any failure there is no dump, the committed records are carried against the
 pin, and the run stays green (checklist 12d, 9c).
 
-Rebuilt from a **cursor delta**: 1 built this run, 1026 carried (add-only), **1027** total; pin 1027. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
-
-Rows the build refused, counted never guessed: 0 placeholder handle(s), 0 before the 2026-07-23 floor, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump. Rows whose own game label is not this game's are refused one stage earlier, by the fetcher, and counted as 0 above (checklist 12a).
-
-Segment ids: **0** row(s) took a `videoId@startSeconds` id and **1** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
+The pull ran and found nothing newer than the cursor, so the committed catalogue was carried unchanged: **1027** record(s), pin 1027. A quiet morning is the ordinary case here, not a failed one.
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
@@ -127,12 +131,12 @@ no player to complete.
 | takeANappa | 291 | 0 | 0 | 17 | 0 | 14 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
 | versusFestival | 519 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | avianZebra | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| kmlTournaments | 1859 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| kmlTournaments | 1876 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | teo1029 | 4 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | mysteryRacer21 | 308 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | schoolBus | 296 | 2 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | superSalemFighters | 351 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy | 503 | 0 | 0 | 0 | 0 | 91 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
+| redVsFantasy | 503 | 0 | 0 | 0 | 0 | 92 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | mikeyChiFgc | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kang | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | phoenixWrong | 21 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -295,7 +299,7 @@ or ceiling would admit.
 | superSalemFighters · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | redVsFantasy · records | 0 | 0 | 0 | 0 | 3 | 1 | 5 | 1 |
 | redVsFantasy · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy · other misses | 0 | 0 | 0 | 0 | 11 | 19 | 24 | 38 |
+| redVsFantasy · other misses | 0 | 0 | 0 | 0 | 11 | 19 | 24 | 39 |
 | mikeyChiFgc · records | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 0 |
 | mikeyChiFgc · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | mikeyChiFgc · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -388,8 +392,9 @@ construction — it names two fighters by definition and would drown the table.
 - `9sUXgo-WLyo` no-vs: [Avatar Legends] Paragon Online Tournament #4 run with Korra (SchoolBus)
 - `SAPklV2CGKk` no-vs: [Avatar Legends] HIGH LEVEL KORRA MIRROR (SchoolBus vs Dinotail)
 
-**redVsFantasy** — 34
+**redVsFantasy** — 35
 
+- `8OBanHF2MC8` no-vs: "Computa Take Away Kyoshi's Flow" (Sponsored by STG and !CORSAIR) | Avatar Legends TFG
 - `_vibzwKA84c` no-vs: Is This Toph's Worst Nightmare...? | Avatar Legends the Fighting Game
 - `dcy4oWsQ7lY` no-vs: How Kaiji Wins With Zuko's "Weakest" Support | Avatar Legends the Fighting Game
 - `2eRqJQwKQ_A` no-vs: Learning Korra Tonraq from Solvé... | Avatar Legends the Fighting Game
@@ -399,7 +404,6 @@ construction — it names two fighters by definition and would drown the table.
 - `g_p3WP3ikMA` no-vs: Korra Basics/Moveset Guide! (Part 1 of 2) | Avatar Legends the Fighting Game
 - `J2C-6kUbLGg` no-vs: What LOCKED IN Korra gameplay looks like... | Avatar Legends the Fighting Game
 - `iEBN4mUEUW4` no-vs: Is Hakoda a Top Tier Support??? | Avatar Legends the Fighting Game (MPGame Katara)
-- `dPKAh1E13NM` no-vs: Ryuki on BUFFED Aang looks unstoppable... | Avatar Legends the Fighting Game
 
 **phoenixWrong** — 2
 
@@ -452,18 +456,18 @@ be able to parse into a record. `Hakoda` waited here until the index printed it 
 - 1× `Characters in TFG`
 - 1× `CHRONICLES PART ROAD TO CHOSEN`
 - 1× `closest KOTH event EVER`
+- 1× `Computa Take Away s Flow Sponsored by STG CORSAIR TFG`
 - 1× `Cow Coaching Example Analyzing in`
 - 1× `Europe has VERY strong Reacting to Mix Masters EU TFG`
 - 1× `Every this was way too CLOSE`
 - 1× `F L O W Z I`
 - 1× `FACING MIGHTY SWEG JUST BEFORE CLOCKIN IN MEGA`
 - 1× `FASTEST on Netplay Swergin`
-- 1× `Featuring RED Princess Slim LKBlue DrsxDragon`
-- … 178 more
+- … 179 more
 
 > xcaliburBladez: frozen since 2026-08-23, 6 record(s) carried.
 > kovac: frozen since 2026-08-08, 2 record(s) carried.
 > towito: frozen since 2026-08-15, 2 record(s) carried.
 > drewShoto: frozen since 2026-09-07, 3 record(s) carried.
 
-_Generated 2026-12-21T18:57:19.314Z_
+_Generated 2026-12-22T16:45:57.650Z_
