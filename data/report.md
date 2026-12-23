@@ -49,7 +49,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | redblade | redblade | 52 | 2 | 1 | 1 | 0 (120s) | 0 (—) | 0 | 0 |
 | saxxiefone | saxxiefone | 15 | 4 | 2 | 2 | 0 (120s) | 0 (—) | 0 | 2 |
 | drewShoto _(frozen)_ | drewShoto | — | — | — | 3 | — | — | — | — |
-| replayTheater _(index, full)_ | replayTheater | — | — | 1062 | 1062 | — | — | — | — |
+| replayTheater _(index, carried)_ | replayTheater | — | — | — | 1062 | — | — | — | — |
 
 _The collapse guard needs a per-intake loss of >10% AND >20 records. 9 of 33 intake(s)_
 _with records commit more than 20, so on the other 24 its second arm cannot fire at all_
@@ -65,18 +65,7 @@ catalogue still lists it, so this count can only rise. The cron does not depend 
 succeeding — on any failure there is no dump, the committed records are carried against the
 pin, and the run stays green (checklist 12d, 9c).
 
-Rebuilt from a **full sweep** of 26 page(s): 1259 row(s) dumped, 193 already known here (15.3%), 1062 built, 0 carried (add-only), **1062** total; pin 1062.
-
-Of the carried, **0** no longer rebuild from the catalogue and **0** are now known from a tracked channel. Sweep hygiene: 0 unresolvable video(s) (0% — RE-MEASURED, never inherited: this catalogue read 0.00% dead at Stage 0 where two siblings read 32% and 9.2%), 0 unusable link(s), 1 record-id collision(s), 0 wrong-game row(s).
-
-Rows the build refused, counted never guessed: 0 placeholder handle(s), 1 before the 2026-07-23 floor, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump. Rows whose own game label is not this game's are refused one stage earlier, by the fetcher, and counted as 0 above (checklist 12a).
-
-Segment ids: **1009** row(s) took a `videoId@startSeconds` id and **53** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
-
-Character or support strings the roster could not resolve EXACTLY (an alias-table
-candidate, or a name the vendor has shipped since):
-- 2× `Ozai, Kyoshi`
-- 1× `Ozai, Zuko`
+The pull ran and found nothing newer than the cursor, so the committed catalogue was carried unchanged: **1062** record(s), pin 1062. A quiet morning is the ordinary case here, not a failed one.
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
@@ -469,4 +458,4 @@ be able to parse into a record. `Hakoda` waited here until the index printed it 
 > towito: frozen since 2026-08-15, 2 record(s) carried.
 > drewShoto: frozen since 2026-09-07, 3 record(s) carried.
 
-_Generated 2026-12-23T20:15:59.967Z_
+_Generated 2026-12-23T20:44:09.336Z_
