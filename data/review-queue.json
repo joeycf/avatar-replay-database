@@ -478,14 +478,6 @@
     ]
   },
   {
-    "id": "JKlzz42Gk0k",
-    "kind": "character-completion",
-    "channel": "redVsFantasy",
-    "title": "Brazil's #1 Kyoshi vs North America's Best | Avatar Legends the Fighting Game",
-    "publishedAt": "2026-12-22T21:00:37Z",
-    "durationSec": 902
-  },
-  {
     "id": "nOjFvWveCQY",
     "kind": "character-completion",
     "channel": "redVsFantasy",
@@ -850,6 +842,35 @@
     }
   },
   {
+    "id": "bVdSwrnEShc@30707",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Receita Federal (Zaheer/Ghazan) vs Crocks (Kyoshi/Rangi) ▰ Battle Coliseum 2026",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "handles": [
+      "Receita Federal",
+      "Crocks"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "crocks",
+          "receita-federal"
+        ],
+        "characters": [
+          "kyoshi",
+          "zaheer"
+        ],
+        "playedOn": "2026-11-24"
+      },
+      "ids": [
+        "bVdSwrnEShc@30707",
+        "bVdSwrnEShc@32829"
+      ]
+    }
+  },
+  {
     "id": "p7aQo5wUkl4@10528",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",
@@ -879,35 +900,6 @@
     }
   },
   {
-    "id": "bVdSwrnEShc@30707",
-    "kind": "duplicate-candidate",
-    "channel": "replayTheater",
-    "title": "Avatar Legends ▰ Receita Federal (Zaheer/Ghazan) vs Crocks (Kyoshi/Rangi) ▰ Battle Coliseum 2026",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "handles": [
-      "Receita Federal",
-      "Crocks"
-    ],
-    "duplicates": {
-      "signature": {
-        "players": [
-          "crocks",
-          "receita-federal"
-        ],
-        "characters": [
-          "kyoshi",
-          "zaheer"
-        ],
-        "playedOn": "2026-11-20"
-      },
-      "ids": [
-        "bVdSwrnEShc@30707",
-        "bVdSwrnEShc@32829"
-      ]
-    }
-  },
-  {
     "id": "bgXuaIOzQ-s@2976",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",
@@ -933,6 +925,35 @@
       "ids": [
         "bgXuaIOzQ-s@2976",
         "bgXuaIOzQ-s@6027"
+      ]
+    }
+  },
+  {
+    "id": "LTYNRSw8IU4@4956",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ DGI_Twist (Zaheer/Ming-Hua) vs gluvworld (Sokka/Suki) ▰ BBB Offline - Nov. 2026",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "handles": [
+      "DGI_Twist",
+      "gluvworld"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "dgi-twist",
+          "gluvworld"
+        ],
+        "characters": [
+          "sokka",
+          "zaheer"
+        ],
+        "playedOn": "2026-11-17"
+      },
+      "ids": [
+        "LTYNRSw8IU4@4956",
+        "LTYNRSw8IU4@760"
       ]
     }
   },
@@ -1114,18 +1135,18 @@
     "id": "wQmUOGceZ94@5655",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",
-    "title": "Avatar Legends ▰ Precho (Korra/Naga) vs Shmeric (Sokka/Princess Yue) ▰ CROSSOVER 2026 Top 8",
+    "title": "Avatar Legends ▰ Precho (Korra/Naga) vs Schmeric (Sokka/Princess Yue) ▰ CROSSOVER 2026 Top 8",
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "handles": [
       "Precho",
-      "Shmeric"
+      "Schmeric"
     ],
     "duplicates": {
       "signature": {
         "players": [
           "precho",
-          "shmeric"
+          "schmeric"
         ],
         "characters": [
           "korra",

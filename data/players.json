@@ -81,6 +81,10 @@
     "handle": "Agent"
   },
   {
+    "id": "airport",
+    "handle": "Airport"
+  },
+  {
     "id": "akendor",
     "handle": "Akendor"
   },
@@ -493,6 +497,10 @@
     "handle": "Charey"
   },
   {
+    "id": "chemicaljade",
+    "handle": "ChemicalJade"
+  },
+  {
     "id": "chichionlyfans",
     "handle": "ChiChiOnlyFans"
   },
@@ -674,6 +682,10 @@
     "handle": "Detective Wolf"
   },
   {
+    "id": "dgi-twist",
+    "handle": "DGI_Twist"
+  },
+  {
     "id": "diaphone",
     "handle": "Diaphone"
   },
@@ -712,6 +724,10 @@
   {
     "id": "dmon",
     "handle": "dmon"
+  },
+  {
+    "id": "docbach",
+    "handle": "docbach"
   },
   {
     "id": "domitto",
@@ -764,6 +780,10 @@
   {
     "id": "eccafu",
     "handle": "EcCaFU"
+  },
+  {
+    "id": "echoes",
+    "handle": "Echoes"
   },
   {
     "id": "eevtbh",
@@ -951,6 +971,10 @@
     "handle": "Furete"
   },
   {
+    "id": "gaming",
+    "handle": "gaming"
+  },
+  {
     "id": "gbhforever",
     "handle": "Gbhforever"
   },
@@ -999,6 +1023,10 @@
   {
     "id": "gk-tj",
     "handle": "GK TJ"
+  },
+  {
+    "id": "gluvworld",
+    "handle": "gluvworld"
   },
   {
     "id": "gonemad",
@@ -1166,6 +1194,10 @@
   {
     "id": "idunknown",
     "handle": "IDUnknown"
+  },
+  {
+    "id": "iggyh",
+    "handle": "iggyh"
   },
   {
     "id": "imzonfgc",
@@ -1960,12 +1992,7 @@
   },
   {
     "id": "p-town-hero",
-    "handle": "P-Town Hero",
-    "extra": {
-      "aliases": [
-        "P Town Hero"
-      ]
-    }
+    "handle": "P-Town Hero"
   },
   {
     "id": "pacstrife",
@@ -2447,10 +2474,6 @@
     "handle": "Shimmy Hendricks"
   },
   {
-    "id": "shmeric",
-    "handle": "Shmeric"
-  },
-  {
     "id": "shmurtle",
     "handle": "Shmurtle"
   },
@@ -2533,6 +2556,10 @@
   {
     "id": "snake-eyez",
     "handle": "Snake Eyez"
+  },
+  {
+    "id": "snappysanad",
+    "handle": "SnappySanad"
   },
   {
     "id": "sneezy727",
@@ -2726,6 +2753,10 @@
   {
     "id": "thatruffprophet",
     "handle": "ThatRuffProphet"
+  },
+  {
+    "id": "thatwave",
+    "handle": "ThatWave"
   },
   {
     "id": "the-irs",

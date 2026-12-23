@@ -8,7 +8,7 @@
     "publishedAt": "2026-12-22T08:45:52Z",
     "durationSec": 4518,
     "era": "S1",
-    "patch": "2026-11-05",
+    "patch": "2026-12-21",
     "videoId": "40TMx0NBM_s",
     "startSeconds": 1117,
     "event": "Soul Read #8",
@@ -68,7 +68,7 @@
     "publishedAt": "2026-12-22T08:45:52Z",
     "durationSec": 4518,
     "era": "S1",
-    "patch": "2026-11-05",
+    "patch": "2026-12-21",
     "videoId": "40TMx0NBM_s",
     "startSeconds": 1453,
     "event": "Soul Read #8",
@@ -128,7 +128,7 @@
     "publishedAt": "2026-12-22T08:45:52Z",
     "durationSec": 4518,
     "era": "S1",
-    "patch": "2026-11-05",
+    "patch": "2026-12-21",
     "videoId": "40TMx0NBM_s",
     "startSeconds": 1835,
     "event": "Soul Read #8",
@@ -188,7 +188,7 @@
     "publishedAt": "2026-12-22T08:45:52Z",
     "durationSec": 4518,
     "era": "S1",
-    "patch": "2026-11-05",
+    "patch": "2026-12-21",
     "videoId": "40TMx0NBM_s",
     "startSeconds": 2353,
     "event": "Soul Read #8",
@@ -248,7 +248,7 @@
     "publishedAt": "2026-12-22T08:45:52Z",
     "durationSec": 4518,
     "era": "S1",
-    "patch": "2026-11-05",
+    "patch": "2026-12-21",
     "videoId": "40TMx0NBM_s",
     "startSeconds": 2836,
     "event": "Soul Read #8",
@@ -308,7 +308,7 @@
     "publishedAt": "2026-12-22T08:45:52Z",
     "durationSec": 4518,
     "era": "S1",
-    "patch": "2026-11-05",
+    "patch": "2026-12-21",
     "videoId": "40TMx0NBM_s",
     "startSeconds": 304,
     "event": "Soul Read #8",
@@ -368,7 +368,7 @@
     "publishedAt": "2026-12-22T08:45:52Z",
     "durationSec": 4518,
     "era": "S1",
-    "patch": "2026-11-05",
+    "patch": "2026-12-21",
     "videoId": "40TMx0NBM_s",
     "startSeconds": 3335,
     "event": "Soul Read #8",
@@ -428,7 +428,7 @@
     "publishedAt": "2026-12-22T08:45:52Z",
     "durationSec": 4518,
     "era": "S1",
-    "patch": "2026-11-05",
+    "patch": "2026-12-21",
     "videoId": "40TMx0NBM_s",
     "startSeconds": 3673,
     "event": "Soul Read #8",
@@ -488,7 +488,7 @@
     "publishedAt": "2026-12-22T08:45:52Z",
     "durationSec": 4518,
     "era": "S1",
-    "patch": "2026-11-05",
+    "patch": "2026-12-21",
     "videoId": "40TMx0NBM_s",
     "startSeconds": 802,
     "event": "Soul Read #8",
@@ -605,7 +605,7 @@
     "date": "2026-12-20",
     "publishedAt": "2026-12-20T21:00:26Z",
     "durationSec": 2511,
-    "viewCount": 909,
+    "viewCount": 922,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -4432,7 +4432,7 @@
     "date": "2026-12-06",
     "publishedAt": "2026-12-06T17:00:44Z",
     "durationSec": 4658,
-    "viewCount": 701,
+    "viewCount": 702,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -5262,7 +5262,7 @@
     "date": "2026-12-03",
     "publishedAt": "2026-12-03T21:00:15Z",
     "durationSec": 3640,
-    "viewCount": 2128,
+    "viewCount": 2131,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -11127,7 +11127,7 @@
     "durationSec": 4824,
     "era": "S1",
     "patch": "2026-11-05",
-    "channelName": "Francesco Porcasi",
+    "channelName": "Cesci",
     "sides": [
       {
         "player": "cesci",
@@ -11185,7 +11185,7 @@
     "durationSec": 1799,
     "era": "S1",
     "patch": "2026-11-05",
-    "channelName": "Francesco Porcasi",
+    "channelName": "Cesci",
     "sides": [
       {
         "player": "cesci",
@@ -11289,6 +11289,606 @@
     "supports": [
       "gyatso",
       "vaatu"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@26199",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Matriaxx85 (Zaheer/Ghazan) vs Crocks (Kyoshi/Rangi) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 26199,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "matriaxx85",
+        "handle": "Matriaxx85",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "crocks",
+        "handle": "Crocks",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ghazan",
+      "rangi"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@27122",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Pastrock (Nightmare Korra/Dark Spirit) vs Receita Federal (Zaheer/Ghazan) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 27122,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "pastrock",
+        "handle": "Pastrock",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-spirit",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "receita-federal",
+        "handle": "Receita Federal",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "dark-spirit",
+      "ghazan"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@27689",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ não é o rang13 (Toph/The Hippo) vs Aristal (Katara/Master Pakku) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 27689,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "na-o-e-o-rang13",
+        "handle": "não é o rang13",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-hippo",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "aristal",
+        "handle": "Aristal",
+        "characters": [
+          "katara"
+        ],
+        "support": "master-pakku",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "the-hippo",
+      "master-pakku"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@28370",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Trema (Zuko/June) vs kaepoguru (Toph/The Hippo) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 28370,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "trema",
+        "handle": "Trema",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kaepoguru",
+        "handle": "kaepoguru",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-hippo",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "june",
+      "the-hippo"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@29233",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Aristal (Katara/Kanna) vs Pastrock (Nightmare Korra/Dark Spirit) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 29233,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "aristal",
+        "handle": "Aristal",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "pastrock",
+        "handle": "Pastrock",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-spirit",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kanna",
+      "dark-spirit"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@29830",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Matriaxx85 (Zaheer/Ghazan) vs Trema (Zuko/June) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 29830,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "matriaxx85",
+        "handle": "Matriaxx85",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "trema",
+        "handle": "Trema",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ghazan",
+      "june"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@30707",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Receita Federal (Zaheer/Ghazan) vs Crocks (Kyoshi/Rangi) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 30707,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "receita-federal",
+        "handle": "Receita Federal",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "crocks",
+        "handle": "Crocks",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ghazan",
+      "rangi"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@31596",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Pastrock (Nightmare Korra/Dark Spirit) vs Trema (Zuko/June) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 31596,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "pastrock",
+        "handle": "Pastrock",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-spirit",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "trema",
+        "handle": "Trema",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "dark-spirit",
+      "june"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@32137",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Receita Federal (Zaheer/Ghazan) vs Trema (Zuko/June) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 32137,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "receita-federal",
+        "handle": "Receita Federal",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "trema",
+        "handle": "Trema",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ghazan",
+      "june"
+    ]
+  },
+  {
+    "id": "bVdSwrnEShc@32829",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Crocks (Kyoshi/Rangi) vs Receita Federal (Zaheer/Ghazan) ▰ Battle Coliseum 2026",
+    "date": "2026-11-24",
+    "publishedAt": "2026-11-24T10:36:32Z",
+    "durationSec": 34388,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "bVdSwrnEShc",
+    "startSeconds": 32829,
+    "event": "Battle Coliseum 2026",
+    "sides": [
+      {
+        "player": "crocks",
+        "handle": "Crocks",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "receita-federal",
+        "handle": "Receita Federal",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "rangi",
+      "ghazan"
     ]
   },
   {
@@ -11893,7 +12493,7 @@
     "id": "p7aQo5wUkl4@39",
     "channel": "replayTheater",
     "intake": "replayTheater",
-    "title": "Avatar Legends ▰ petra (Kyoshi/Rangi) vs cowthecat (Azula/Ursa) ▰ TNS Flow State #5",
+    "title": "Avatar Legends ▰ petra (Azula/Ursa) vs cowthecat (Kyoshi/Rangi) ▰ TNS Flow State #5",
     "date": "2026-11-23",
     "publishedAt": "2026-11-23T19:00:27Z",
     "durationSec": 10817,
@@ -11906,26 +12506,6 @@
       {
         "player": "petra",
         "handle": "petra",
-        "characters": [
-          "kyoshi"
-        ],
-        "support": "rangi",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "kyoshi"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "cowthecat",
-        "handle": "cowthecat",
         "characters": [
           "azula"
         ],
@@ -11942,11 +12522,31 @@
           "supportTier": "index",
           "complete": true
         }
+      },
+      {
+        "player": "cowthecat",
+        "handle": "cowthecat",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
       }
     ],
     "supports": [
-      "rangi",
-      "ursa"
+      "ursa",
+      "rangi"
     ]
   },
   {
@@ -13526,606 +14126,6 @@
     ]
   },
   {
-    "id": "bVdSwrnEShc@26199",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Matriaxx85 (Zaheer/Ghazan) vs Crocks (Kyoshi/Rangi) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 26199,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "matriaxx85",
-        "handle": "Matriaxx85",
-        "characters": [
-          "zaheer"
-        ],
-        "support": "ghazan",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zaheer"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "crocks",
-        "handle": "Crocks",
-        "characters": [
-          "kyoshi"
-        ],
-        "support": "rangi",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "kyoshi"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "ghazan",
-      "rangi"
-    ]
-  },
-  {
-    "id": "bVdSwrnEShc@27122",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Pastrock (Nightmare Korra/Dark Spirit) vs Receita Federal (Zaheer/Ghazan) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 27122,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "pastrock",
-        "handle": "Pastrock",
-        "characters": [
-          "nightmare-korra"
-        ],
-        "support": "dark-spirit",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "nightmare-korra"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "receita-federal",
-        "handle": "Receita Federal",
-        "characters": [
-          "zaheer"
-        ],
-        "support": "ghazan",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zaheer"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "dark-spirit",
-      "ghazan"
-    ]
-  },
-  {
-    "id": "bVdSwrnEShc@27689",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ não é o rang13 (Toph/The Hippo) vs Aristal (Katara/Master Pakku) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 27689,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "na-o-e-o-rang13",
-        "handle": "não é o rang13",
-        "characters": [
-          "toph"
-        ],
-        "support": "the-hippo",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "toph"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "aristal",
-        "handle": "Aristal",
-        "characters": [
-          "katara"
-        ],
-        "support": "master-pakku",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "katara"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "the-hippo",
-      "master-pakku"
-    ]
-  },
-  {
-    "id": "bVdSwrnEShc@28370",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Trema (Zuko/June) vs kaepoguru (Toph/The Hippo) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 28370,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "trema",
-        "handle": "Trema",
-        "characters": [
-          "zuko"
-        ],
-        "support": "june",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zuko"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "kaepoguru",
-        "handle": "kaepoguru",
-        "characters": [
-          "toph"
-        ],
-        "support": "the-hippo",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "toph"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "june",
-      "the-hippo"
-    ]
-  },
-  {
-    "id": "bVdSwrnEShc@29233",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Aristal (Katara/Kanna) vs Pastrock (Nightmare Korra/Dark Spirit) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 29233,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "aristal",
-        "handle": "Aristal",
-        "characters": [
-          "katara"
-        ],
-        "support": "kanna",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "katara"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "pastrock",
-        "handle": "Pastrock",
-        "characters": [
-          "nightmare-korra"
-        ],
-        "support": "dark-spirit",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "nightmare-korra"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "kanna",
-      "dark-spirit"
-    ]
-  },
-  {
-    "id": "bVdSwrnEShc@29830",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Matriaxx85 (Zaheer/Ghazan) vs Trema (Zuko/June) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 29830,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "matriaxx85",
-        "handle": "Matriaxx85",
-        "characters": [
-          "zaheer"
-        ],
-        "support": "ghazan",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zaheer"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "trema",
-        "handle": "Trema",
-        "characters": [
-          "zuko"
-        ],
-        "support": "june",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zuko"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "ghazan",
-      "june"
-    ]
-  },
-  {
-    "id": "bVdSwrnEShc@30707",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Receita Federal (Zaheer/Ghazan) vs Crocks (Kyoshi/Rangi) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 30707,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "receita-federal",
-        "handle": "Receita Federal",
-        "characters": [
-          "zaheer"
-        ],
-        "support": "ghazan",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zaheer"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "crocks",
-        "handle": "Crocks",
-        "characters": [
-          "kyoshi"
-        ],
-        "support": "rangi",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "kyoshi"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "ghazan",
-      "rangi"
-    ]
-  },
-  {
-    "id": "bVdSwrnEShc@31596",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Pastrock (Nightmare Korra/Dark Spirit) vs Trema (Zuko/June) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 31596,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "pastrock",
-        "handle": "Pastrock",
-        "characters": [
-          "nightmare-korra"
-        ],
-        "support": "dark-spirit",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "nightmare-korra"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "trema",
-        "handle": "Trema",
-        "characters": [
-          "zuko"
-        ],
-        "support": "june",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zuko"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "dark-spirit",
-      "june"
-    ]
-  },
-  {
-    "id": "bVdSwrnEShc@32137",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Receita Federal (Zaheer/Ghazan) vs Trema (Zuko/June) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 32137,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "receita-federal",
-        "handle": "Receita Federal",
-        "characters": [
-          "zaheer"
-        ],
-        "support": "ghazan",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zaheer"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "trema",
-        "handle": "Trema",
-        "characters": [
-          "zuko"
-        ],
-        "support": "june",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zuko"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "ghazan",
-      "june"
-    ]
-  },
-  {
-    "id": "bVdSwrnEShc@32829",
-    "channel": "replayTheater",
-    "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Crocks (Kyoshi/Rangi) vs Receita Federal (Zaheer/Ghazan) ▰ Battle Coliseum 2026",
-    "date": "2026-11-20",
-    "publishedAt": "2026-11-20T23:56:05Z",
-    "durationSec": 34388,
-    "era": "S1",
-    "patch": "2026-11-05",
-    "videoId": "bVdSwrnEShc",
-    "startSeconds": 32829,
-    "event": "Battle Coliseum 2026",
-    "sides": [
-      {
-        "player": "crocks",
-        "handle": "Crocks",
-        "characters": [
-          "kyoshi"
-        ],
-        "support": "rangi",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "kyoshi"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      },
-      {
-        "player": "receita-federal",
-        "handle": "Receita Federal",
-        "characters": [
-          "zaheer"
-        ],
-        "support": "ghazan",
-        "provenance": {
-          "tier": "index",
-          "tiers": [
-            "index"
-          ],
-          "fromTitle": [],
-          "fromIndex": [
-            "zaheer"
-          ],
-          "supportTier": "index",
-          "complete": true
-        }
-      }
-    ],
-    "supports": [
-      "rangi",
-      "ghazan"
-    ]
-  },
-  {
     "id": "TW_5lruUy8U",
     "channel": "replayTheater",
     "intake": "replayTheater",
@@ -14412,7 +14412,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 1362,
     "event": "Soul Read #4",
@@ -14472,7 +14472,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 1981,
     "event": "Soul Read #4",
@@ -14532,7 +14532,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 2328,
     "event": "Soul Read #4",
@@ -14592,7 +14592,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 2976,
     "event": "Soul Read #4",
@@ -14652,7 +14652,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 3438,
     "event": "Soul Read #4",
@@ -14712,7 +14712,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 4014,
     "event": "Soul Read #4",
@@ -14772,7 +14772,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 4482,
     "event": "Soul Read #4",
@@ -14832,7 +14832,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 4914,
     "event": "Soul Read #4",
@@ -14892,7 +14892,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 5378,
     "event": "Soul Read #4",
@@ -14952,7 +14952,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 6027,
     "event": "Soul Read #4",
@@ -15012,7 +15012,7 @@
     "publishedAt": "2026-11-17T11:03:35Z",
     "durationSec": 7144,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "bgXuaIOzQ-s",
     "startSeconds": 665,
     "event": "Soul Read #4",
@@ -15061,6 +15061,546 @@
     "supports": [
       "imperial-firebender",
       "naga"
+    ]
+  },
+  {
+    "id": "LTYNRSw8IU4@1196",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ docbach (Toph/The Boulder) vs Echoes (Zuko/Ran and Shaw) ▰ BBB Offline - Nov. 2026",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "LTYNRSw8IU4",
+    "startSeconds": 1196,
+    "event": "BBB Offline - Nov. 2026",
+    "sides": [
+      {
+        "player": "docbach",
+        "handle": "docbach",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "echoes",
+        "handle": "Echoes",
+        "characters": [
+          "zuko"
+        ],
+        "support": "ran-and-shaw",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "the-boulder",
+      "ran-and-shaw"
+    ]
+  },
+  {
+    "id": "LTYNRSw8IU4@168",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ iggyh (Zaheer/P'Li) vs BBB | ChemicalJade (Zuko/June) ▰ BBB Offline - Nov. 2026",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "LTYNRSw8IU4",
+    "startSeconds": 168,
+    "event": "BBB Offline - Nov. 2026",
+    "sides": [
+      {
+        "player": "iggyh",
+        "handle": "iggyh",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "p'li",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "chemicaljade",
+        "handle": "ChemicalJade",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "p'li",
+      "june"
+    ]
+  },
+  {
+    "id": "LTYNRSw8IU4@2049",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ DGI_Twist (Zaheer/Ming-Hua) vs Airport (Katara/Kanna) ▰ BBB Offline - Nov. 2026",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "LTYNRSw8IU4",
+    "startSeconds": 2049,
+    "event": "BBB Offline - Nov. 2026",
+    "sides": [
+      {
+        "player": "dgi-twist",
+        "handle": "DGI_Twist",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ming-hua",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "airport",
+        "handle": "Airport",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ming-hua",
+      "kanna"
+    ]
+  },
+  {
+    "id": "LTYNRSw8IU4@2792",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ iggyh (Zaheer/P'Li) vs docbach (Toph/The Boulder) ▰ BBB Offline - Nov. 2026",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "LTYNRSw8IU4",
+    "startSeconds": 2792,
+    "event": "BBB Offline - Nov. 2026",
+    "sides": [
+      {
+        "player": "iggyh",
+        "handle": "iggyh",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "p'li",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "docbach",
+        "handle": "docbach",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "p'li",
+      "the-boulder"
+    ]
+  },
+  {
+    "id": "LTYNRSw8IU4@3376",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ gluvworld (Sokka/Suki) vs BBB | ChemicalJade (Zuko/June) ▰ BBB Offline - Nov. 2026",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "LTYNRSw8IU4",
+    "startSeconds": 3376,
+    "event": "BBB Offline - Nov. 2026",
+    "sides": [
+      {
+        "player": "gluvworld",
+        "handle": "gluvworld",
+        "characters": [
+          "sokka"
+        ],
+        "support": "suki",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "chemicaljade",
+        "handle": "ChemicalJade",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "suki",
+      "june"
+    ]
+  },
+  {
+    "id": "LTYNRSw8IU4@4053",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ DGI_Twist (Zaheer/Ming-Hua) vs docbach (Toph/The Boulder) ▰ BBB Offline - Nov. 2026",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "LTYNRSw8IU4",
+    "startSeconds": 4053,
+    "event": "BBB Offline - Nov. 2026",
+    "sides": [
+      {
+        "player": "dgi-twist",
+        "handle": "DGI_Twist",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ming-hua",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "docbach",
+        "handle": "docbach",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ming-hua",
+      "the-boulder"
+    ]
+  },
+  {
+    "id": "LTYNRSw8IU4@4497",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ DGI_Twist (Zaheer/Ming-Hua) vs BBB | ChemicalJade (Zuko/June) ▰ BBB Offline - Nov. 2026",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "LTYNRSw8IU4",
+    "startSeconds": 4497,
+    "event": "BBB Offline - Nov. 2026",
+    "sides": [
+      {
+        "player": "dgi-twist",
+        "handle": "DGI_Twist",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ming-hua",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "chemicaljade",
+        "handle": "ChemicalJade",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ming-hua",
+      "june"
+    ]
+  },
+  {
+    "id": "LTYNRSw8IU4@4956",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ DGI_Twist (Zaheer/Ming-Hua) vs gluvworld (Sokka/Suki) ▰ BBB Offline - Nov. 2026",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "LTYNRSw8IU4",
+    "startSeconds": 4956,
+    "event": "BBB Offline - Nov. 2026",
+    "sides": [
+      {
+        "player": "dgi-twist",
+        "handle": "DGI_Twist",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ming-hua",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "gluvworld",
+        "handle": "gluvworld",
+        "characters": [
+          "sokka"
+        ],
+        "support": "suki",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ming-hua",
+      "suki"
+    ]
+  },
+  {
+    "id": "LTYNRSw8IU4@760",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ DGI_Twist (Zaheer/Ming-Hua) vs gluvworld (Sokka/Suki) ▰ BBB Offline - Nov. 2026",
+    "date": "2026-11-17",
+    "publishedAt": "2026-11-17T16:00:32Z",
+    "durationSec": 5486,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "LTYNRSw8IU4",
+    "startSeconds": 760,
+    "event": "BBB Offline - Nov. 2026",
+    "sides": [
+      {
+        "player": "dgi-twist",
+        "handle": "DGI_Twist",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ming-hua",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "gluvworld",
+        "handle": "gluvworld",
+        "characters": [
+          "sokka"
+        ],
+        "support": "suki",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ming-hua",
+      "suki"
     ]
   },
   {
@@ -15494,7 +16034,7 @@
     "publishedAt": "2026-11-16T18:55:30Z",
     "durationSec": 4854,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "PadkGAKmqN8",
     "startSeconds": 10,
     "channelName": "kenecr!t",
@@ -15554,7 +16094,7 @@
     "publishedAt": "2026-11-16T18:55:30Z",
     "durationSec": 4854,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "PadkGAKmqN8",
     "startSeconds": 2774,
     "channelName": "kenecr!t",
@@ -15614,7 +16154,7 @@
     "publishedAt": "2026-11-16T18:55:30Z",
     "durationSec": 4854,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "PadkGAKmqN8",
     "startSeconds": 431,
     "channelName": "kenecr!t",
@@ -15829,7 +16369,7 @@
     "date": "2026-11-15",
     "publishedAt": "2026-11-15T16:51:29Z",
     "durationSec": 4438,
-    "viewCount": 4993,
+    "viewCount": 4997,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -15946,7 +16486,7 @@
     "publishedAt": "2026-11-14T15:35:20Z",
     "durationSec": 10881,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "xyJkeQVWUp0",
     "startSeconds": 1006,
     "event": "Bounty Hunters: Avatar Legends FT7 #5",
@@ -16006,7 +16546,7 @@
     "publishedAt": "2026-11-14T15:35:20Z",
     "durationSec": 10881,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "xyJkeQVWUp0",
     "startSeconds": 2962,
     "event": "Bounty Hunters: Avatar Legends FT7 #5",
@@ -16066,7 +16606,7 @@
     "publishedAt": "2026-11-14T15:35:20Z",
     "durationSec": 10881,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "xyJkeQVWUp0",
     "startSeconds": 4518,
     "event": "Bounty Hunters: Avatar Legends FT7 #5",
@@ -16126,7 +16666,7 @@
     "publishedAt": "2026-11-14T15:35:20Z",
     "durationSec": 10881,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "xyJkeQVWUp0",
     "startSeconds": 6156,
     "event": "Bounty Hunters: Avatar Legends FT7 #5",
@@ -16186,7 +16726,7 @@
     "publishedAt": "2026-11-14T15:35:20Z",
     "durationSec": 10881,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "xyJkeQVWUp0",
     "startSeconds": 7477,
     "event": "Bounty Hunters: Avatar Legends FT7 #5",
@@ -16246,7 +16786,7 @@
     "publishedAt": "2026-11-14T15:35:20Z",
     "durationSec": 10881,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "xyJkeQVWUp0",
     "startSeconds": 9716,
     "event": "Bounty Hunters: Avatar Legends FT7 #5",
@@ -16306,7 +16846,7 @@
     "publishedAt": "2026-11-13T00:44:09Z",
     "durationSec": 1984,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "channelName": "JiggyNYC",
     "sides": [
       {
@@ -16422,7 +16962,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 1140,
     "event": "Soul Read #3",
@@ -16482,7 +17022,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 1800,
     "event": "Soul Read #3",
@@ -16542,7 +17082,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 2198,
     "event": "Soul Read #3",
@@ -16602,7 +17142,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 2828,
     "event": "Soul Read #3",
@@ -16662,7 +17202,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 3191,
     "event": "Soul Read #3",
@@ -16722,7 +17262,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 4594,
     "event": "Soul Read #3",
@@ -16782,7 +17322,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 5351,
     "event": "Soul Read #3",
@@ -16842,7 +17382,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 6111,
     "event": "Soul Read #3",
@@ -16902,7 +17442,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 622,
     "event": "Soul Read #3",
@@ -16962,7 +17502,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 6419,
     "event": "Soul Read #3",
@@ -17022,7 +17562,7 @@
     "publishedAt": "2026-11-10T11:22:16Z",
     "durationSec": 8146,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "T7uXKSH7-bM",
     "startSeconds": 6996,
     "event": "Soul Read #3",
@@ -17082,7 +17622,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 10074,
     "event": "TNS Flow State #4",
@@ -17142,7 +17682,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 1013,
     "event": "TNS Flow State #4",
@@ -17202,7 +17742,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 1421,
     "event": "TNS Flow State #4",
@@ -17262,7 +17802,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 1877,
     "event": "TNS Flow State #4",
@@ -17322,7 +17862,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 2452,
     "event": "TNS Flow State #4",
@@ -17382,7 +17922,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 25,
     "event": "TNS Flow State #4",
@@ -17442,7 +17982,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 2761,
     "event": "TNS Flow State #4",
@@ -17502,7 +18042,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 3134,
     "event": "TNS Flow State #4",
@@ -17562,7 +18102,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 3655,
     "event": "TNS Flow State #4",
@@ -17622,7 +18162,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 376,
     "event": "TNS Flow State #4",
@@ -17682,7 +18222,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 4340,
     "event": "TNS Flow State #4",
@@ -17742,7 +18282,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 4830,
     "event": "TNS Flow State #4",
@@ -17802,7 +18342,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 5253,
     "event": "TNS Flow State #4",
@@ -17862,7 +18402,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 5796,
     "event": "TNS Flow State #4",
@@ -17922,7 +18462,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 6130,
     "event": "TNS Flow State #4",
@@ -17982,7 +18522,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 6783,
     "event": "TNS Flow State #4",
@@ -18042,7 +18582,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 7179,
     "event": "TNS Flow State #4",
@@ -18102,7 +18642,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 7522,
     "event": "TNS Flow State #4",
@@ -18162,7 +18702,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 8193,
     "event": "TNS Flow State #4",
@@ -18222,7 +18762,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 8540,
     "event": "TNS Flow State #4",
@@ -18282,7 +18822,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 9056,
     "event": "TNS Flow State #4",
@@ -18342,7 +18882,7 @@
     "publishedAt": "2026-11-09T19:00:39Z",
     "durationSec": 10946,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "-O6LE9hi6PQ",
     "startSeconds": 9570,
     "event": "TNS Flow State #4",
@@ -18462,7 +19002,7 @@
     "publishedAt": "2026-11-08T07:15:52Z",
     "durationSec": 10473,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "C3Vd-oPY-c8",
     "startSeconds": 2441,
     "event": "Bounty Hunters: Avatar Legends FT7 #4",
@@ -18522,7 +19062,7 @@
     "publishedAt": "2026-11-08T07:15:52Z",
     "durationSec": 10473,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "C3Vd-oPY-c8",
     "startSeconds": 4129,
     "event": "Bounty Hunters: Avatar Legends FT7 #4",
@@ -18582,7 +19122,7 @@
     "publishedAt": "2026-11-08T07:15:52Z",
     "durationSec": 10473,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "C3Vd-oPY-c8",
     "startSeconds": 5121,
     "event": "Bounty Hunters: Avatar Legends FT7 #4",
@@ -18642,7 +19182,7 @@
     "publishedAt": "2026-11-08T07:15:52Z",
     "durationSec": 10473,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "C3Vd-oPY-c8",
     "startSeconds": 6480,
     "event": "Bounty Hunters: Avatar Legends FT7 #4",
@@ -18702,7 +19242,7 @@
     "publishedAt": "2026-11-08T07:15:52Z",
     "durationSec": 10473,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "C3Vd-oPY-c8",
     "startSeconds": 692,
     "event": "Bounty Hunters: Avatar Legends FT7 #4",
@@ -18762,7 +19302,7 @@
     "publishedAt": "2026-11-08T07:15:52Z",
     "durationSec": 10473,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "C3Vd-oPY-c8",
     "startSeconds": 8789,
     "event": "Bounty Hunters: Avatar Legends FT7 #4",
@@ -18822,7 +19362,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 1278,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -18882,7 +19422,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 1995,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -18942,7 +19482,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 2388,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19002,7 +19542,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 3035,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19062,7 +19602,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 3589,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19122,7 +19662,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 363,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19182,7 +19722,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 4082,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19242,7 +19782,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 4734,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19302,7 +19842,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 5110,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19362,7 +19902,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 5613,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19422,7 +19962,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 6244,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19482,7 +20022,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 6618,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19542,7 +20082,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 7114,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19602,7 +20142,7 @@
     "publishedAt": "2026-11-08T22:40:30Z",
     "durationSec": 8331,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "cOMyGWXRGxs",
     "startSeconds": 745,
     "event": "WELCOME TO THE JALTA LEAGUE'S ETERNITY #12",
@@ -19662,7 +20202,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 0,
     "event": "ParagOnline #15",
@@ -19722,7 +20262,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 1418,
     "event": "ParagOnline #15",
@@ -19782,7 +20322,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 2036,
     "event": "ParagOnline #15",
@@ -19842,7 +20382,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 2405,
     "event": "ParagOnline #15",
@@ -19902,7 +20442,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 2969,
     "event": "ParagOnline #15",
@@ -19962,7 +20502,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 3260,
     "event": "ParagOnline #15",
@@ -20022,7 +20562,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 3557,
     "event": "ParagOnline #15",
@@ -20082,7 +20622,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 4052,
     "event": "ParagOnline #15",
@@ -20142,7 +20682,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 4850,
     "event": "ParagOnline #15",
@@ -20202,7 +20742,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 5304,
     "event": "ParagOnline #15",
@@ -20262,7 +20802,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 5720,
     "event": "ParagOnline #15",
@@ -20322,7 +20862,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 575,
     "event": "ParagOnline #15",
@@ -20382,7 +20922,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 5999,
     "event": "ParagOnline #15",
@@ -20442,7 +20982,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 6314,
     "event": "ParagOnline #15",
@@ -20502,7 +21042,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 6716,
     "event": "ParagOnline #15",
@@ -20562,7 +21102,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 7090,
     "event": "ParagOnline #15",
@@ -20622,7 +21162,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 7456,
     "event": "ParagOnline #15",
@@ -20682,7 +21222,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 8072,
     "event": "ParagOnline #15",
@@ -20742,7 +21282,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 8628,
     "event": "ParagOnline #15",
@@ -20802,7 +21342,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 8990,
     "event": "ParagOnline #15",
@@ -20862,7 +21402,7 @@
     "publishedAt": "2026-11-08T16:53:04Z",
     "durationSec": 9498,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "k7kjOXvXdOM",
     "startSeconds": 935,
     "event": "ParagOnline #15",
@@ -20980,7 +21520,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 1013,
     "event": "Mix Masters Legends #6",
@@ -21040,7 +21580,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 1628,
     "event": "Mix Masters Legends #6",
@@ -21100,7 +21640,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 2165,
     "event": "Mix Masters Legends #6",
@@ -21160,7 +21700,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 2800,
     "event": "Mix Masters Legends #6",
@@ -21220,7 +21760,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 3402,
     "event": "Mix Masters Legends #6",
@@ -21280,7 +21820,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 37,
     "event": "Mix Masters Legends #6",
@@ -21340,7 +21880,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 389,
     "event": "Mix Masters Legends #6",
@@ -21400,7 +21940,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 3958,
     "event": "Mix Masters Legends #6",
@@ -21460,7 +22000,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 4307,
     "event": "Mix Masters Legends #6",
@@ -21520,7 +22060,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 4713,
     "event": "Mix Masters Legends #6",
@@ -21580,7 +22120,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 5130,
     "event": "Mix Masters Legends #6",
@@ -21640,7 +22180,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 5760,
     "event": "Mix Masters Legends #6",
@@ -21700,7 +22240,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 6106,
     "event": "Mix Masters Legends #6",
@@ -21760,7 +22300,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 6722,
     "event": "Mix Masters Legends #6",
@@ -21820,7 +22360,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 6976,
     "event": "Mix Masters Legends #6",
@@ -21880,7 +22420,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 7538,
     "event": "Mix Masters Legends #6",
@@ -21940,7 +22480,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 8029,
     "event": "Mix Masters Legends #6",
@@ -22000,7 +22540,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 8695,
     "event": "Mix Masters Legends #6",
@@ -22060,7 +22600,7 @@
     "publishedAt": "2026-11-07T15:36:07Z",
     "durationSec": 10528,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "4T07MOvn9hg",
     "startSeconds": 9180,
     "event": "Mix Masters Legends #6",
@@ -22120,7 +22660,7 @@
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 1036,
     "event": "CROSSOVER 2026 Top 8",
@@ -22180,7 +22720,7 @@
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 1978,
     "event": "CROSSOVER 2026 Top 8",
@@ -22240,7 +22780,7 @@
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 2738,
     "event": "CROSSOVER 2026 Top 8",
@@ -22300,7 +22840,7 @@
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 3233,
     "event": "CROSSOVER 2026 Top 8",
@@ -22360,7 +22900,7 @@
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 3862,
     "event": "CROSSOVER 2026 Top 8",
@@ -22415,12 +22955,12 @@
     "id": "wQmUOGceZ94@4476",
     "channel": "replayTheater",
     "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Jundo (Kyoshi/Rangi) vs Shmeric (Sokka/Princess Yue) ▰ CROSSOVER 2026 Top 8",
+    "title": "Avatar Legends ▰ Jundo (Kyoshi/Rangi) vs Schmeric (Sokka/Princess Yue) ▰ CROSSOVER 2026 Top 8",
     "date": "2026-11-06",
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 4476,
     "event": "CROSSOVER 2026 Top 8",
@@ -22446,8 +22986,8 @@
         }
       },
       {
-        "player": "shmeric",
-        "handle": "Shmeric",
+        "player": "schmeric",
+        "handle": "Schmeric",
         "characters": [
           "sokka"
         ],
@@ -22480,7 +23020,7 @@
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 5113,
     "event": "CROSSOVER 2026 Top 8",
@@ -22535,12 +23075,12 @@
     "id": "wQmUOGceZ94@5655",
     "channel": "replayTheater",
     "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Precho (Korra/Naga) vs Shmeric (Sokka/Princess Yue) ▰ CROSSOVER 2026 Top 8",
+    "title": "Avatar Legends ▰ Precho (Korra/Naga) vs Schmeric (Sokka/Princess Yue) ▰ CROSSOVER 2026 Top 8",
     "date": "2026-11-06",
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 5655,
     "event": "CROSSOVER 2026 Top 8",
@@ -22566,8 +23106,8 @@
         }
       },
       {
-        "player": "shmeric",
-        "handle": "Shmeric",
+        "player": "schmeric",
+        "handle": "Schmeric",
         "characters": [
           "sokka"
         ],
@@ -22600,7 +23140,7 @@
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 6508,
     "event": "CROSSOVER 2026 Top 8",
@@ -22655,12 +23195,12 @@
     "id": "wQmUOGceZ94@73",
     "channel": "replayTheater",
     "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Precho (Korra/Naga) vs Shmeric (Sokka/Princess Yue) ▰ CROSSOVER 2026 Top 8",
+    "title": "Avatar Legends ▰ Precho (Korra/Naga) vs Schmeric (Sokka/Princess Yue) ▰ CROSSOVER 2026 Top 8",
     "date": "2026-11-06",
     "publishedAt": "2026-11-06T22:31:04Z",
     "durationSec": 7868,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "wQmUOGceZ94",
     "startSeconds": 73,
     "event": "CROSSOVER 2026 Top 8",
@@ -22686,8 +23226,8 @@
         }
       },
       {
-        "player": "shmeric",
-        "handle": "Shmeric",
+        "player": "schmeric",
+        "handle": "Schmeric",
         "characters": [
           "sokka"
         ],
@@ -22720,7 +23260,7 @@
     "publishedAt": "2026-11-05T22:07:33Z",
     "durationSec": 2049,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "2XmkeZempxE",
     "startSeconds": 12,
     "channelName": "Hatemani",
@@ -22780,7 +23320,7 @@
     "publishedAt": "2026-11-05T22:07:33Z",
     "durationSec": 2049,
     "era": "S1",
-    "patch": "2026-10-28",
+    "patch": "2026-11-05",
     "videoId": "2XmkeZempxE",
     "startSeconds": 376,
     "channelName": "Hatemani",
@@ -22954,7 +23494,7 @@
     "title": "Avatar Legends ▰ Koyomi Dead (Sokka/Princess Yue) vs LiamGrayson (Ozai/Imperial Firebender) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23014,7 +23554,7 @@
     "title": "Avatar Legends ▰ Brae (Zaheer/Ghazan) vs Nolbie (Zuko/June) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23074,7 +23614,7 @@
     "title": "Avatar Legends ▰ Tommy (Azula/Joo Dee) vs Dale (Aang/Gyatso) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23134,7 +23674,7 @@
     "title": "Avatar Legends ▰ Brae (Zaheer/Ghazan) vs Roadery (Nightmare Korra/Dark Spirit) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23194,7 +23734,7 @@
     "title": "Avatar Legends ▰ Dale (Aang/Gyatso) vs Kitoro (Zaheer/Ming-Hua) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23254,7 +23794,7 @@
     "title": "Avatar Legends ▰ Koyomi Dead (Sokka/Princess Yue) vs Kitoro (Zaheer/Ming-Hua) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23314,7 +23854,7 @@
     "title": "Avatar Legends ▰ cerry (Toph/The Hippo) vs ShroomyD (Zuko/June) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23374,7 +23914,7 @@
     "title": "Avatar Legends ▰ GracialChasm (Toph/The Hippo) vs Brae (Zaheer/Ghazan) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23434,7 +23974,7 @@
     "title": "Avatar Legends ▰ Dale (Aang/Gyatso) vs Roadery (Kyoshi/Rangi) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23494,7 +24034,7 @@
     "title": "Avatar Legends ▰ GracialChasm (Toph/The Hippo) vs Koyomi Dead (Sokka/Princess Yue) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23554,7 +24094,7 @@
     "title": "Avatar Legends ▰ Koyomi Dead (Sokka/Princess Yue) vs Dale (Aang/Gyatso) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -23614,7 +24154,7 @@
     "title": "Avatar Legends ▰ Roadery (Kyoshi/Rangi) vs Koyomi Dead (Sokka/Princess Yue) ▰ Soul Read #2",
     "date": "2026-11-04",
     "publishedAt": "2026-11-04T00:57:13Z",
-    "durationSec": 6603,
+    "durationSec": 6604,
     "era": "S1",
     "patch": "2026-10-28",
     "videoId": "s87kvZaL-_k",
@@ -26009,7 +26549,7 @@
     "title": "Avatar Legends ▰ moldynugget (Kyoshi/Kelsang) vs Persi (Azula/Lo and Li) ▰ FT20",
     "date": "2026-11-01",
     "publishedAt": "2026-11-01T18:41:24Z",
-    "durationSec": 4314,
+    "durationSec": 4298,
     "era": "S1",
     "patch": "2026-10-28",
     "channelName": "Gilberto Rodrigues",
@@ -30073,7 +30613,7 @@
     "date": "2026-10-26",
     "publishedAt": "2026-10-26T07:41:31Z",
     "durationSec": 1830,
-    "viewCount": 3475,
+    "viewCount": 3476,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -32820,7 +33360,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T20:38:49Z",
     "durationSec": 293,
-    "viewCount": 565,
+    "viewCount": 568,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -34237,7 +34777,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T06:00:03Z",
     "durationSec": 472,
-    "viewCount": 5775,
+    "viewCount": 5782,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -35395,7 +35935,7 @@
     "durationSec": 584,
     "era": "S1",
     "patch": "2026-10-07",
-    "channelName": "Ken3mperial",
+    "channelName": "kenecr!t",
     "sides": [
       {
         "player": "versintos",
@@ -35453,7 +35993,7 @@
     "durationSec": 1982,
     "era": "S1",
     "patch": "2026-10-07",
-    "channelName": "Ken3mperial",
+    "channelName": "kenecr!t",
     "sides": [
       {
         "player": "versintos",
@@ -35509,7 +36049,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T03:30:30Z",
     "durationSec": 322,
-    "viewCount": 409,
+    "viewCount": 410,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -46528,7 +47068,7 @@
     "date": "2026-10-09",
     "publishedAt": "2026-10-09T21:00:24Z",
     "durationSec": 2350,
-    "viewCount": 924,
+    "viewCount": 925,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -49210,7 +49750,7 @@
     "date": "2026-10-04",
     "publishedAt": "2026-10-04T16:04:52Z",
     "durationSec": 1500,
-    "viewCount": 3454,
+    "viewCount": 3455,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -49435,7 +49975,7 @@
     "id": "0iCbJ30ooi8@2622",
     "channel": "replayTheater",
     "intake": "replayTheater",
-    "title": "Avatar Legends ▰ Saxxie (Zuko/June) vs P Town Hero (Zaheer/Ghazan) ▰ The Otter's Grotto #1",
+    "title": "Avatar Legends ▰ Saxxie (Zuko/June) vs P-Town Hero (Zaheer/Ghazan) ▰ The Otter's Grotto #1",
     "date": "2026-10-03",
     "publishedAt": "2026-10-03T05:53:51Z",
     "durationSec": 4517,
@@ -49467,7 +50007,7 @@
       },
       {
         "player": "p-town-hero",
-        "handle": "P Town Hero",
+        "handle": "P-Town Hero",
         "characters": [
           "zaheer"
         ],
@@ -49786,7 +50326,7 @@
     "title": "Avatar Legends ▰ JiggyNYC (Toph/The Hippo) vs WalkemdownMarko (Aang/Gyatso) ▰ FT10",
     "date": "2026-10-02",
     "publishedAt": "2026-10-02T04:58:40Z",
-    "durationSec": 2598,
+    "durationSec": 2599,
     "era": "S1",
     "patch": "2026-09-02",
     "channelName": "JiggyNYC",
@@ -53822,7 +54362,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T19:00:36Z",
     "durationSec": 586,
-    "viewCount": 979,
+    "viewCount": 980,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -54465,6 +55005,846 @@
     ]
   },
   {
+    "id": "x-Pk8A6JLWY@1456",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Vik/Jagi (Zaheer/Ming-Hua) vs gaming (Kyoshi/Yun) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 1456,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "vik-jagi",
+        "handle": "Vik/Jagi",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ming-hua",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "gaming",
+        "handle": "gaming",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "yun",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ming-hua",
+      "yun"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@147",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Datrex (Ozai/Firelord Sozin) vs ThatWave (Zuko/June) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 147,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "datrex",
+        "handle": "Datrex",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "thatwave",
+        "handle": "ThatWave",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "firelord-sozin",
+      "june"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@2102",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ ThatWave (Zuko/June) vs Jester (Sokka/Princess Yue) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 2102,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "thatwave",
+        "handle": "ThatWave",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "jester",
+        "handle": "Jester",
+        "characters": [
+          "sokka"
+        ],
+        "support": "princess-yue",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "june",
+      "princess-yue"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@2797",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ AWanderingTanuki (Toph/Badgermole) vs SnappySanad (Toph/The Boulder) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 2797,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "awanderingtanuki",
+        "handle": "AWanderingTanuki",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "snappysanad",
+        "handle": "SnappySanad",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "badgermole",
+      "the-boulder"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@3394",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Jundo (Kyoshi/Rangi) vs gaming (Kyoshi/Yun) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 3394,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "jundo",
+        "handle": "Jundo",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "gaming",
+        "handle": "gaming",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "yun",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "rangi",
+      "yun"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@4074",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Vivi (Katara/Kanna) vs Domitto (Katara/Master Pakku) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 4074,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "vivi",
+        "handle": "Vivi",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "domitto",
+        "handle": "Domitto",
+        "characters": [
+          "katara"
+        ],
+        "support": "master-pakku",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kanna",
+      "master-pakku"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@4801",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ moldynugget (Kyoshi/Kelsang) vs Datrex (Ozai/Firelord Sozin) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 4801,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "moldynugget",
+        "handle": "moldynugget",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "datrex",
+        "handle": "Datrex",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "firelord-sozin"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@5449",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Vivi (Katara/Kanna) vs Jundo (Kyoshi/Rangi) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 5449,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "vivi",
+        "handle": "Vivi",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "jundo",
+        "handle": "Jundo",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kanna",
+      "rangi"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@6039",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ moldynugget (Kyoshi/Kelsang) vs SnappySanad (Toph/The Boulder) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 6039,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "moldynugget",
+        "handle": "moldynugget",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "snappysanad",
+        "handle": "SnappySanad",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "the-boulder"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@6568",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ AWanderingTanuki (Toph/Badgermole) vs gaming (Kyoshi/Yun) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 6568,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "awanderingtanuki",
+        "handle": "AWanderingTanuki",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "gaming",
+        "handle": "gaming",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "yun",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "badgermole",
+      "yun"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@707",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ AWanderingTanuki (Toph/Badgermole) vs Elfry (Nightmare Korra/Dark Spirit) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 707,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "awanderingtanuki",
+        "handle": "AWanderingTanuki",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "elfry",
+        "handle": "Elfry",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-spirit",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "badgermole",
+      "dark-spirit"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@7101",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ moldynugget (Kyoshi/Kelsang) vs Vivi (Katara/Kanna) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 7101,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "moldynugget",
+        "handle": "moldynugget",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "vivi",
+        "handle": "Vivi",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "kanna"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@7772",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ gaming (Kyoshi/Yun) vs Vivi (Katara/Kanna) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 7772,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "gaming",
+        "handle": "gaming",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "yun",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "vivi",
+        "handle": "Vivi",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "yun",
+      "kanna"
+    ]
+  },
+  {
+    "id": "x-Pk8A6JLWY@8383",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ AWanderingTanuki (Toph/Badgermole) vs Vivi (Katara/Kanna) ▰ Agni Kai Online Bracket #6",
+    "date": "2026-09-26",
+    "publishedAt": "2026-09-26T21:32:55Z",
+    "durationSec": 9100,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "x-Pk8A6JLWY",
+    "startSeconds": 8383,
+    "event": "Agni Kai Online Bracket #6",
+    "sides": [
+      {
+        "player": "awanderingtanuki",
+        "handle": "AWanderingTanuki",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "vivi",
+        "handle": "Vivi",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "badgermole",
+      "kanna"
+    ]
+  },
+  {
     "id": "zcce-n0kbcQ",
     "channel": "aegisEsports",
     "intake": "aegisEsports",
@@ -54472,7 +55852,7 @@
     "date": "2026-09-25",
     "publishedAt": "2026-09-25T23:08:27Z",
     "durationSec": 1275,
-    "viewCount": 30916,
+    "viewCount": 30921,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -58588,6 +59968,186 @@
     ]
   },
   {
+    "id": "5pet76AX7ok@3489",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ dmon (Avatar Aang/Roku) vs Saxxie (Zuko/June) ▰ Fire Nation Friday's 7",
+    "date": "2026-09-19",
+    "publishedAt": "2026-09-19T16:00:09Z",
+    "durationSec": 7790,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "5pet76AX7ok",
+    "startSeconds": 3489,
+    "event": "Fire Nation Friday's 7",
+    "sides": [
+      {
+        "player": "dmon",
+        "handle": "dmon",
+        "characters": [
+          "avatar-aang"
+        ],
+        "support": "roku",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "avatar-aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "saxxie",
+        "handle": "Saxxie",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "roku",
+      "june"
+    ]
+  },
+  {
+    "id": "5pet76AX7ok@4676",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Fuerte (Toph/The Boulder) vs dmon (Avatar Aang/Roku) ▰ Fire Nation Friday's 7",
+    "date": "2026-09-19",
+    "publishedAt": "2026-09-19T16:00:09Z",
+    "durationSec": 7790,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "5pet76AX7ok",
+    "startSeconds": 4676,
+    "event": "Fire Nation Friday's 7",
+    "sides": [
+      {
+        "player": "fuerte",
+        "handle": "Fuerte",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "dmon",
+        "handle": "dmon",
+        "characters": [
+          "avatar-aang"
+        ],
+        "support": "roku",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "avatar-aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "the-boulder",
+      "roku"
+    ]
+  },
+  {
+    "id": "5pet76AX7ok@6071",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ dmon (Avatar Aang/Roku) vs Boogie (Korra/Naga) ▰ Fire Nation Friday's 7",
+    "date": "2026-09-19",
+    "publishedAt": "2026-09-19T16:00:09Z",
+    "durationSec": 7790,
+    "era": "S1",
+    "patch": "2026-09-02",
+    "videoId": "5pet76AX7ok",
+    "startSeconds": 6071,
+    "event": "Fire Nation Friday's 7",
+    "sides": [
+      {
+        "player": "dmon",
+        "handle": "dmon",
+        "characters": [
+          "avatar-aang"
+        ],
+        "support": "roku",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "avatar-aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "boogie",
+        "handle": "Boogie",
+        "characters": [
+          "korra"
+        ],
+        "support": "naga",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "roku",
+      "naga"
+    ]
+  },
+  {
     "id": "B2CeK2Y-uws",
     "channel": "toledoLocals",
     "intake": "toledoLocals",
@@ -62241,7 +63801,7 @@
     "date": "2026-09-14",
     "publishedAt": "2026-09-14T20:30:51Z",
     "durationSec": 552,
-    "viewCount": 257,
+    "viewCount": 258,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -64388,7 +65948,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:05:27Z",
     "durationSec": 418,
-    "viewCount": 466,
+    "viewCount": 468,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -65944,7 +67504,7 @@
     "durationSec": 1929,
     "era": "S1",
     "patch": "2026-09-02",
-    "channelName": "Marko B",
+    "channelName": "WalkemdownMarko",
     "sides": [
       {
         "player": "walkemdownmarko",
@@ -66640,7 +68200,7 @@
     "durationSec": 999,
     "era": "S1",
     "patch": "2026-09-02",
-    "channelName": "Marko B",
+    "channelName": "WalkemdownMarko",
     "sides": [
       {
         "player": "deadium",
@@ -67212,7 +68772,7 @@
     "date": "2026-09-05",
     "publishedAt": "2026-09-05T19:28:21Z",
     "durationSec": 377,
-    "viewCount": 2668,
+    "viewCount": 2671,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -69160,7 +70720,7 @@
     "durationSec": 527,
     "era": "S1",
     "patch": "2026-09-02",
-    "channelName": "Ken3mperial",
+    "channelName": "kenecr!t",
     "sides": [
       {
         "player": "kenecrypt",
@@ -71247,7 +72807,7 @@
     "date": "2026-08-30",
     "publishedAt": "2026-08-30T14:36:45Z",
     "durationSec": 3230,
-    "viewCount": 15674,
+    "viewCount": 15675,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -73513,7 +75073,7 @@
     "date": "2026-08-26",
     "publishedAt": "2026-08-26T00:00:13Z",
     "durationSec": 561,
-    "viewCount": 5390,
+    "viewCount": 5395,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76769,7 +78329,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T00:52:39Z",
     "durationSec": 2641,
-    "viewCount": 13325,
+    "viewCount": 13326,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76873,7 +78433,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T12:40:44Z",
     "durationSec": 2291,
-    "viewCount": 862,
+    "viewCount": 863,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78693,7 +80253,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-08-20T15:00:10Z",
     "durationSec": 546,
-    "viewCount": 2241,
+    "viewCount": 2243,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -80613,7 +82173,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T22:00:32Z",
     "durationSec": 740,
-    "viewCount": 2858,
+    "viewCount": 2859,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -80931,7 +82491,7 @@
     "date": "2026-08-14",
     "publishedAt": "2026-08-14T03:00:33Z",
     "durationSec": 503,
-    "viewCount": 4457,
+    "viewCount": 4458,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82763,7 +84323,7 @@
     "date": "2026-08-09",
     "publishedAt": "2026-08-09T05:00:09Z",
     "durationSec": 515,
-    "viewCount": 5183,
+    "viewCount": 5182,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82931,7 +84491,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T23:00:11Z",
     "durationSec": 790,
-    "viewCount": 2080,
+    "viewCount": 2083,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83139,7 +84699,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T17:00:14Z",
     "durationSec": 387,
-    "viewCount": 1126,
+    "viewCount": 1127,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83191,7 +84751,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T20:12:21Z",
     "durationSec": 2357,
-    "viewCount": 10726,
+    "viewCount": 10729,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83457,7 +85017,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T18:06:48Z",
     "durationSec": 4067,
-    "viewCount": 10917,
+    "viewCount": 10918,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83573,7 +85133,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T11:00:16Z",
     "durationSec": 468,
-    "viewCount": 916,
+    "viewCount": 917,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -84435,7 +85995,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T18:47:56Z",
     "durationSec": 769,
-    "viewCount": 9652,
+    "viewCount": 9653,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -84713,7 +86273,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T17:48:48Z",
     "durationSec": 3750,
-    "viewCount": 3461,
+    "viewCount": 3462,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -85095,7 +86655,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T03:14:34Z",
     "durationSec": 2234,
-    "viewCount": 556,
+    "viewCount": 557,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -85737,7 +87297,7 @@
     "date": "2026-07-30",
     "publishedAt": "2026-07-30T12:00:25Z",
     "durationSec": 280,
-    "viewCount": 738,
+    "viewCount": 739,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -86598,7 +88158,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T06:24:45Z",
     "durationSec": 1693,
-    "viewCount": 27642,
+    "viewCount": 27644,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -89596,7 +91156,7 @@
     "date": "2026-07-25",
     "publishedAt": "2026-07-25T15:28:12Z",
     "durationSec": 978,
-    "viewCount": 7936,
+    "viewCount": 7935,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [

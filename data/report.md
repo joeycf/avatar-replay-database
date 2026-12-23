@@ -1,20 +1,8 @@
-## ⚠ ACTION REQUIRED
-
-1 self-expiring gate(s) are due:
-
-- **tagah** (unreleased-character, due 2026-12-21)
-  BACKSTOP — the vendor said "in Patch 5.0, available December 21" (https://store.steampowered.com/news/app/2424420/view/391413824907903567) and that window closed 2026-12-21. Run `npm run data:roster-check` — it reads Valve's achievement schema for app 2424420, which gains an `ach_match_won_<token>` row the day a fighter ships and is the only complete machine-readable enumeration of this roster. IF THEY HAVE SHIPPED: add a ROSTER row in scripts/characters.ts with the vendor's SHORT display name (the achievement text and the patch notes, never the handoff's longer form), its `steamToken` from that schema, its `siteKey` if the paramountgames widget now lists it, its nation, and the aliases its uploaders actually write — respecting BANNED_ALIASES, which already refuses `Beifong` because two Beifongs cannot share a surname. Add its THREE supports to SUPPORTS with an index row id each; a support with no index row stays out. The accent is already derived: --char-tagah #F7E6C3 in design/handoff/tokens.css and app/app.config.ts. Drop this row from UNRELEASED, then run `npm run data:characters` and `npm run data:art`. IF THEY HAVE NOT SHIPPED: re-date `reviewAfter` and say in the note what you checked — do not delete the row, and do not write a release date the vendor has not published.
-
-
-## ⚠ AN UNRELEASED FIGHTER MAY HAVE SHIPPED
-
-- **tagah** appears in parser residue. Promote it — see scripts/expiries.ts.
-
 # Avatar Legends pipeline report
 
-- **1554** published record(s) · **722** player(s) · **12** fighter(s) · **36** support(s)
-- **1174** record(s) state at least one support (75.5%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
-- **126** mirror match(es) (8.1%)
+- **1580** published record(s) · **731** player(s) · **13** fighter(s) · **36** support(s)
+- **1200** record(s) state at least one support (75.9%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
+- **129** mirror match(es) (8.2%)
 - **148** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 - **0** of 0 confirmed character-named player(s) present; every other handle resolves to no fighter and no support
@@ -31,7 +19,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | aegisEsports | 407 | 92 | 76 | 76 | 0 (120s) | 16 (3600s) | 0 | 0 |
 | still | still | 201 | 122 | 62 | 62 | 8 (120s) | 0 (—) | 0 | 28 |
-| ndyTv | ndyTv | 4024 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
+| ndyTv | ndyTv | 4034 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
 | toledoLocals | toledoLocals | 982 | 46 | 46 | 46 | 0 (120s) | 0 (—) | 0 | 0 |
 | arinKarin | arinKarin | 206 | 23 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 1 |
 | cow | cow | 100 | 35 | 26 | 26 | 0 (120s) | 0 (—) | 0 | 1 |
@@ -51,7 +39,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | xcaliburBladez _(frozen)_ | xcaliburBladez | — | — | — | 6 | — | — | — | — |
 | schoolBus | schoolBus | 308 | 12 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 4 |
 | superSalemFighters | superSalemFighters | 364 | 13 | 13 | 13 | 0 (120s) | 0 (—) | 0 | 0 |
-| redVsFantasy | redVsFantasy | 607 | 104 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 36 |
+| redVsFantasy | redVsFantasy | 607 | 104 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 39 |
 | mikeyChiFgc | mikeyChiFgc | 23 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | kang | kang | 3 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | phoenixWrong | phoenixWrong | 26 | 5 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 2 |
@@ -61,7 +49,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | redblade | redblade | 52 | 2 | 1 | 1 | 0 (120s) | 0 (—) | 0 | 0 |
 | saxxiefone | saxxiefone | 15 | 4 | 2 | 2 | 0 (120s) | 0 (—) | 0 | 2 |
 | drewShoto _(frozen)_ | drewShoto | — | — | — | 3 | — | — | — | — |
-| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 1036 | — | — | — | — |
+| replayTheater _(index, full)_ | replayTheater | — | — | 1062 | 1062 | — | — | — | — |
 
 _The collapse guard needs a per-intake loss of >10% AND >20 records. 9 of 33 intake(s)_
 _with records commit more than 20, so on the other 24 its second arm cannot fire at all_
@@ -77,11 +65,18 @@ catalogue still lists it, so this count can only rise. The cron does not depend 
 succeeding — on any failure there is no dump, the committed records are carried against the
 pin, and the run stays green (checklist 12d, 9c).
 
-Rebuilt from a **cursor delta**: 9 built this run, 1027 carried (add-only), **1036** total; pin 1036. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
+Rebuilt from a **full sweep** of 26 page(s): 1259 row(s) dumped, 193 already known here (15.3%), 1062 built, 0 carried (add-only), **1062** total; pin 1062.
 
-Rows the build refused, counted never guessed: 0 placeholder handle(s), 0 before the 2026-07-23 floor, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump. Rows whose own game label is not this game's are refused one stage earlier, by the fetcher, and counted as 0 above (checklist 12a).
+Of the carried, **0** no longer rebuild from the catalogue and **0** are now known from a tracked channel. Sweep hygiene: 0 unresolvable video(s) (0% — RE-MEASURED, never inherited: this catalogue read 0.00% dead at Stage 0 where two siblings read 32% and 9.2%), 0 unusable link(s), 1 record-id collision(s), 0 wrong-game row(s).
 
-Segment ids: **9** row(s) took a `videoId@startSeconds` id and **0** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
+Rows the build refused, counted never guessed: 0 placeholder handle(s), 1 before the 2026-07-23 floor, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump. Rows whose own game label is not this game's are refused one stage earlier, by the fetcher, and counted as 0 above (checklist 12a).
+
+Segment ids: **1009** row(s) took a `videoId@startSeconds` id and **53** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
+
+Character or support strings the roster could not resolve EXACTLY (an alias-table
+candidate, or a name the vendor has shipped since):
+- 2× `Ozai, Kyoshi`
+- 1× `Ozai, Zuko`
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
@@ -90,7 +85,7 @@ about footage identity, not a verdict: the RUNBACK is a legitimate collision —
 players, same two fighters, same day, winners final then grand final — so nothing is dropped
 on it. Composite segment ids stay the mechanism for index-within-VOD.
 
-- **88** signature(s) cover more than one record, **178** record(s) in all (11.5% of the archive)
+- **89** signature(s) cover more than one record, **180** record(s) in all (11.4% of the archive)
 - **0** of those span more than one intake — the case the intake key cannot see
 - every one is queued as `duplicate-candidate` and every one is still published
 
@@ -106,7 +101,7 @@ on it. Composite segment ids stay the mechanism for index-within-VOD.
 - `eutro vs roadery` on `nightmare-korra / sokka`, 2026-12-02: `Hts5Xwla4ws@4720` (replayTheater), `Hts5Xwla4ws@6592` (replayTheater)
 - `arthurcartasx vs kreation` on `kyoshi / toph`, 2026-11-28: `rFookjpejZQ@448` (replayTheater), `rFookjpejZQ@5223` (replayTheater)
 - `dabna vs liamgrayson` on `kyoshi / ozai`, 2026-11-27: `tWcjPzfq5Tw@1068` (replayTheater), `tWcjPzfq5Tw@4830` (replayTheater)
-- … 76 more
+- … 77 more
 
 ## Misses, per intake
 
@@ -121,7 +116,7 @@ no player to complete.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | 315 | 0 | 0 | 0 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | still | 79 | 0 | 0 | 8 | 0 | 31 | 0 | 18 | 2 | 0 | 0 | 1 | 0 |
-| ndyTv | 3949 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
+| ndyTv | 3959 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
 | toledoLocals | 936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | arinKarin | 183 | 11 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
 | cow | 65 | 1 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -140,7 +135,7 @@ no player to complete.
 | mysteryRacer21 | 308 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | schoolBus | 296 | 2 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | superSalemFighters | 351 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy | 503 | 0 | 0 | 0 | 0 | 92 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
+| redVsFantasy | 503 | 0 | 0 | 0 | 0 | 93 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | mikeyChiFgc | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kang | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | phoenixWrong | 21 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -326,7 +321,7 @@ or ceiling would admit.
 ## Handles
 
 - word count per side: 1 → 935 · 2 → 57 · 3 → 10 · 4 → 3 · 5 → 5 — the cap is 5 words (parse.ts MAX_HANDLE_WORDS). The real 4- and 5-word handles measured here are "OneDrive Isnt Signed In" and "Data Xigbar In Real Life"; a bump at 5 is where decoration leaks show first.
-- 38 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
+- 37 player(s) seen under more than one spelling; the display casing is the majority spelling, tie-broken toward mixed case, and the rest are kept as aliases
 - placeholder handles refused: 0 on the channels, 0 in the catalogue. The predicate refuses by NAME only — `♱` (U+2671) is a REAL handle on arinKarin and in the catalogue, and the shared all-punctuation rule would delete it (checklist 12k).
 
 ## Registry invariant — no player is a fighter OR a support
@@ -336,7 +331,7 @@ Held for review: none.
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-2 events with placements read; 3 of 722 registry players carry a title (2 wins). 1 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+2 events with placements read; 3 of 731 registry players carry a title (2 wins). 1 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
 **Titled:** `precho` 1W/0R · `sachio` 0W/1R · `xcaliburbladez` 1W/0R
 
@@ -396,18 +391,18 @@ construction — it names two fighters by definition and would drown the table.
 - `9sUXgo-WLyo` no-vs: [Avatar Legends] Paragon Online Tournament #4 run with Korra (SchoolBus)
 - `SAPklV2CGKk` no-vs: [Avatar Legends] HIGH LEVEL KORRA MIRROR (SchoolBus vs Dinotail)
 
-**redVsFantasy** — 36
+**redVsFantasy** — 39
 
-- `JKlzz42Gk0k` no-char: Brazil's #1 Kyoshi vs North America's Best | Avatar Legends the Fighting Game
+- `JKlzz42Gk0k` no-vs: Brazilian Kyoshi BODIES USA... | Avatar Legends the Fighting Game
 - `8OBanHF2MC8` no-vs: "Computa Take Away Kyoshi's Flow" (Sponsored by STG and !CORSAIR) | Avatar Legends TFG
+- `ghZ7t85CFeE` no-vs: Reacting to Tagah Preview + TNS Top 8 | Avatar Legends TFG
 - `_vibzwKA84c` no-vs: Is This Toph's Worst Nightmare...? | Avatar Legends the Fighting Game
+- `MEo6T6KZ3bs` no-vs: What Tagah's Trailer Actually REVEALS... | Avatar Legends the Fighting Game
+- `1v_Lk7X_MlQ` no-vs: Tagah Reaction + TNS Top 8 (Sponsored by STG and !CORSAIR) | Avatar Legends TFG
 - `dcy4oWsQ7lY` no-vs: How Kaiji Wins With Zuko's "Weakest" Support | Avatar Legends the Fighting Game
 - `2eRqJQwKQ_A` no-vs: Learning Korra Tonraq from Solvé... | Avatar Legends the Fighting Game
 - `kBOJzmIDu6U` no-vs: Reacting to - "Avatar Aang is Conceptually BROKEN" | Avatar Legends the Fighting Game
 - `yVNQ6fyCBas` no-vs: How Many Zuko's Does it Take for RED to Learn a Combo...? | Avatar Legends the Fighting Game
-- `8uO0BpxK_1c` no-vs: Can Brazilian Zaheer Secure a Pro Bending Circuit Spot...? | Avatar Legends the Fighting Game
-- `g_p3WP3ikMA` no-vs: Korra Basics/Moveset Guide! (Part 1 of 2) | Avatar Legends the Fighting Game
-- `J2C-6kUbLGg` no-vs: What LOCKED IN Korra gameplay looks like... | Avatar Legends the Fighting Game
 
 **phoenixWrong** — 2
 
@@ -452,7 +447,7 @@ be able to parse into a record. `Hakoda` waited here until the index printed it 
 - 1× `Biscuit Kilo Quarter Mix Masters`
 - 1× `Biscuit STiLL Mix Masters`
 - 1× `Bohío Nexus REBORN Robin ft Punguinz Natsu Fooly Gh uly`
-- 1× `Brazil s North America s`
+- 1× `Brazilian BODIES USA`
 - 1× `Bread Butter`
 - 1× `call me great Houzini way I make my flow gauge disappear`
 - 1× `Can Brazilian Secure Bending Circuit Spot`
@@ -474,4 +469,4 @@ be able to parse into a record. `Hakoda` waited here until the index printed it 
 > towito: frozen since 2026-08-15, 2 record(s) carried.
 > drewShoto: frozen since 2026-09-07, 3 record(s) carried.
 
-_Generated 2026-12-23T16:38:46.337Z_
+_Generated 2026-12-23T20:15:59.967Z_
