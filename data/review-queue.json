@@ -478,6 +478,14 @@
     ]
   },
   {
+    "id": "JKlzz42Gk0k",
+    "kind": "character-completion",
+    "channel": "redVsFantasy",
+    "title": "Brazil's #1 Kyoshi vs North America's Best | Avatar Legends the Fighting Game",
+    "publishedAt": "2026-12-22T21:00:37Z",
+    "durationSec": 902
+  },
+  {
     "id": "nOjFvWveCQY",
     "kind": "character-completion",
     "channel": "redVsFantasy",
@@ -492,6 +500,64 @@
     "title": "AVATAR LEGENDS SET - Redblade vs Bustafat",
     "publishedAt": "2026-08-23T19:03:43Z",
     "durationSec": 2130
+  },
+  {
+    "id": "40TMx0NBM_s@2353",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Eutro (Sokka/Suki) vs Roadery (Kyoshi/Rangi) ▰ Soul Read #8",
+    "publishedAt": "2026-12-22T08:45:52Z",
+    "durationSec": 4518,
+    "handles": [
+      "Eutro",
+      "Roadery"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "eutro",
+          "roadery"
+        ],
+        "characters": [
+          "kyoshi",
+          "sokka"
+        ],
+        "playedOn": "2026-12-22"
+      },
+      "ids": [
+        "40TMx0NBM_s@2353",
+        "40TMx0NBM_s@3673"
+      ]
+    }
+  },
+  {
+    "id": "40TMx0NBM_s@3335",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ GracialChasm (Sokka/Suki) vs Eutro (Sokka/Suki) ▰ Soul Read #8",
+    "publishedAt": "2026-12-22T08:45:52Z",
+    "durationSec": 4518,
+    "handles": [
+      "GracialChasm",
+      "Eutro"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "eutro",
+          "gracialchasm"
+        ],
+        "characters": [
+          "sokka",
+          "sokka"
+        ],
+        "playedOn": "2026-12-22"
+      },
+      "ids": [
+        "40TMx0NBM_s@3335",
+        "40TMx0NBM_s@802"
+      ]
+    }
   },
   {
     "id": "IlDHNVty54I@3052",
