@@ -81,6 +81,10 @@
     "handle": "Agent"
   },
   {
+    "id": "agni-kai-cenat",
+    "handle": "Agni Kai Cenat"
+  },
+  {
     "id": "airport",
     "handle": "Airport"
   },
@@ -274,6 +278,10 @@
   {
     "id": "benji-buckley",
     "handle": "Benji Buckley"
+  },
+  {
+    "id": "bgold",
+    "handle": "BGold"
   },
   {
     "id": "bigbagmill",
@@ -1099,6 +1107,10 @@
     "handle": "hallowhavyn"
   },
   {
+    "id": "hanley-7",
+    "handle": "Hanley_7"
+  },
+  {
     "id": "hashtag0ne",
     "handle": "Hashtag0ne"
   },
@@ -1213,10 +1225,10 @@
   },
   {
     "id": "infinite",
-    "handle": "infinite",
+    "handle": "Infinite",
     "extra": {
       "aliases": [
-        "Infinite"
+        "infinite"
       ]
     }
   },
@@ -1266,6 +1278,10 @@
   {
     "id": "jalis",
     "handle": "Jalis"
+  },
+  {
+    "id": "jasonfgc",
+    "handle": "JasonFGC"
   },
   {
     "id": "jellyskele",
@@ -1752,6 +1768,10 @@
     "handle": "missedinput.exe"
   },
   {
+    "id": "mjw",
+    "handle": "MJW"
+  },
+  {
     "id": "modren",
     "handle": "Modren"
   },
@@ -1857,6 +1877,10 @@
     "handle": "namredoops"
   },
   {
+    "id": "nappybara",
+    "handle": "Nappybara"
+  },
+  {
     "id": "narath",
     "handle": "Narath"
   },
@@ -1879,7 +1903,12 @@
   },
   {
     "id": "negareaper",
-    "handle": "Negareaper"
+    "handle": "Negareaper",
+    "extra": {
+      "aliases": [
+        "NegaReaper"
+      ]
+    }
   },
   {
     "id": "negarepear",
@@ -2587,10 +2616,10 @@
   },
   {
     "id": "solve",
-    "handle": "Solve",
+    "handle": "solvé",
     "extra": {
       "aliases": [
-        "solvé"
+        "Solve"
       ]
     }
   },
@@ -3017,6 +3046,7 @@
     "featured": true,
     "extra": {
       "aliases": [
+        "Xcaliburbladez",
         "XCaliburBladez",
         "XcaliburBladez",
         "XCaliburbladez"

@@ -552,6 +552,93 @@
     }
   },
   {
+    "id": "31qt2sHHodc@11235",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ solvé (Nightmare Korra/Dark Spirit) vs Toonie03 (Sokka/Master Piandao) ▰ TNS Flow State #9",
+    "publishedAt": "2026-12-21T17:00:03Z",
+    "durationSec": 12486,
+    "handles": [
+      "solvé",
+      "Toonie03"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "solve",
+          "toonie03"
+        ],
+        "characters": [
+          "nightmare-korra",
+          "sokka"
+        ],
+        "playedOn": "2026-12-21"
+      },
+      "ids": [
+        "31qt2sHHodc@11235",
+        "31qt2sHHodc@3452"
+      ]
+    }
+  },
+  {
+    "id": "WcH2RAOmueo@6391",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Zane (Zaheer/Ghazan) vs Gonemad (Kyoshi/Rangi) ▰ Holiday Matsuri 2026",
+    "publishedAt": "2026-12-20T02:43:59Z",
+    "durationSec": 9499,
+    "handles": [
+      "Zane",
+      "Gonemad"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "gonemad",
+          "zane"
+        ],
+        "characters": [
+          "kyoshi",
+          "zaheer"
+        ],
+        "playedOn": "2026-12-20"
+      },
+      "ids": [
+        "WcH2RAOmueo@6391",
+        "WcH2RAOmueo@8510"
+      ]
+    }
+  },
+  {
+    "id": "9rdlLOCQyB4@10314",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ solvé (Nightmare Korra/Dark Spirit) vs Cow (Toph/The Boulder) ▰ TNS Flow State #8",
+    "publishedAt": "2026-12-14T20:00:22Z",
+    "durationSec": 10602,
+    "handles": [
+      "solvé",
+      "Cow"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "cow",
+          "solve"
+        ],
+        "characters": [
+          "nightmare-korra",
+          "toph"
+        ],
+        "playedOn": "2026-12-14"
+      },
+      "ids": [
+        "9rdlLOCQyB4@10314",
+        "9rdlLOCQyB4@9085"
+      ]
+    }
+  },
+  {
     "id": "IlDHNVty54I@3052",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",
