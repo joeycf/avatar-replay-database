@@ -1,9 +1,9 @@
 # Avatar Legends pipeline report
 
-- **1636** published record(s) · **737** player(s) · **13** fighter(s) · **36** support(s)
-- **1256** record(s) state at least one support (76.8%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
-- **133** mirror match(es) (8.1%)
-- **151** pending review item(s) — absent from the site, never guessed
+- **1668** published record(s) · **746** player(s) · **13** fighter(s) · **36** support(s)
+- **1288** record(s) state at least one support (77.2%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
+- **135** mirror match(es) (8.1%)
+- **153** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
 - **0** of 0 confirmed character-named player(s) present; every other handle resolves to no fighter and no support
 - **0** record(s) held on 0 unconfirmed fighter- or support-named handle(s) — absent from the site until confirmed (checklist 5n)
@@ -19,7 +19,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | aegisEsports | 407 | 92 | 76 | 76 | 0 (120s) | 16 (3600s) | 0 | 0 |
 | still | still | 202 | 122 | 62 | 62 | 8 (120s) | 0 (—) | 0 | 28 |
-| ndyTv | ndyTv | 4102 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
+| ndyTv | ndyTv | 4119 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
 | toledoLocals | toledoLocals | 982 | 46 | 46 | 46 | 0 (120s) | 0 (—) | 0 | 0 |
 | arinKarin | arinKarin | 207 | 23 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 1 |
 | cow | cow | 100 | 35 | 26 | 26 | 0 (120s) | 0 (—) | 0 | 1 |
@@ -29,9 +29,9 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | normalMs | normalMs | 496 | 32 | 22 | 22 | 0 (120s) | 0 (—) | 0 | 0 |
 | rood | rood | 67 | 33 | 32 | 32 | 0 (120s) | 0 (—) | 0 | 1 |
 | an11Mo | an11Mo | 58 | 35 | 33 | 33 | 1 (120s) | 0 (—) | 0 | 0 |
-| natsuXenoblade _(watch)_ | natsuXenoblade | 183 | 20 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 1 |
-| takeANappa | takeANappa | 335 | 44 | 11 | 11 | 17 (120s) | 0 (—) | 0 | 5 |
-| versusFestival | versusFestival | 527 | 8 | 8 | 8 | 0 (120s) | 0 (—) | 0 | 0 |
+| natsuXenoblade _(watch)_ | natsuXenoblade | 184 | 20 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 1 |
+| takeANappa | takeANappa | 337 | 46 | 11 | 11 | 18 (120s) | 0 (—) | 0 | 6 |
+| versusFestival | versusFestival | 528 | 8 | 8 | 8 | 0 (120s) | 0 (—) | 0 | 0 |
 | avianZebra | avianZebra | 43 | 10 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 0 |
 | kmlTournaments | kmlTournaments | 1943 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | teo1029 | teo1029 | 17 | 13 | 11 | 11 | 0 (120s) | 0 (—) | 0 | 1 |
@@ -49,7 +49,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | redblade | redblade | 52 | 2 | 1 | 1 | 0 (120s) | 0 (—) | 0 | 0 |
 | saxxiefone | saxxiefone | 15 | 4 | 2 | 2 | 0 (120s) | 0 (—) | 0 | 2 |
 | drewShoto _(frozen)_ | drewShoto | — | — | — | 3 | — | — | — | — |
-| replayTheater _(index, carried)_ | replayTheater | — | — | — | 1118 | — | — | — | — |
+| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 1150 | — | — | — | — |
 
 _The collapse guard needs a per-intake loss of >10% AND >20 records. 9 of 33 intake(s)_
 _with records commit more than 20, so on the other 24 its second arm cannot fire at all_
@@ -65,7 +65,11 @@ catalogue still lists it, so this count can only rise. The cron does not depend 
 succeeding — on any failure there is no dump, the committed records are carried against the
 pin, and the run stays green (checklist 12d, 9c).
 
-The pull ran and found nothing newer than the cursor, so the committed catalogue was carried unchanged: **1118** record(s), pin 1118. A quiet morning is the ordinary case here, not a failed one.
+Rebuilt from a **cursor delta**: 32 built this run, 1118 carried (add-only), **1150** total; pin 1150. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
+
+Rows the build refused, counted never guessed: 0 placeholder handle(s), 0 before the 2026-07-23 floor, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump. Rows whose own game label is not this game's are refused one stage earlier, by the fetcher, and counted as 0 above (checklist 12a).
+
+Segment ids: **32** row(s) took a `videoId@startSeconds` id and **0** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
@@ -74,13 +78,15 @@ about footage identity, not a verdict: the RUNBACK is a legitimate collision —
 players, same two fighters, same day, winners final then grand final — so nothing is dropped
 on it. Composite segment ids stay the mechanism for index-within-VOD.
 
-- **92** signature(s) cover more than one record, **186** record(s) in all (11.4% of the archive)
+- **94** signature(s) cover more than one record, **190** record(s) in all (11.4% of the archive)
 - **0** of those span more than one intake — the case the intake key cannot see
 - every one is queued as `duplicate-candidate` and every one is still published
 
 - `eutro vs roadery` on `kyoshi / sokka`, 2026-12-22: `40TMx0NBM_s@2353` (replayTheater), `40TMx0NBM_s@3673` (replayTheater)
 - `eutro vs gracialchasm` on `sokka / sokka`, 2026-12-22: `40TMx0NBM_s@3335` (replayTheater), `40TMx0NBM_s@802` (replayTheater)
 - `solve vs toonie03` on `nightmare-korra / sokka`, 2026-12-21: `31qt2sHHodc@11235` (replayTheater), `31qt2sHHodc@3452` (replayTheater)
+- `biscuit vs shimmy-hendricks` on `aang / azula`, 2026-12-20: `2-Qo0BjjUu8@6799` (replayTheater), `2-Qo0BjjUu8@8108` (replayTheater)
+- `fuerte vs kenecr-t` on `ozai / toph`, 2026-12-20: `8XOazPtOG5E@2306` (replayTheater), `8XOazPtOG5E@5908` (replayTheater)
 - `gonemad vs zane` on `kyoshi / zaheer`, 2026-12-20: `WcH2RAOmueo@6391` (replayTheater), `WcH2RAOmueo@8510` (replayTheater)
 - `cow vs solve` on `nightmare-korra / toph`, 2026-12-14: `9rdlLOCQyB4@10314` (replayTheater), `9rdlLOCQyB4@9085` (replayTheater)
 - `guessing-game vs inahk` on `kyoshi / ozai`, 2026-12-07: `IlDHNVty54I@3052` (replayTheater), `IlDHNVty54I@7194` (replayTheater)
@@ -88,9 +94,7 @@ on it. Composite segment ids stay the mechanism for index-within-VOD.
 - `adisan vs moldynugget` on `kyoshi / zuko`, 2026-12-07: `IlDHNVty54I@8116` (replayTheater), `IlDHNVty54I@9639` (replayTheater)
 - `k7-showoff vs ryuki` on `aang / zaheer`, 2026-12-07: `T_Hh-ajOymg@10921` (replayTheater), `T_Hh-ajOymg@6859` (replayTheater)
 - `kreation vs lapulga` on `kyoshi / toph`, 2026-12-05: `hif2X4bGRn4@4381` (replayTheater), `hif2X4bGRn4@5592` (replayTheater)
-- `awanderingtanuki vs guessing-game` on `ozai / toph`, 2026-12-03: `W0y_Xk3_NNU@5535` (replayTheater), `W0y_Xk3_NNU@7025` (replayTheater)
-- `kitoro vs roadery` on `nightmare-korra / zaheer`, 2026-12-02: `Hts5Xwla4ws@1676` (replayTheater), `Hts5Xwla4ws@5942` (replayTheater)
-- … 80 more
+- … 82 more
 
 ## Misses, per intake
 
@@ -105,7 +109,7 @@ no player to complete.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | 315 | 0 | 0 | 0 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | still | 80 | 0 | 0 | 8 | 0 | 31 | 0 | 18 | 2 | 0 | 0 | 1 | 0 |
-| ndyTv | 4027 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
+| ndyTv | 4044 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
 | toledoLocals | 936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | arinKarin | 184 | 11 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
 | cow | 65 | 1 | 0 | 0 | 0 | 8 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -115,9 +119,9 @@ no player to complete.
 | normalMs | 464 | 8 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | rood | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | an11Mo | 23 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| natsuXenoblade | 163 | 10 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| takeANappa | 291 | 0 | 0 | 17 | 0 | 14 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
-| versusFestival | 519 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| natsuXenoblade | 164 | 10 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| takeANappa | 291 | 0 | 0 | 18 | 0 | 15 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
+| versusFestival | 520 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | avianZebra | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kmlTournaments | 1936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | teo1029 | 4 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -263,7 +267,7 @@ or ceiling would admit.
 | natsuXenoblade · other misses | 0 | 0 | 0 | 0 | 1 | 1 | 4 | 8 |
 | takeANappa · records | 0 | 0 | 0 | 0 | 3 | 5 | 1 | 2 |
 | takeANappa · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| takeANappa · other misses | 0 | 5 | 12 | 0 | 0 | 0 | 0 | 16 |
+| takeANappa · other misses | 0 | 5 | 13 | 0 | 0 | 0 | 0 | 17 |
 | versusFestival · records | 0 | 0 | 0 | 1 | 7 | 0 | 0 | 0 |
 | versusFestival · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | versusFestival · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -320,7 +324,7 @@ Held for review: none.
 
 ## Tournament placements — Liquipedia Tier 1–2, CC BY-SA 3.0
 
-2 events with placements read; 3 of 737 registry players carry a title (2 wins). 1 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
+2 events with placements read; 3 of 746 registry players carry a title (2 wins). 1 placed names are not in the registry yet — they are featured the day a replay of theirs is ingested, unless listed below as needing a human.
 
 **Titled:** `precho` 1W/0R · `sachio` 0W/1R · `xcaliburbladez` 1W/0R
 
@@ -361,8 +365,9 @@ construction — it names two fighters by definition and would drown the table.
 
 - `eat7lh5Rt_0` no-vs: Avatar Legends - Zuko [Mai] Day 1 Bread & Butter Combos
 
-**takeANappa** — 5
+**takeANappa** — 6
 
+- `tmT0pxd24oI` no-vs: WHERE WERE YOU??? - Avatar Legends Tagah Gameplay! (Part 1/2)
 - `lam4pjP0kS8` no-vs: Learning to endure the nightmare! Happy Halloween! - Avatar Legends Nightmare Korra Combo Trials!!
 - `BEpnueLt0Ec` no-vs: I fear the Ozai reimagining was greatly over exaggerated..! - Avatar Legends Ranked Matches!
 - `W1_-G1lVsGs` no-vs: 2000MR OZAI GAMEPLAY - Avatar Legends Ranked!
@@ -451,11 +456,11 @@ be able to parse into a record. `Hakoda` waited here until the index printed it 
 - 1× `Europe has VERY strong Reacting to Mix Masters EU TFG`
 - 1× `Every this was way too CLOSE`
 - 1× `F L O W Z I`
-- … 184 more
+- … 185 more
 
 > xcaliburBladez: frozen since 2026-08-23, 6 record(s) carried.
 > kovac: frozen since 2026-08-08, 2 record(s) carried.
 > towito: frozen since 2026-08-15, 2 record(s) carried.
 > drewShoto: frozen since 2026-09-07, 3 record(s) carried.
 
-_Generated 2026-12-26T15:43:53.620Z_
+_Generated 2026-12-27T16:11:00.498Z_

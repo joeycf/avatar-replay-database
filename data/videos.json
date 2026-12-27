@@ -1980,6 +1980,1927 @@
     ]
   },
   {
+    "id": "2-Qo0BjjUu8@0",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ AreYouThere (Aang/Gyatso) vs Piglou (Nightmare Korra/Dark Avatar Unalaq) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 0,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "areyouthere",
+        "handle": "AreYouThere",
+        "characters": [
+          "aang"
+        ],
+        "support": "gyatso",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "piglou",
+        "handle": "Piglou",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-avatar-unalaq",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "gyatso",
+      "dark-avatar-unalaq"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@1270",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Zan (Sokka/Suki) vs HentaiBrigade (Toph/Badgermole) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 1270,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "zan",
+        "handle": "Zan",
+        "characters": [
+          "sokka"
+        ],
+        "support": "suki",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "hentaibrigade",
+        "handle": "HentaiBrigade",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "suki",
+      "badgermole"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@1643",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Switchblade (Katara/Master Pakku) vs GreyCapedHero (Ozai/Firelord Sozin) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 1643,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "switchblade",
+        "handle": "Switchblade",
+        "characters": [
+          "katara"
+        ],
+        "support": "master-pakku",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "greycapedhero",
+        "handle": "GreyCapedHero",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "master-pakku",
+      "firelord-sozin"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@1917",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Salskiez (Toph/Badgermole) vs Ant0 (Avatar Aang/Katara) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 1917,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "salskiez",
+        "handle": "Salskiez",
+        "characters": [
+          "toph"
+        ],
+        "support": "badgermole",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "ant0",
+        "handle": "Ant0",
+        "characters": [
+          "avatar-aang"
+        ],
+        "support": "katara",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "avatar-aang"
+          ],
+          "supportTier": "index",
+          "namespaceOverlap": true,
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "badgermole",
+      "katara"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@2600",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ YBFStan (Toph/The Hippo) vs Zan (Sokka/Suki) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 2600,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "ybfstan",
+        "handle": "YBFStan",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-hippo",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "zan",
+        "handle": "Zan",
+        "characters": [
+          "sokka"
+        ],
+        "support": "suki",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "the-hippo",
+      "suki"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@3135",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Tire (Katara/Kanna) vs GreyCapedHero (Ozai/Firelord Sozin) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 3135,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "tire",
+        "handle": "Tire",
+        "characters": [
+          "katara"
+        ],
+        "support": "kanna",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "katara"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "greycapedhero",
+        "handle": "GreyCapedHero",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kanna",
+      "firelord-sozin"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@3718",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ king_n00t (Azula/Joo Dee) vs Kess7er (Azula/Joo Dee) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 3718,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "king-n00t",
+        "handle": "king_n00t",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kess7er",
+        "handle": "Kess7er",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "joo-dee",
+      "joo-dee"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@395",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Kess7er (Azula/Joo Dee) vs Shimmy Hendricks (Aang/Gyatso) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 395,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "kess7er",
+        "handle": "Kess7er",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "shimmy-hendricks",
+        "handle": "Shimmy Hendricks",
+        "characters": [
+          "aang"
+        ],
+        "support": "gyatso",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "joo-dee",
+      "gyatso"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@4028",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Zan (Sokka/Suki) vs kenecr!t (Ozai/Imperial Firebender) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 4028,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "zan",
+        "handle": "Zan",
+        "characters": [
+          "sokka"
+        ],
+        "support": "suki",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "sokka"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "suki",
+      "imperial-firebender"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@4415",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ GreyCapedHero (Ozai/Firelord Sozin) vs YBFStan (Toph/The Hippo) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 4415,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "greycapedhero",
+        "handle": "GreyCapedHero",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "ybfstan",
+        "handle": "YBFStan",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-hippo",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "firelord-sozin",
+      "the-hippo"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@5000",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Kess7er (Azula/Joo Dee) vs Biscuit (Azula/Joo Dee) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 5000,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "kess7er",
+        "handle": "Kess7er",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "joo-dee",
+      "joo-dee"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@5388",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Shimmy Hendricks (Aang/Gyatso) vs Piglou (Nightmare Korra/Dark Avatar Unalaq) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 5388,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "shimmy-hendricks",
+        "handle": "Shimmy Hendricks",
+        "characters": [
+          "aang"
+        ],
+        "support": "gyatso",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "piglou",
+        "handle": "Piglou",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-avatar-unalaq",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "gyatso",
+      "dark-avatar-unalaq"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@5909",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ kenecr!t (Ozai/Imperial Firebender) vs Kess7er (Azula/Joo Dee) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 5909,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kess7er",
+        "handle": "Kess7er",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "imperial-firebender",
+      "joo-dee"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@6244",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ GreyCapedHero (Ozai/Firelord Sozin) vs Piglou (Nightmare Korra/Dark Avatar Unalaq) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 6244,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "greycapedhero",
+        "handle": "GreyCapedHero",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "piglou",
+        "handle": "Piglou",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-avatar-unalaq",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "firelord-sozin",
+      "dark-avatar-unalaq"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@6799",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Shimmy Hendricks (Aang/Gyatso) vs Biscuit (Azula/Joo Dee) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 6799,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "shimmy-hendricks",
+        "handle": "Shimmy Hendricks",
+        "characters": [
+          "aang"
+        ],
+        "support": "gyatso",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "gyatso",
+      "joo-dee"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@7153",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Piglou (Nightmare Korra/Dark Avatar Unalaq) vs kenecr!t (Ozai/Imperial Firebender) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 7153,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "piglou",
+        "handle": "Piglou",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "dark-avatar-unalaq",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "dark-avatar-unalaq",
+      "imperial-firebender"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@7562",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Shimmy Hendricks (Aang/Gyatso) vs kenecr!t (Ozai/Imperial Firebender) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 7562,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "shimmy-hendricks",
+        "handle": "Shimmy Hendricks",
+        "characters": [
+          "aang"
+        ],
+        "support": "gyatso",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "gyatso",
+      "imperial-firebender"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@8108",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Shimmy Hendricks (Aang/Gyatso) vs Biscuit (Azula/Joo Dee) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 8108,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "shimmy-hendricks",
+        "handle": "Shimmy Hendricks",
+        "characters": [
+          "aang"
+        ],
+        "support": "gyatso",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "aang"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "gyatso",
+      "joo-dee"
+    ]
+  },
+  {
+    "id": "2-Qo0BjjUu8@916",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ kenecr!t (Ozai/Imperial Firebender) vs Biscuit (Azula/Joo Dee) ▰ ParagOnline #21",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "2-Qo0BjjUu8",
+    "startSeconds": 916,
+    "event": "ParagOnline #21",
+    "sides": [
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "imperial-firebender",
+      "joo-dee"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@0",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ UpdateFailed (Nightmare Korra/Vaatu) vs Power (Toph/The Hippo) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 0,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "updatefailed",
+        "handle": "UpdateFailed",
+        "characters": [
+          "nightmare-korra"
+        ],
+        "support": "vaatu",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "nightmare-korra"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "power",
+        "handle": "Power",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-hippo",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "vaatu",
+      "the-hippo"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@1087",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ BriggetChu (Kyoshi/Kelsang) vs IDUnknown (Ozai/General Zhao) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 1087,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "briggetchu",
+        "handle": "BriggetChu",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "idunknown",
+        "handle": "IDUnknown",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "general-zhao"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@1722",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Biscuit (Azula/Joo Dee) vs RedSodaPop (Zaheer/Ghazan) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 1722,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "joo-dee",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "redsodapop",
+        "handle": "RedSodaPop",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "joo-dee",
+      "ghazan"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@2306",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Fuerte (Toph/The Boulder) vs kenecr!t (Ozai/Imperial Firebender) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 2306,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "fuerte",
+        "handle": "Fuerte",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "the-boulder",
+      "imperial-firebender"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@2878",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ RedSodaPop (Zaheer/Ghazan) vs BriggetChu (Kyoshi/Kelsang) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 2878,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "redsodapop",
+        "handle": "RedSodaPop",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "briggetchu",
+        "handle": "BriggetChu",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ghazan",
+      "kelsang"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@3687",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Native (Ozai/General Zhao) vs Castiel (Kyoshi/Rangi) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 3687,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "native",
+        "handle": "Native",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "castiel",
+        "handle": "Castiel",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "rangi",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "general-zhao",
+      "rangi"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@3960",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ RedSodaPop (Zaheer/Ghazan) vs Native (Ozai/General Zhao) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 3960,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "redsodapop",
+        "handle": "RedSodaPop",
+        "characters": [
+          "zaheer"
+        ],
+        "support": "ghazan",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zaheer"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "native",
+        "handle": "Native",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "ghazan",
+      "general-zhao"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@4442",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Fuerte (Toph/The Boulder) vs Biscuit (Azula/Lo and Li) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 4442,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "fuerte",
+        "handle": "Fuerte",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "biscuit",
+        "handle": "Biscuit",
+        "characters": [
+          "azula"
+        ],
+        "support": "lo-and-li",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "azula"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "the-boulder",
+      "lo-and-li"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@4970",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ BriggetChu (Kyoshi/Kelsang) vs kenecr!t (Ozai/Imperial Firebender) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 4970,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "briggetchu",
+        "handle": "BriggetChu",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "imperial-firebender"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@519",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ IndefineteZ (Ozai/Firelord Sozin) vs Sum Thing Wong (Zuko/June) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 519,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "indefinetez",
+        "handle": "IndefineteZ",
+        "characters": [
+          "ozai"
+        ],
+        "support": "firelord-sozin",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "sum-thing-wong",
+        "handle": "Sum Thing Wong",
+        "characters": [
+          "zuko"
+        ],
+        "support": "june",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "zuko"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "firelord-sozin",
+      "june"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@5594",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Native (Ozai/General Zhao) vs Fuerte (Toph/The Boulder) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 5594,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "native",
+        "handle": "Native",
+        "characters": [
+          "ozai"
+        ],
+        "support": "general-zhao",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "fuerte",
+        "handle": "Fuerte",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "general-zhao",
+      "the-boulder"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@5908",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ Fuerte (Toph/The Boulder) vs kenecr!t (Ozai/Imperial Firebender) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 5908,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "fuerte",
+        "handle": "Fuerte",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "kenecr-t",
+        "handle": "kenecr!t",
+        "characters": [
+          "ozai"
+        ],
+        "support": "imperial-firebender",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "ozai"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "the-boulder",
+      "imperial-firebender"
+    ]
+  },
+  {
+    "id": "8XOazPtOG5E@6430",
+    "channel": "replayTheater",
+    "intake": "replayTheater",
+    "title": "Avatar Legends ▰ BriggetChu (Kyoshi/Kelsang) vs Fuerte (Toph/The Boulder) ▰ The Otter's Grotto #11",
+    "date": "2026-12-20",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "era": "S1",
+    "patch": "2026-11-05",
+    "videoId": "8XOazPtOG5E",
+    "startSeconds": 6430,
+    "event": "The Otter's Grotto #11",
+    "sides": [
+      {
+        "player": "briggetchu",
+        "handle": "BriggetChu",
+        "characters": [
+          "kyoshi"
+        ],
+        "support": "kelsang",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "kyoshi"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      },
+      {
+        "player": "fuerte",
+        "handle": "Fuerte",
+        "characters": [
+          "toph"
+        ],
+        "support": "the-boulder",
+        "provenance": {
+          "tier": "index",
+          "tiers": [
+            "index"
+          ],
+          "fromTitle": [],
+          "fromIndex": [
+            "toph"
+          ],
+          "supportTier": "index",
+          "complete": true
+        }
+      }
+    ],
+    "supports": [
+      "kelsang",
+      "the-boulder"
+    ]
+  },
+  {
     "id": "eHcZFm95aLk",
     "channel": "replayTheater",
     "intake": "replayTheater",
@@ -2045,7 +3966,7 @@
     "date": "2026-12-20",
     "publishedAt": "2026-12-20T21:00:26Z",
     "durationSec": 2511,
-    "viewCount": 1001,
+    "viewCount": 1011,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -2703,7 +4624,7 @@
     "date": "2026-12-15",
     "publishedAt": "2026-12-15T10:30:34Z",
     "durationSec": 1560,
-    "viewCount": 236,
+    "viewCount": 239,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -4441,7 +6362,7 @@
     "date": "2026-12-13",
     "publishedAt": "2026-12-13T13:00:06Z",
     "durationSec": 1178,
-    "viewCount": 204,
+    "viewCount": 205,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -5098,7 +7019,7 @@
     "date": "2026-12-11",
     "publishedAt": "2026-12-11T11:00:26Z",
     "durationSec": 1311,
-    "viewCount": 243,
+    "viewCount": 247,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -7792,7 +9713,7 @@
     "date": "2026-12-06",
     "publishedAt": "2026-12-06T17:00:44Z",
     "durationSec": 4658,
-    "viewCount": 719,
+    "viewCount": 726,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -7850,7 +9771,7 @@
     "date": "2026-12-05",
     "publishedAt": "2026-12-05T19:44:19Z",
     "durationSec": 958,
-    "viewCount": 48,
+    "viewCount": 53,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -8622,7 +10543,7 @@
     "date": "2026-12-03",
     "publishedAt": "2026-12-03T21:00:15Z",
     "durationSec": 3640,
-    "viewCount": 2147,
+    "viewCount": 2150,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -10179,7 +12100,7 @@
     "date": "2026-11-30",
     "publishedAt": "2026-11-30T06:44:38Z",
     "durationSec": 925,
-    "viewCount": 38,
+    "viewCount": 40,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -14601,7 +16522,7 @@
     "date": "2026-11-25",
     "publishedAt": "2026-11-25T14:00:10Z",
     "durationSec": 3260,
-    "viewCount": 497,
+    "viewCount": 498,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -17023,7 +18944,7 @@
     "date": "2026-11-22",
     "publishedAt": "2026-11-22T17:09:59Z",
     "durationSec": 1364,
-    "viewCount": 3536,
+    "viewCount": 3547,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -17608,7 +19529,7 @@
     "date": "2026-11-18",
     "publishedAt": "2026-11-18T21:56:42Z",
     "durationSec": 965,
-    "viewCount": 14,
+    "viewCount": 15,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -17719,7 +19640,7 @@
     "date": "2026-11-18",
     "publishedAt": "2026-11-18T22:08:47Z",
     "durationSec": 613,
-    "viewCount": 92,
+    "viewCount": 93,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -19729,7 +21650,7 @@
     "date": "2026-11-15",
     "publishedAt": "2026-11-15T16:51:29Z",
     "durationSec": 4438,
-    "viewCount": 5018,
+    "viewCount": 5023,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -24821,7 +26742,7 @@
     "date": "2026-11-08",
     "publishedAt": "2026-11-08T16:59:41Z",
     "durationSec": 4377,
-    "viewCount": 4481,
+    "viewCount": 4499,
     "era": "S1",
     "patch": "2026-11-05",
     "sides": [
@@ -27575,7 +29496,7 @@
     "date": "2026-11-03",
     "publishedAt": "2026-11-03T19:29:53Z",
     "durationSec": 1228,
-    "viewCount": 2528,
+    "viewCount": 2529,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -31281,7 +33202,7 @@
     "date": "2026-10-29",
     "publishedAt": "2026-10-29T02:20:02Z",
     "durationSec": 618,
-    "viewCount": 135,
+    "viewCount": 137,
     "era": "S1",
     "patch": "2026-10-28",
     "sides": [
@@ -32358,7 +34279,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T19:19:57Z",
     "durationSec": 3209,
-    "viewCount": 2487,
+    "viewCount": 2488,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -32416,7 +34337,7 @@
     "date": "2026-10-27",
     "publishedAt": "2026-10-27T20:06:39Z",
     "durationSec": 7279,
-    "viewCount": 1368,
+    "viewCount": 1372,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -33973,7 +35894,7 @@
     "date": "2026-10-26",
     "publishedAt": "2026-10-26T07:41:31Z",
     "durationSec": 1830,
-    "viewCount": 3483,
+    "viewCount": 3490,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -36720,7 +38641,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T20:38:49Z",
     "durationSec": 293,
-    "viewCount": 593,
+    "viewCount": 598,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -36893,7 +38814,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T01:00:27Z",
     "durationSec": 708,
-    "viewCount": 1686,
+    "viewCount": 1693,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -38137,7 +40058,7 @@
     "date": "2026-10-25",
     "publishedAt": "2026-10-25T06:00:03Z",
     "durationSec": 472,
-    "viewCount": 5889,
+    "viewCount": 5923,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -39189,7 +41110,7 @@
     "date": "2026-10-24",
     "publishedAt": "2026-10-24T20:19:53Z",
     "durationSec": 619,
-    "viewCount": 768,
+    "viewCount": 771,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -39409,7 +41330,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T03:30:30Z",
     "durationSec": 322,
-    "viewCount": 416,
+    "viewCount": 418,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -39461,7 +41382,7 @@
     "date": "2026-10-22",
     "publishedAt": "2026-10-22T00:00:18Z",
     "durationSec": 327,
-    "viewCount": 705,
+    "viewCount": 707,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -39513,7 +41434,7 @@
     "date": "2026-10-21",
     "publishedAt": "2026-10-21T20:26:10Z",
     "durationSec": 273,
-    "viewCount": 1129,
+    "viewCount": 1130,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -39565,7 +41486,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T20:31:18Z",
     "durationSec": 323,
-    "viewCount": 327,
+    "viewCount": 328,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -39617,7 +41538,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:21:43Z",
     "durationSec": 599,
-    "viewCount": 2121,
+    "viewCount": 2158,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -40629,7 +42550,7 @@
     "date": "2026-10-20",
     "publishedAt": "2026-10-20T21:13:32Z",
     "durationSec": 298,
-    "viewCount": 811,
+    "viewCount": 823,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -43258,7 +45179,7 @@
     "date": "2026-10-18",
     "publishedAt": "2026-10-18T16:05:43Z",
     "durationSec": 3755,
-    "viewCount": 2046,
+    "viewCount": 2049,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -47448,7 +49369,7 @@
     "date": "2026-10-13",
     "publishedAt": "2026-10-13T13:30:01Z",
     "durationSec": 2853,
-    "viewCount": 1077,
+    "viewCount": 1078,
     "era": "S1",
     "patch": "2026-10-07",
     "sides": [
@@ -53110,7 +55031,7 @@
     "date": "2026-10-04",
     "publishedAt": "2026-10-04T16:04:52Z",
     "durationSec": 1500,
-    "viewCount": 3458,
+    "viewCount": 3461,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55628,7 +57549,7 @@
     "date": "2026-09-30",
     "publishedAt": "2026-09-30T21:00:27Z",
     "durationSec": 897,
-    "viewCount": 2371,
+    "viewCount": 2372,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55906,7 +57827,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T01:30:34Z",
     "durationSec": 696,
-    "viewCount": 1695,
+    "viewCount": 1703,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -55958,7 +57879,7 @@
     "date": "2026-09-28",
     "publishedAt": "2026-09-28T13:45:16Z",
     "durationSec": 602,
-    "viewCount": 4485,
+    "viewCount": 4491,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -56230,7 +58151,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T15:00:05Z",
     "durationSec": 506,
-    "viewCount": 827,
+    "viewCount": 826,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57722,7 +59643,7 @@
     "date": "2026-09-27",
     "publishedAt": "2026-09-27T19:00:36Z",
     "durationSec": 586,
-    "viewCount": 994,
+    "viewCount": 1006,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -57774,7 +59695,7 @@
     "date": "2026-09-26",
     "publishedAt": "2026-09-26T03:21:51Z",
     "durationSec": 2339,
-    "viewCount": 1986,
+    "viewCount": 1988,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -59212,7 +61133,7 @@
     "date": "2026-09-25",
     "publishedAt": "2026-09-25T23:08:27Z",
     "durationSec": 1275,
-    "viewCount": 31119,
+    "viewCount": 31209,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -61230,7 +63151,7 @@
     "date": "2026-09-22",
     "publishedAt": "2026-09-22T02:45:27Z",
     "durationSec": 297,
-    "viewCount": 1509,
+    "viewCount": 1516,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -61282,7 +63203,7 @@
     "date": "2026-09-22",
     "publishedAt": "2026-09-22T17:23:01Z",
     "durationSec": 961,
-    "viewCount": 371,
+    "viewCount": 372,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -61501,7 +63422,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T15:27:36Z",
     "durationSec": 606,
-    "viewCount": 1004,
+    "viewCount": 1006,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -61663,7 +63584,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T10:09:00Z",
     "durationSec": 894,
-    "viewCount": 1070,
+    "viewCount": 1072,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -61721,7 +63642,7 @@
     "date": "2026-09-21",
     "publishedAt": "2026-09-21T20:00:35Z",
     "durationSec": 1317,
-    "viewCount": 4994,
+    "viewCount": 4999,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -63017,7 +64938,7 @@
     "date": "2026-09-20",
     "publishedAt": "2026-09-20T15:34:11Z",
     "durationSec": 2030,
-    "viewCount": 6336,
+    "viewCount": 6337,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -64557,7 +66478,7 @@
     "date": "2026-09-19",
     "publishedAt": "2026-09-19T14:45:21Z",
     "durationSec": 1058,
-    "viewCount": 6980,
+    "viewCount": 6983,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -65971,7 +67892,7 @@
     "date": "2026-09-16",
     "publishedAt": "2026-09-16T12:30:26Z",
     "durationSec": 1736,
-    "viewCount": 2466,
+    "viewCount": 2470,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -67213,7 +69134,7 @@
     "date": "2026-09-14",
     "publishedAt": "2026-09-14T20:31:10Z",
     "durationSec": 803,
-    "viewCount": 1199,
+    "viewCount": 1201,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -68826,7 +70747,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T03:33:06Z",
     "durationSec": 790,
-    "viewCount": 1537,
+    "viewCount": 1539,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -69308,7 +71229,7 @@
     "date": "2026-09-12",
     "publishedAt": "2026-09-12T04:05:27Z",
     "durationSec": 418,
-    "viewCount": 471,
+    "viewCount": 474,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -69730,7 +71651,7 @@
     "date": "2026-09-11",
     "publishedAt": "2026-09-11T21:23:03Z",
     "durationSec": 1097,
-    "viewCount": 3857,
+    "viewCount": 3858,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -69840,7 +71761,7 @@
     "date": "2026-09-11",
     "publishedAt": "2026-09-11T01:26:25Z",
     "durationSec": 379,
-    "viewCount": 1093,
+    "viewCount": 1094,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -71958,7 +73879,7 @@
     "date": "2026-09-06",
     "publishedAt": "2026-09-06T13:12:05Z",
     "durationSec": 3112,
-    "viewCount": 9110,
+    "viewCount": 9111,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -72132,7 +74053,7 @@
     "date": "2026-09-05",
     "publishedAt": "2026-09-05T19:28:21Z",
     "durationSec": 377,
-    "viewCount": 2678,
+    "viewCount": 2690,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -74292,7 +76213,7 @@
     "date": "2026-09-04",
     "publishedAt": "2026-09-04T22:03:58Z",
     "durationSec": 356,
-    "viewCount": 37,
+    "viewCount": 38,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -75054,7 +76975,7 @@
     "date": "2026-09-02",
     "publishedAt": "2026-09-02T16:39:47Z",
     "durationSec": 755,
-    "viewCount": 42,
+    "viewCount": 43,
     "era": "S1",
     "patch": "2026-09-02",
     "sides": [
@@ -75401,7 +77322,7 @@
     "date": "2026-08-31",
     "publishedAt": "2026-08-31T19:17:47Z",
     "durationSec": 291,
-    "viewCount": 24,
+    "viewCount": 25,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76167,7 +78088,7 @@
     "date": "2026-08-30",
     "publishedAt": "2026-08-30T14:36:45Z",
     "durationSec": 3230,
-    "viewCount": 15691,
+    "viewCount": 15694,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76335,7 +78256,7 @@
     "date": "2026-08-29",
     "publishedAt": "2026-08-29T16:20:21Z",
     "durationSec": 2996,
-    "viewCount": 1150,
+    "viewCount": 1151,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76393,7 +78314,7 @@
     "date": "2026-08-29",
     "publishedAt": "2026-08-29T03:00:19Z",
     "durationSec": 618,
-    "viewCount": 4429,
+    "viewCount": 4432,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76561,7 +78482,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T14:06:01Z",
     "durationSec": 545,
-    "viewCount": 2255,
+    "viewCount": 2257,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76613,7 +78534,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T23:00:27Z",
     "durationSec": 525,
-    "viewCount": 2148,
+    "viewCount": 2149,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76665,7 +78586,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T19:12:39Z",
     "durationSec": 2380,
-    "viewCount": 9607,
+    "viewCount": 9610,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76717,7 +78638,7 @@
     "date": "2026-08-28",
     "publishedAt": "2026-08-28T19:00:14Z",
     "durationSec": 355,
-    "viewCount": 5184,
+    "viewCount": 5193,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -76769,7 +78690,7 @@
     "date": "2026-08-27",
     "publishedAt": "2026-08-27T03:02:09Z",
     "durationSec": 2181,
-    "viewCount": 7433,
+    "viewCount": 7435,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78207,7 +80128,7 @@
     "date": "2026-08-27",
     "publishedAt": "2026-08-27T19:54:18Z",
     "durationSec": 2469,
-    "viewCount": 19176,
+    "viewCount": 19235,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -78433,7 +80354,7 @@
     "date": "2026-08-26",
     "publishedAt": "2026-08-26T00:00:13Z",
     "durationSec": 561,
-    "viewCount": 5401,
+    "viewCount": 5405,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -80093,7 +82014,7 @@
     "date": "2026-08-24",
     "publishedAt": "2026-08-24T17:00:35Z",
     "durationSec": 2309,
-    "viewCount": 489,
+    "viewCount": 490,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -80307,7 +82228,7 @@
     "date": "2026-08-24",
     "publishedAt": "2026-09-19T17:00:23Z",
     "durationSec": 1454,
-    "viewCount": 89,
+    "viewCount": 90,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -80417,7 +82338,7 @@
     "date": "2026-08-23",
     "publishedAt": "2026-08-23T04:10:25Z",
     "durationSec": 2343,
-    "viewCount": 2702,
+    "viewCount": 2703,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81059,7 +82980,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-09-12T22:00:11Z",
     "durationSec": 4206,
-    "viewCount": 552,
+    "viewCount": 553,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81585,7 +83506,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-09-12T19:00:28Z",
     "durationSec": 4470,
-    "viewCount": 486,
+    "viewCount": 490,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81689,7 +83610,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T00:52:39Z",
     "durationSec": 2641,
-    "viewCount": 13367,
+    "viewCount": 13378,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -81903,7 +83824,7 @@
     "date": "2026-08-22",
     "publishedAt": "2026-08-22T02:00:03Z",
     "durationSec": 602,
-    "viewCount": 6275,
+    "viewCount": 6284,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82177,7 +84098,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T18:45:01Z",
     "durationSec": 779,
-    "viewCount": 15,
+    "viewCount": 17,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82235,7 +84156,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T18:36:13Z",
     "durationSec": 2180,
-    "viewCount": 4980,
+    "viewCount": 4984,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82665,7 +84586,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T15:00:09Z",
     "durationSec": 405,
-    "viewCount": 5399,
+    "viewCount": 5400,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -82821,7 +84742,7 @@
     "date": "2026-08-21",
     "publishedAt": "2026-08-21T21:00:05Z",
     "durationSec": 495,
-    "viewCount": 3533,
+    "viewCount": 3534,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83347,7 +85268,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-08-31T19:00:10Z",
     "durationSec": 2469,
-    "viewCount": 6551,
+    "viewCount": 6553,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83665,7 +85586,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-08-20T23:00:01Z",
     "durationSec": 520,
-    "viewCount": 8413,
+    "viewCount": 8414,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83769,7 +85690,7 @@
     "date": "2026-08-20",
     "publishedAt": "2026-09-03T19:00:31Z",
     "durationSec": 1516,
-    "viewCount": 347,
+    "viewCount": 348,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83821,7 +85742,7 @@
     "date": "2026-08-19",
     "publishedAt": "2026-08-19T21:39:02Z",
     "durationSec": 3082,
-    "viewCount": 1906,
+    "viewCount": 1907,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -83983,7 +85904,7 @@
     "date": "2026-08-18",
     "publishedAt": "2026-08-26T12:30:13Z",
     "durationSec": 1830,
-    "viewCount": 1279,
+    "viewCount": 1280,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -85105,7 +87026,7 @@
     "date": "2026-08-16",
     "publishedAt": "2026-08-16T22:43:26Z",
     "durationSec": 2485,
-    "viewCount": 4557,
+    "viewCount": 4559,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -85319,7 +87240,7 @@
     "date": "2026-08-16",
     "publishedAt": "2026-08-16T13:25:22Z",
     "durationSec": 177,
-    "viewCount": 49,
+    "viewCount": 50,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -85481,7 +87402,7 @@
     "date": "2026-08-15",
     "publishedAt": "2026-08-15T19:00:10Z",
     "durationSec": 461,
-    "viewCount": 2568,
+    "viewCount": 2570,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -85799,7 +87720,7 @@
     "date": "2026-08-14",
     "publishedAt": "2026-08-14T12:00:38Z",
     "durationSec": 592,
-    "viewCount": 6826,
+    "viewCount": 6827,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -86071,7 +87992,7 @@
     "date": "2026-08-14",
     "publishedAt": "2026-08-14T15:00:19Z",
     "durationSec": 342,
-    "viewCount": 462,
+    "viewCount": 463,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -86435,7 +88356,7 @@
     "date": "2026-08-13",
     "publishedAt": "2026-08-13T22:00:36Z",
     "durationSec": 384,
-    "viewCount": 1924,
+    "viewCount": 1925,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -86853,7 +88774,7 @@
     "date": "2026-08-13",
     "publishedAt": "2026-08-13T19:40:20Z",
     "durationSec": 1630,
-    "viewCount": 523,
+    "viewCount": 525,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -87351,7 +89272,7 @@
     "date": "2026-08-11",
     "publishedAt": "2026-08-11T00:37:29Z",
     "durationSec": 2001,
-    "viewCount": 4609,
+    "viewCount": 4610,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -87683,7 +89604,7 @@
     "date": "2026-08-09",
     "publishedAt": "2026-08-09T05:00:09Z",
     "durationSec": 515,
-    "viewCount": 5187,
+    "viewCount": 5191,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -87851,7 +89772,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T23:00:11Z",
     "durationSec": 790,
-    "viewCount": 2090,
+    "viewCount": 2092,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -87955,7 +89876,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T11:00:03Z",
     "durationSec": 310,
-    "viewCount": 640,
+    "viewCount": 641,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88007,7 +89928,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T05:00:18Z",
     "durationSec": 633,
-    "viewCount": 1755,
+    "viewCount": 1758,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88059,7 +89980,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T17:00:14Z",
     "durationSec": 387,
-    "viewCount": 1130,
+    "viewCount": 1132,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88111,7 +90032,7 @@
     "date": "2026-08-08",
     "publishedAt": "2026-08-08T20:12:21Z",
     "durationSec": 2357,
-    "viewCount": 10737,
+    "viewCount": 10738,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88273,7 +90194,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T17:00:28Z",
     "durationSec": 431,
-    "viewCount": 615,
+    "viewCount": 616,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88377,7 +90298,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T18:06:48Z",
     "durationSec": 4067,
-    "viewCount": 10962,
+    "viewCount": 10985,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88493,7 +90414,7 @@
     "date": "2026-08-07",
     "publishedAt": "2026-08-07T11:00:16Z",
     "durationSec": 468,
-    "viewCount": 919,
+    "viewCount": 923,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88603,7 +90524,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T22:00:28Z",
     "durationSec": 4670,
-    "viewCount": 116,
+    "viewCount": 117,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88661,7 +90582,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T17:00:23Z",
     "durationSec": 347,
-    "viewCount": 356,
+    "viewCount": 357,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88765,7 +90686,7 @@
     "date": "2026-08-06",
     "publishedAt": "2026-08-06T11:00:20Z",
     "durationSec": 900,
-    "viewCount": 3928,
+    "viewCount": 3937,
     "era": "S1",
     "patch": "2026-08-06",
     "sides": [
@@ -88921,7 +90842,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T21:56:36Z",
     "durationSec": 378,
-    "viewCount": 266,
+    "viewCount": 267,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -89025,7 +90946,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T04:12:55Z",
     "durationSec": 2637,
-    "viewCount": 10003,
+    "viewCount": 10006,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -89083,7 +91004,7 @@
     "date": "2026-08-05",
     "publishedAt": "2026-08-05T01:35:40Z",
     "durationSec": 2260,
-    "viewCount": 4828,
+    "viewCount": 4830,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -89193,7 +91114,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T07:23:48Z",
     "durationSec": 2316,
-    "viewCount": 8818,
+    "viewCount": 8821,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -89355,7 +91276,7 @@
     "date": "2026-08-04",
     "publishedAt": "2026-08-04T18:47:56Z",
     "durationSec": 769,
-    "viewCount": 9695,
+    "viewCount": 9712,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -89633,7 +91554,7 @@
     "date": "2026-08-02",
     "publishedAt": "2026-08-02T17:48:48Z",
     "durationSec": 3750,
-    "viewCount": 3464,
+    "viewCount": 3466,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -90015,7 +91936,7 @@
     "date": "2026-08-01",
     "publishedAt": "2026-08-01T03:14:34Z",
     "durationSec": 2234,
-    "viewCount": 557,
+    "viewCount": 559,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -90281,7 +92202,7 @@
     "date": "2026-07-31",
     "publishedAt": "2026-07-31T00:00:09Z",
     "durationSec": 242,
-    "viewCount": 149,
+    "viewCount": 151,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -90333,7 +92254,7 @@
     "date": "2026-07-31",
     "publishedAt": "2026-07-31T16:27:58Z",
     "durationSec": 914,
-    "viewCount": 5644,
+    "viewCount": 5649,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -90657,7 +92578,7 @@
     "date": "2026-07-30",
     "publishedAt": "2026-07-30T12:00:25Z",
     "durationSec": 280,
-    "viewCount": 758,
+    "viewCount": 763,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -90761,7 +92682,7 @@
     "date": "2026-07-30",
     "publishedAt": "2026-07-30T14:15:11Z",
     "durationSec": 403,
-    "viewCount": 121,
+    "viewCount": 122,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -91518,7 +93439,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T06:24:45Z",
     "durationSec": 1693,
-    "viewCount": 27672,
+    "viewCount": 27681,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -91576,7 +93497,7 @@
     "date": "2026-07-29",
     "publishedAt": "2026-07-29T19:12:27Z",
     "durationSec": 701,
-    "viewCount": 8502,
+    "viewCount": 8509,
     "era": "S1",
     "patch": "2026-07-29",
     "sides": [
@@ -91744,7 +93665,7 @@
     "date": "2026-07-28",
     "publishedAt": "2026-07-28T16:50:29Z",
     "durationSec": 789,
-    "viewCount": 3553,
+    "viewCount": 3555,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -92753,7 +94674,7 @@
     "date": "2026-07-27",
     "publishedAt": "2026-07-27T23:55:49Z",
     "durationSec": 567,
-    "viewCount": 999,
+    "viewCount": 1004,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -92960,7 +94881,7 @@
     "date": "2026-07-26",
     "publishedAt": "2026-07-26T15:26:24Z",
     "durationSec": 1046,
-    "viewCount": 13207,
+    "viewCount": 13210,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -94516,7 +96437,7 @@
     "date": "2026-07-25",
     "publishedAt": "2026-07-25T15:28:12Z",
     "durationSec": 978,
-    "viewCount": 7951,
+    "viewCount": 7956,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [
@@ -94626,7 +96547,7 @@
     "date": "2026-07-24",
     "publishedAt": "2026-07-24T15:49:31Z",
     "durationSec": 3355,
-    "viewCount": 9621,
+    "viewCount": 9626,
     "era": "S1",
     "patch": "2026-07-23",
     "sides": [

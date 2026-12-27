@@ -581,6 +581,64 @@
     }
   },
   {
+    "id": "2-Qo0BjjUu8@6799",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Shimmy Hendricks (Aang/Gyatso) vs Biscuit (Azula/Joo Dee) ▰ ParagOnline #21",
+    "publishedAt": "2026-12-20T17:55:31Z",
+    "durationSec": 8856,
+    "handles": [
+      "Shimmy Hendricks",
+      "Biscuit"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "biscuit",
+          "shimmy-hendricks"
+        ],
+        "characters": [
+          "aang",
+          "azula"
+        ],
+        "playedOn": "2026-12-20"
+      },
+      "ids": [
+        "2-Qo0BjjUu8@6799",
+        "2-Qo0BjjUu8@8108"
+      ]
+    }
+  },
+  {
+    "id": "8XOazPtOG5E@2306",
+    "kind": "duplicate-candidate",
+    "channel": "replayTheater",
+    "title": "Avatar Legends ▰ Fuerte (Toph/The Boulder) vs kenecr!t (Ozai/Imperial Firebender) ▰ The Otter's Grotto #11",
+    "publishedAt": "2026-12-20T03:30:38Z",
+    "durationSec": 7650,
+    "handles": [
+      "Fuerte",
+      "kenecr!t"
+    ],
+    "duplicates": {
+      "signature": {
+        "players": [
+          "fuerte",
+          "kenecr-t"
+        ],
+        "characters": [
+          "ozai",
+          "toph"
+        ],
+        "playedOn": "2026-12-20"
+      },
+      "ids": [
+        "8XOazPtOG5E@2306",
+        "8XOazPtOG5E@5908"
+      ]
+    }
+  },
+  {
     "id": "WcH2RAOmueo@6391",
     "kind": "duplicate-candidate",
     "channel": "replayTheater",
