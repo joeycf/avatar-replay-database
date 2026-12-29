@@ -1,6 +1,6 @@
 {
   "totals": {
-    "replays": 1668,
+    "replays": 1669,
     "characters": 13,
     "players": 746,
     "byPatch": {
@@ -11,18 +11,18 @@
       "2026-10-07": 335,
       "2026-10-28": 76,
       "2026-11-05": 449,
-      "2026-12-21": 33
+      "2026-12-21": 34
     },
     "supports": 36,
-    "sidesWithSupport": 2544
+    "sidesWithSupport": 2546
   },
   "characterUsage": {
+    "toph": 475,
     "ozai": 286,
     "kyoshi": 381,
     "azula": 324,
     "katara": 295,
     "sokka": 186,
-    "toph": 473,
     "nightmare-korra": 153,
     "zuko": 229,
     "aang": 230,
@@ -128,12 +128,12 @@
       "korra": 74
     },
     "2026-12-21": {
+      "toph": 3,
       "ozai": 7,
       "kyoshi": 3,
       "azula": 2,
       "katara": 3,
       "sokka": 16,
-      "toph": 1,
       "nightmare-korra": 11,
       "zuko": 7,
       "aang": 9,
@@ -142,6 +142,12 @@
     }
   },
   "playerCharacters": {
+    "cow": {
+      "toph": 85
+    },
+    "jiggynyc": {
+      "toph": 19
+    },
     "liamgrayson": {
       "ozai": 15
     },
@@ -319,9 +325,6 @@
     "red": {
       "korra": 11,
       "azula": 10
-    },
-    "cow": {
-      "toph": 84
     },
     "zane": {
       "zaheer": 49,
@@ -591,9 +594,6 @@
     },
     "mirri": {
       "aang": 5
-    },
-    "jiggynyc": {
-      "toph": 18
     },
     "tutturu": {
       "aang": 2
@@ -2439,13 +2439,14 @@
     }
   },
   "supportUsage": {
+    "badgermole": 101,
+    "the-hippo": 123,
     "imperial-firebender": 90,
     "rangi": 160,
     "ursa": 94,
     "kanna": 113,
     "suki": 40,
     "firelord-sozin": 67,
-    "badgermole": 100,
     "dark-spirit": 73,
     "ran-and-shaw": 32,
     "momo": 58,
@@ -2462,7 +2463,6 @@
     "joo-dee": 44,
     "master-pakku": 58,
     "katara": 3,
-    "the-hippo": 122,
     "kelsang": 70,
     "the-boulder": 136,
     "lo-and-li": 105,
