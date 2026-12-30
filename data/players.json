@@ -1445,7 +1445,12 @@
   },
   {
     "id": "kfujr",
-    "handle": "Kfujr"
+    "handle": "Kfujr",
+    "extra": {
+      "aliases": [
+        "kfujr"
+      ]
+    }
   },
   {
     "id": "khezmen",
@@ -3031,6 +3036,10 @@
   {
     "id": "weezerfan22",
     "handle": "Weezerfan22"
+  },
+  {
+    "id": "whammel",
+    "handle": "Whammel"
   },
   {
     "id": "whim",
