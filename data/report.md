@@ -3,13 +3,13 @@
 1 self-expiring gate(s) are due:
 
 - **mysteryRacer21** (dormant-channel, due 2026-09-30)
-  MysteryRacer21 has published nothing marked since 2026-09-30 — 92 days, past its 90-day watch. It held 6 record(s) at recon. Check the channel: if it has moved on to another game, set `frozen: { since, reason, records }` on its entry in scripts/channels.ts with the record count the last full parse produced — that pin is hard-asserted and is the deliberate-prune mechanism. If it is simply slow, push `freezeWatch.lastMarked` to its newest marked upload. Do not delete the channel: its committed records are still real.
+  MysteryRacer21 has published nothing marked since 2026-09-30 — 93 days, past its 90-day watch. It held 6 record(s) at recon. Check the channel: if it has moved on to another game, set `frozen: { since, reason, records }` on its entry in scripts/channels.ts with the record count the last full parse produced — that pin is hard-asserted and is the deliberate-prune mechanism. If it is simply slow, push `freezeWatch.lastMarked` to its newest marked upload. Do not delete the channel: its committed records are still real.
 
 
 # Avatar Legends pipeline report
 
-- **1677** published record(s) · **747** player(s) · **13** fighter(s) · **36** support(s)
-- **1297** record(s) state at least one support (77.3%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
+- **1678** published record(s) · **747** player(s) · **13** fighter(s) · **36** support(s)
+- **1298** record(s) state at least one support (77.4%) — the support is a SECOND NAMESPACE and never enters `Side.characters` (checklist 13)
 - **136** mirror match(es) (8.1%)
 - **154** pending review item(s) — absent from the site, never guessed
 - **0** duplicate id(s) resolved by intake precedence
@@ -26,8 +26,8 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | intake | source | raw | marked | parsed | published | too-short (floor) | too-long (ceil) | live | rejects naming a character |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | aegisEsports | 407 | 92 | 76 | 76 | 0 (120s) | 16 (3600s) | 0 | 0 |
-| still | still | 202 | 122 | 62 | 62 | 8 (120s) | 0 (—) | 0 | 28 |
-| ndyTv | ndyTv | 4142 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
+| still | still | 203 | 123 | 62 | 62 | 8 (120s) | 0 (—) | 0 | 29 |
+| ndyTv | ndyTv | 4185 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
 | toledoLocals | toledoLocals | 982 | 46 | 46 | 46 | 0 (120s) | 0 (—) | 0 | 0 |
 | arinKarin | arinKarin | 207 | 23 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 1 |
 | cow | cow | 101 | 36 | 26 | 26 | 0 (120s) | 0 (—) | 0 | 2 |
@@ -38,10 +38,10 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | rood | rood | 67 | 33 | 32 | 32 | 0 (120s) | 0 (—) | 0 | 1 |
 | an11Mo | an11Mo | 58 | 35 | 33 | 33 | 1 (120s) | 0 (—) | 0 | 0 |
 | natsuXenoblade _(watch)_ | natsuXenoblade | 186 | 20 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 1 |
-| takeANappa | takeANappa | 338 | 47 | 11 | 11 | 18 (120s) | 0 (—) | 0 | 6 |
+| takeANappa | takeANappa | 339 | 48 | 11 | 11 | 18 (120s) | 0 (—) | 0 | 7 |
 | versusFestival | versusFestival | 528 | 8 | 8 | 8 | 0 (120s) | 0 (—) | 0 | 0 |
 | avianZebra | avianZebra | 43 | 10 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 0 |
-| kmlTournaments | kmlTournaments | 2036 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
+| kmlTournaments | kmlTournaments | 2053 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | teo1029 | teo1029 | 17 | 13 | 11 | 11 | 0 (120s) | 0 (—) | 0 | 1 |
 | mysteryRacer21 _(watch)_ | mysteryRacer21 | 315 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | xcaliburBladez _(frozen)_ | xcaliburBladez | — | — | — | 6 | — | — | — | — |
@@ -57,7 +57,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | redblade | redblade | 52 | 2 | 1 | 1 | 0 (120s) | 0 (—) | 0 | 0 |
 | saxxiefone | saxxiefone | 16 | 4 | 2 | 2 | 0 (120s) | 0 (—) | 0 | 2 |
 | drewShoto _(frozen)_ | drewShoto | — | — | — | 3 | — | — | — | — |
-| replayTheater _(index, carried)_ | replayTheater | — | — | — | 1159 | — | — | — | — |
+| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 1160 | — | — | — | — |
 
 _The collapse guard needs a per-intake loss of >10% AND >20 records. 9 of 33 intake(s)_
 _with records commit more than 20, so on the other 24 its second arm cannot fire at all_
@@ -73,7 +73,15 @@ catalogue still lists it, so this count can only rise. The cron does not depend 
 succeeding — on any failure there is no dump, the committed records are carried against the
 pin, and the run stays green (checklist 12d, 9c).
 
-The pull ran and found nothing newer than the cursor, so the committed catalogue was carried unchanged: **1159** record(s), pin 1159. A quiet morning is the ordinary case here, not a failed one.
+Rebuilt from a **cursor delta**: 1 built this run, 1159 carried (add-only), **1160** total; pin 1160. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
+
+Rows the build refused, counted never guessed: 0 placeholder handle(s), 0 before the 2026-07-23 floor, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump. Rows whose own game label is not this game's are refused one stage earlier, by the fetcher, and counted as 0 above (checklist 12a).
+
+Segment ids: **0** row(s) took a `videoId@startSeconds` id and **1** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
+
+Character or support strings the roster could not resolve EXACTLY (an alias-table
+candidate, or a name the vendor has shipped since):
+- 1× `Sonam`
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
@@ -112,8 +120,8 @@ no player to complete.
 | intake | no-marker | before-floor | live | too-short | too-long | no-vs | vs-count | no-char | no-handle | matchup-only | slot-ambiguous | support-overlap | excluded |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | 315 | 0 | 0 | 0 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| still | 80 | 0 | 0 | 8 | 0 | 31 | 0 | 18 | 2 | 0 | 0 | 1 | 0 |
-| ndyTv | 4067 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
+| still | 80 | 0 | 0 | 8 | 0 | 32 | 0 | 18 | 2 | 0 | 0 | 1 | 0 |
+| ndyTv | 4110 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
 | toledoLocals | 936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | arinKarin | 184 | 11 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
 | cow | 65 | 1 | 0 | 0 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -124,10 +132,10 @@ no player to complete.
 | rood | 34 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 |
 | an11Mo | 23 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | natsuXenoblade | 166 | 10 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| takeANappa | 291 | 0 | 0 | 18 | 0 | 16 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
+| takeANappa | 291 | 0 | 0 | 18 | 0 | 17 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
 | versusFestival | 520 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | avianZebra | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| kmlTournaments | 2029 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| kmlTournaments | 2046 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | teo1029 | 4 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | mysteryRacer21 | 308 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | schoolBus | 296 | 2 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
@@ -219,7 +227,7 @@ Where a channel titles a set with the day it was PLAYED, that day is the record 
 is misdated AND its backlog is credited to the weeks it was uploaded in — which is how a
 corpus looks like it is accelerating while ambient volume is flat.
 
-- **still**: 75 marked upload(s) dated from the title, 8 token(s) refused as outside the 26-day bound, 39 carrying no token at all; largest lag used 26 day(s)
+- **still**: 75 marked upload(s) dated from the title, 8 token(s) refused as outside the 26-day bound, 40 carrying no token at all; largest lag used 26 day(s)
 
 ## Duration histogram, per intake
 
@@ -235,7 +243,7 @@ or ceiling would admit.
 | aegisEsports · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 16 |
 | still · records | 0 | 0 | 0 | 1 | 38 | 4 | 12 | 7 |
 | still · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| still · other misses | 0 | 4 | 4 | 2 | 5 | 14 | 19 | 12 |
+| still · other misses | 0 | 4 | 4 | 3 | 5 | 14 | 19 | 12 |
 | ndyTv · records | 0 | 0 | 0 | 5 | 36 | 1 | 0 | 0 |
 | ndyTv · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | ndyTv · other misses | 0 | 0 | 0 | 2 | 31 | 0 | 0 | 0 |
@@ -271,7 +279,7 @@ or ceiling would admit.
 | natsuXenoblade · other misses | 0 | 0 | 0 | 0 | 1 | 1 | 4 | 8 |
 | takeANappa · records | 0 | 0 | 0 | 0 | 3 | 5 | 1 | 2 |
 | takeANappa · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| takeANappa · other misses | 0 | 5 | 13 | 0 | 0 | 0 | 0 | 18 |
+| takeANappa · other misses | 0 | 5 | 13 | 0 | 0 | 0 | 0 | 19 |
 | versusFestival · records | 0 | 0 | 0 | 1 | 7 | 0 | 0 | 0 |
 | versusFestival · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | versusFestival · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -340,8 +348,9 @@ Grammar variants are found by reading REJECTS, not successes (checklist 5e). Ten
 intake; the count is the whole population. A `matchup-only` refusal is excluded by
 construction — it names two fighters by definition and would drown the table.
 
-**still** — 28
+**still** — 29
 
+- `Sahw27_KRQk` no-vs: Nightmare Korra Flow Reactions. guess more | AvatarLegends guides
 - `mgxGwnd8VQA` no-char: RANKED VS M3RCY AVATAR LEGENDS KYOSHI VS KATARA
 - `V705I9vp5DU` no-vs: HIPPO TOPH "JiGGYNYC" MEGA SET | AVATAR LEGENDS | 10.06.26
 - `sonBZGpEVCY` no-vs: THIS AANG PLAYER TAPPED IN | Sand(AANG) AVATAR LEGENDS MEGA SET | 10.06.2026
@@ -351,7 +360,6 @@ construction — it names two fighters by definition and would drown the table.
 - `J1mJ6BVbfgc` no-handle: Avatar Legends Replay Takeover: Katara vs Korra Flow Dodge Nuance + Oki, Punishes & Spacing
 - `-FeIkwePQZY` no-char: Kanna vs Master Pakku: Which Katara Support Is Actually Best? | Avatar Legends | 09.30.26
 - `Q_tyc48-Y3I` no-vs: Reviewing the Evo France Avatar Legends Top 8 Live: Toph, Zaheer, Ozai, Azula
-- `KkOTy8K7qmU` no-vs: AVATAR STATE BATTLES NORRA(STiLL) x AANGRY(KidKuroo) | AVATAR LEGENDS MEGA SET 09.22.26
 
 **arinKarin** — 1
 
@@ -370,8 +378,9 @@ construction — it names two fighters by definition and would drown the table.
 
 - `eat7lh5Rt_0` no-vs: Avatar Legends - Zuko [Mai] Day 1 Bread & Butter Combos
 
-**takeANappa** — 6
+**takeANappa** — 7
 
+- `fjUYO9xSkyw` no-vs: Is Tagah really that bad? - Avatar Legends Ranked Matches
 - `tmT0pxd24oI` no-vs: WHERE WERE YOU??? - Avatar Legends Tagah Gameplay! (Part 1/2)
 - `lam4pjP0kS8` no-vs: Learning to endure the nightmare! Happy Halloween! - Avatar Legends Nightmare Korra Combo Trials!!
 - `BEpnueLt0Ec` no-vs: I fear the Ozai reimagining was greatly over exaggerated..! - Avatar Legends Ranked Matches!
@@ -461,11 +470,11 @@ be able to parse into a record. `Hakoda` waited here until the index printed it 
 - 1× `DRAGO SUPREMO MLM pm EST Sponsored by STG CORSAIR TFG`
 - 1× `DRAGO SUPREMO TNS Time Sponsored by STG CORSAIR TFG`
 - 1× `Europe has VERY strong Reacting to Mix Masters EU TFG`
-- … 193 more
+- … 195 more
 
 > xcaliburBladez: frozen since 2026-08-23, 6 record(s) carried.
 > kovac: frozen since 2026-08-08, 2 record(s) carried.
 > towito: frozen since 2026-08-15, 2 record(s) carried.
 > drewShoto: frozen since 2026-09-07, 3 record(s) carried.
 
-_Generated 2026-12-31T17:12:35.059Z_
+_Generated 2027-01-01T17:24:37.291Z_

@@ -1,6 +1,6 @@
 {
   "totals": {
-    "replays": 1677,
+    "replays": 1678,
     "characters": 13,
     "players": 747,
     "byPatch": {
@@ -11,15 +11,16 @@
       "2026-10-07": 335,
       "2026-10-28": 76,
       "2026-11-05": 455,
-      "2026-12-21": 36
+      "2026-12-21": 37
     },
     "supports": 36,
-    "sidesWithSupport": 2562
+    "sidesWithSupport": 2563
   },
   "characterUsage": {
+    "tagah": 1,
+    "ozai": 290,
     "toph": 476,
     "zuko": 230,
-    "ozai": 289,
     "katara": 296,
     "kyoshi": 382,
     "azula": 325,
@@ -128,9 +129,10 @@
       "korra": 75
     },
     "2026-12-21": {
+      "tagah": 1,
+      "ozai": 10,
       "toph": 3,
       "zuko": 8,
-      "ozai": 9,
       "katara": 4,
       "kyoshi": 3,
       "azula": 2,
@@ -142,6 +144,13 @@
     }
   },
   "playerCharacters": {
+    "boogie": {
+      "tagah": 1,
+      "korra": 19
+    },
+    "kenecr-t": {
+      "ozai": 25
+    },
     "cow": {
       "toph": 85
     },
@@ -151,9 +160,6 @@
     "kaiji": {
       "zuko": 14,
       "kyoshi": 2
-    },
-    "kenecr-t": {
-      "ozai": 24
     },
     "flowedup": {
       "katara": 16
@@ -336,9 +342,6 @@
     },
     "gonemad": {
       "kyoshi": 38
-    },
-    "boogie": {
-      "korra": 19
     },
     "saxxie": {
       "zuko": 42
@@ -2443,10 +2446,10 @@
     }
   },
   "supportUsage": {
+    "imperial-firebender": 93,
     "badgermole": 102,
     "the-hippo": 123,
     "ran-and-shaw": 33,
-    "imperial-firebender": 92,
     "kanna": 114,
     "rangi": 161,
     "ursa": 94,
