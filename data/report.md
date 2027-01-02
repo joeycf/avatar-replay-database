@@ -3,7 +3,7 @@
 1 self-expiring gate(s) are due:
 
 - **mysteryRacer21** (dormant-channel, due 2026-09-30)
-  MysteryRacer21 has published nothing marked since 2026-09-30 — 93 days, past its 90-day watch. It held 6 record(s) at recon. Check the channel: if it has moved on to another game, set `frozen: { since, reason, records }` on its entry in scripts/channels.ts with the record count the last full parse produced — that pin is hard-asserted and is the deliberate-prune mechanism. If it is simply slow, push `freezeWatch.lastMarked` to its newest marked upload. Do not delete the channel: its committed records are still real.
+  MysteryRacer21 has published nothing marked since 2026-09-30 — 94 days, past its 90-day watch. It held 6 record(s) at recon. Check the channel: if it has moved on to another game, set `frozen: { since, reason, records }` on its entry in scripts/channels.ts with the record count the last full parse produced — that pin is hard-asserted and is the deliberate-prune mechanism. If it is simply slow, push `freezeWatch.lastMarked` to its newest marked upload. Do not delete the channel: its committed records are still real.
 
 
 # Avatar Legends pipeline report
@@ -27,7 +27,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | aegisEsports | 407 | 92 | 76 | 76 | 0 (120s) | 16 (3600s) | 0 | 0 |
 | still | still | 203 | 123 | 62 | 62 | 8 (120s) | 0 (—) | 0 | 29 |
-| ndyTv | ndyTv | 4185 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
+| ndyTv | ndyTv | 4204 | 75 | 42 | 42 | 0 (120s) | 0 (—) | 0 | 0 |
 | toledoLocals | toledoLocals | 982 | 46 | 46 | 46 | 0 (120s) | 0 (—) | 0 | 0 |
 | arinKarin | arinKarin | 207 | 23 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 1 |
 | cow | cow | 101 | 36 | 26 | 26 | 0 (120s) | 0 (—) | 0 | 2 |
@@ -39,15 +39,15 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | an11Mo | an11Mo | 58 | 35 | 33 | 33 | 1 (120s) | 0 (—) | 0 | 0 |
 | natsuXenoblade _(watch)_ | natsuXenoblade | 186 | 20 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 1 |
 | takeANappa | takeANappa | 339 | 48 | 11 | 11 | 18 (120s) | 0 (—) | 0 | 7 |
-| versusFestival | versusFestival | 528 | 8 | 8 | 8 | 0 (120s) | 0 (—) | 0 | 0 |
+| versusFestival | versusFestival | 529 | 8 | 8 | 8 | 0 (120s) | 0 (—) | 0 | 0 |
 | avianZebra | avianZebra | 43 | 10 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 0 |
-| kmlTournaments | kmlTournaments | 2053 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
+| kmlTournaments | kmlTournaments | 2054 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | teo1029 | teo1029 | 17 | 13 | 11 | 11 | 0 (120s) | 0 (—) | 0 | 1 |
 | mysteryRacer21 _(watch)_ | mysteryRacer21 | 315 | 7 | 7 | 7 | 0 (120s) | 0 (—) | 0 | 0 |
 | xcaliburBladez _(frozen)_ | xcaliburBladez | — | — | — | 6 | — | — | — | — |
 | schoolBus | schoolBus | 308 | 12 | 6 | 6 | 0 (120s) | 0 (—) | 0 | 4 |
 | superSalemFighters | superSalemFighters | 364 | 13 | 13 | 13 | 0 (120s) | 0 (—) | 0 | 0 |
-| redVsFantasy | redVsFantasy | 617 | 114 | 10 | 10 | 0 (120s) | 0 (—) | 0 | 44 |
+| redVsFantasy | redVsFantasy | 620 | 117 | 10 | 10 | 0 (120s) | 0 (—) | 1 | 45 |
 | mikeyChiFgc | mikeyChiFgc | 23 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | kang | kang | 3 | 3 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 0 |
 | phoenixWrong | phoenixWrong | 26 | 5 | 3 | 3 | 0 (120s) | 0 (—) | 0 | 2 |
@@ -57,7 +57,7 @@ of 4,840-7,112s would each become ONE record standing for a whole bracket (check
 | redblade | redblade | 52 | 2 | 1 | 1 | 0 (120s) | 0 (—) | 0 | 0 |
 | saxxiefone | saxxiefone | 16 | 4 | 2 | 2 | 0 (120s) | 0 (—) | 0 | 2 |
 | drewShoto _(frozen)_ | drewShoto | — | — | — | 3 | — | — | — | — |
-| replayTheater _(index, cursor)_ | replayTheater | — | — | — | 1160 | — | — | — | — |
+| replayTheater _(index, carried)_ | replayTheater | — | — | — | 1160 | — | — | — | — |
 
 _The collapse guard needs a per-intake loss of >10% AND >20 records. 9 of 33 intake(s)_
 _with records commit more than 20, so on the other 24 its second arm cannot fire at all_
@@ -73,15 +73,7 @@ catalogue still lists it, so this count can only rise. The cron does not depend 
 succeeding — on any failure there is no dump, the committed records are carried against the
 pin, and the run stays green (checklist 12d, 9c).
 
-Rebuilt from a **cursor delta**: 1 built this run, 1159 carried (add-only), **1160** total; pin 1160. "Not in this pull" is withheld: on a cursor morning it is every record older than the pages read and means nothing.
-
-Rows the build refused, counted never guessed: 0 placeholder handle(s), 0 before the 2026-07-23 floor, 0 live, 0 whole-video row(s) under 120s, 0 excluded by hand, 0 duplicate record id(s) inside the dump. Rows whose own game label is not this game's are refused one stage earlier, by the fetcher, and counted as 0 above (checklist 12a).
-
-Segment ids: **0** row(s) took a `videoId@startSeconds` id and **1** took the bare YouTube id. The boundary is `segmentOffsetMinShare` on a SINGLE-row video (types/index.ts: 26 of 29 single-row offsets are 5-51s intro skips, and the two real segments sit at 50% and 56% of their VOD) and "every row" on a multi-row one, where a t=0 first segment is still a segment.
-
-Character or support strings the roster could not resolve EXACTLY (an alias-table
-candidate, or a name the vendor has shipped since):
-- 1× `Sonam`
+The pull ran and found nothing newer than the cursor, so the committed catalogue was carried unchanged: **1160** record(s), pin 1160. A quiet morning is the ordinary case here, not a failed one.
 
 ## Match identity — a REPORT-ONLY tier (checklist 2b)
 
@@ -121,7 +113,7 @@ no player to complete.
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | aegisEsports | 315 | 0 | 0 | 0 | 16 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | still | 80 | 0 | 0 | 8 | 0 | 32 | 0 | 18 | 2 | 0 | 0 | 1 | 0 |
-| ndyTv | 4110 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
+| ndyTv | 4129 | 0 | 0 | 0 | 0 | 0 | 0 | 33 | 0 | 0 | 0 | 0 | 0 |
 | toledoLocals | 936 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | arinKarin | 184 | 11 | 0 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | 0 |
 | cow | 65 | 1 | 0 | 0 | 0 | 9 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -133,14 +125,14 @@ no player to complete.
 | an11Mo | 23 | 0 | 0 | 1 | 0 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | natsuXenoblade | 166 | 10 | 0 | 0 | 0 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | takeANappa | 291 | 0 | 0 | 18 | 0 | 17 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
-| versusFestival | 520 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| versusFestival | 521 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | avianZebra | 33 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| kmlTournaments | 2046 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| kmlTournaments | 2047 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | teo1029 | 4 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | mysteryRacer21 | 308 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | schoolBus | 296 | 2 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | 0 | 0 | 0 | 0 |
 | superSalemFighters | 351 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy | 503 | 0 | 0 | 0 | 0 | 102 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
+| redVsFantasy | 503 | 0 | 1 | 0 | 0 | 104 | 0 | 2 | 0 | 0 | 0 | 0 | 0 |
 | mikeyChiFgc | 20 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | kang | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | phoenixWrong | 21 | 0 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -303,7 +295,7 @@ or ceiling would admit.
 | superSalemFighters · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | redVsFantasy · records | 0 | 0 | 0 | 0 | 3 | 1 | 5 | 1 |
 | redVsFantasy · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| redVsFantasy · other misses | 0 | 0 | 0 | 0 | 11 | 21 | 25 | 47 |
+| redVsFantasy · other misses | 1 | 0 | 0 | 0 | 11 | 21 | 25 | 49 |
 | mikeyChiFgc · records | 0 | 0 | 0 | 0 | 0 | 1 | 2 | 0 |
 | mikeyChiFgc · match-shaped misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | mikeyChiFgc · other misses | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
@@ -399,8 +391,9 @@ construction — it names two fighters by definition and would drown the table.
 - `9sUXgo-WLyo` no-vs: [Avatar Legends] Paragon Online Tournament #4 run with Korra (SchoolBus)
 - `SAPklV2CGKk` no-vs: [Avatar Legends] HIGH LEVEL KORRA MIRROR (SchoolBus vs Dinotail)
 
-**redVsFantasy** — 44
+**redVsFantasy** — 45
 
+- `biIQkAE2XWg` no-vs: Mastering Dragons Zuko in 5.0 | Avatar Legends the Fighting Game
 - `KcMYlsS9TNE` no-vs: Korra + Zuko Guide LIVE (Sponsored by STG and !CORSAIR) | Avatar Legends TFG
 - `OfQG6Y-S3Aw` no-char: The King of Zaheer's has RETURNED... XcaliburBladez vs RED FT5 | Avatar Legends the Fighting Game
 - `Aq-wOqnDggo` no-vs: How Korra Tonraq Won Me Aegis... | Avatar Legends the Fighting Game
@@ -410,7 +403,6 @@ construction — it names two fighters by definition and would drown the table.
 - `8OBanHF2MC8` no-vs: "Computa Take Away Kyoshi's Flow" (Sponsored by STG and !CORSAIR) | Avatar Legends TFG
 - `ghZ7t85CFeE` no-vs: Reacting to Tagah Preview + TNS Top 8 | Avatar Legends TFG
 - `_vibzwKA84c` no-vs: Is This Toph's Worst Nightmare...? | Avatar Legends the Fighting Game
-- `MEo6T6KZ3bs` no-vs: What Tagah's Trailer Actually REVEALS... | Avatar Legends the Fighting Game
 
 **phoenixWrong** — 2
 
@@ -470,11 +462,11 @@ be able to parse into a record. `Hakoda` waited here until the index printed it 
 - 1× `DRAGO SUPREMO MLM pm EST Sponsored by STG CORSAIR TFG`
 - 1× `DRAGO SUPREMO TNS Time Sponsored by STG CORSAIR TFG`
 - 1× `Europe has VERY strong Reacting to Mix Masters EU TFG`
-- … 195 more
+- … 197 more
 
 > xcaliburBladez: frozen since 2026-08-23, 6 record(s) carried.
 > kovac: frozen since 2026-08-08, 2 record(s) carried.
 > towito: frozen since 2026-08-15, 2 record(s) carried.
 > drewShoto: frozen since 2026-09-07, 3 record(s) carried.
 
-_Generated 2027-01-01T17:24:37.291Z_
+_Generated 2027-01-02T16:17:21.179Z_
